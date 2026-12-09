@@ -16,11 +16,14 @@
 </p>
 
 <p align="center">
+  <a href="https://pricetracker.plentysoftware.org/"><img alt="Get it on F-Droid (Price Tracker's own repo)" src="docs/badge-fdroid.svg" height="54"></a>
   <a href="https://github.com/plentysoftware/plenty-price-tracker/releases"><img alt="Download the APK from GitHub" src="docs/badge-download-apk.svg" height="54"></a>
   <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/plentysoftware/plenty-price-tracker"><img alt="Get it on Obtainium" src="https://raw.githubusercontent.com/ImranR98/Obtainium/main/assets/graphics/badge_obtainium.png" height="62"></a>
 </p>
 
 Found a laptop at three shops? Add the three links. Price Tracker checks them every day and tells you when the price moves.
+
+**F-Droid:** add Price Tracker's own repo, https://pricetracker.plentysoftware.org/ (fingerprint `59d36e24b49da45ad41ea24835889503bb16fb0a5156b93d4db8a71ef4d3e2bc`). F-Droid, GitHub and Obtainium have the same app, so it updates over any of them.
 
 > **Beta.** Versions 0.x are still being tested. Back up anything important.
 
