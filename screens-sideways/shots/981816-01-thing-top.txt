@@ -1,0 +1,8 @@
+TextView: Laptop
+TextView: Lowest price yet
+TextView: AUD $1,299
+TextView: JB Hi-Fi · AUD $80 less than when you added it
+TextView: PRICE HISTORY
+TextView: 30 days
+TextView: 3 months
+TextView: All
