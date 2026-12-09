@@ -2,11 +2,7 @@
 
 ## Problems
 
-- Nothing happened after tapping **Settings > Check prices now**
-- Nothing happened after tapping **Settings > Sort**
-- Nothing happened after tapping **Settings > Dropped**
-- Nothing happened after tapping **Settings > On sale**
-- Nothing happened after tapping **Settings > Went up**
+None found.
 Screen: dim-dark, 1080x2400, text 1x
 
 
@@ -95,29 +91,59 @@ dark (not true black): top bar Bought
 ![dark (not true black): settings](shots/024-dark-not-true-black-settings.png)  
 dark (not true black): settings
 
-- Settings > Check prices now: **nothing happened**
+![Settings > Plenty Connect](shots/025-settings-plenty-connect.png)  
+Settings > Plenty Connect
 
-- Settings > Sort: **nothing happened**
+- Settings > Plenty Connect: opened a new screen
 
-- Settings > Dropped: **nothing happened**
+![Settings > Other ways to sync](shots/026-settings-other-ways-to-sync.png)  
+Settings > Other ways to sync
 
-- Settings > On sale: **nothing happened**
+- Settings > Other ways to sync: opened a new screen
 
-- Settings > Went up: **nothing happened**
+![Settings > Your data](shots/027-settings-your-data.png)  
+Settings > Your data
 
-![Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449](shots/025-settings-headphones-aud-399-the-good-guys-best-of-2-shops-on.png)  
-Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
+- Settings > Your data: opened a new screen
 
-- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449: opened a new screen
+![Settings > Backups](shots/028-settings-backups.png)  
+Settings > Backups
 
-![Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday](shots/026-settings-laptop-aud-1-299-jb-hi-fi-best-of-3-shops-aud-50-ye.png)  
-Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday
+- Settings > Backups: opened a new screen
 
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday: opened a new screen
+![Settings > Recycle bin](shots/029-settings-recycle-bin.png)  
+Settings > Recycle bin
+
+- Settings > Recycle bin: opened a new screen
+
+![Settings > Price checks](shots/030-settings-price-checks.png)  
+Settings > Price checks
+
+- Settings > Price checks: opened a new screen
+
+![Settings > Shops](shots/031-settings-shops.png)  
+Settings > Shops
+
+- Settings > Shops: opened a new screen
+
+![Settings > Notifications](shots/032-settings-notifications.png)  
+Settings > Notifications
+
+- Settings > Notifications: opened a new screen
+
+![Settings > Permissions](shots/033-settings-permissions.png)  
+Settings > Permissions
+
+- Settings > Permissions: opened a new screen
+
+![Settings > Watching, tab 1 of 3](shots/034-settings-watching-tab-1-of-3.png)  
+Settings > Watching, tab 1 of 3
+
+- Settings > Watching, tab 1 of 3: opened a new screen
 
 
 ## The icon on the home screen
 
 
-![app drawer](shots/027-app-drawer.png)  
+![app drawer](shots/035-app-drawer.png)  
 app drawer
