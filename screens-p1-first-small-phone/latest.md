@@ -1,27 +1,15 @@
 # screens-p1-first-small-phone: success
 
-- commit: 0b3aff492882f34045fe6b1f2355adc028bc689e
+- commit: faa7398d63102c55433398a56ff9aee8426484a1
 - ref: p1-first
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/48195231522
-- time: 2026-12-09T00:51:08Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/48201298650
+- time: 2026-12-09T01:29:29Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:40 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:64 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:68:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:88:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:242:34 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:261:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/FingerprintTab.kt:22:35 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:20:37 'constructor(): Handler' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:232:23 'val adapterPosition: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/RenamePatternTab.kt:135:24 Java type mismatch: inferred type is 'Date?', but 'Date' was expected.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:50 'val width: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:50 'val width: Int' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:253:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
@@ -66,7 +54,7 @@ w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/ma
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796775692396.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796778141024.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/build/reports/problems/problems-report.html
 
@@ -76,7 +64,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 3m 46s
+BUILD SUCCESSFUL in 3m 59s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: small-phone, 720x1280, text 1x
@@ -87,31 +75,44 @@ Screen: small-phone, 720x1280, text 1x
 - light: main screen: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
 - light: tab Watching, tab 1 of 3: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
 - light: tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
-- Settings > Check prices now: **nothing happened**
-- Settings > Sort: **nothing happened**
-- Settings > Dropped: **nothing happened**
-- Settings > On sale: **nothing happened**
-- Settings > Went up: **nothing happened**
-- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449: opened a new screen
-- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 > Sync with your other phone, Off: opened a new screen
-- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 > About Sync with your other phone: opened a dialog
-- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 > Sync through a folder, Off: opened a new screen
-- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 > About Sync through a folder: opened a dialog
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday: opened a new screen
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > Edit: opened a new screen
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > More: opened a new screen
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > 3 months: **nothing happened**
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > All: **nothing happened**
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > JB Hi-Fi. AUD $1,299. The page is gone. On sale, was AUD $1,449. Checked today, 12:31 am: opened a dialog
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > Harvey Norman. AUD $1,349. The page is gone. Checked today, 12:31 am: opened a dialog
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > The Good Guys. AUD $1,399. The page is gone. On sale, was AUD $1,499. Checked today, 12:31 am: opened a dialog
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > Add a shop: opened a new screen
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > It drops to my price, AUD $1,250: changed something on the page
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > It drops to my price: opened a dialog
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > It's the lowest yet: changed something on the page
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > It's back in stock: changed something on the page
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > I bought it: opened a dialog
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > Stop watching: opened a new screen
+- Settings > Plenty Connect: opened a new screen
+- Settings > Plenty Connect > Scan the QR code: opened a dialog
+- Settings > Plenty Connect > About Scan the QR code: opened a dialog
+- Settings > Plenty Connect > Paste a join link: opened a dialog
+- Settings > Other ways to sync: opened a new screen
+- Settings > Other ways to sync > Sync with your other phone, Off: opened a new screen
+- Settings > Other ways to sync > About Sync with your other phone: opened a dialog
+- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
+- Settings > Other ways to sync > About Sync through a folder: opened a dialog
+- Settings > Your data: opened a new screen
+- Settings > Your data > Choose what to export: opened a dialog
+- Settings > Your data > About Choose what to export: opened a dialog
+- Settings > Your data > Choose what to import: opened another app (com.google.android.documentsui)
+- Settings > Your data > About Choose what to import: opened a dialog
+- Settings > Your data > Move to a new phone: opened a new screen
+- Settings > Your data > About Move to a new phone: opened a dialog
+- Settings > Your data > Save prices as a spreadsheet: opened another app (com.google.android.documentsui)
+- Settings > Your data > About Save prices as a spreadsheet: opened a dialog
+- Settings > Your data > What's stored: opened a dialog
+- Settings > Your data > About What's stored: opened a dialog
+- Settings > Backups: opened a new screen
+- Settings > Backups > Back up now, Never: opened another app (com.google.android.documentsui)
+- Settings > Backups > About Back up now: opened a dialog
+- Settings > Backups > Every day: opened another app (com.google.android.documentsui)
+- Settings > Backups > About Every day: opened a dialog
+- Settings > Backups > Backup folder, Pick one: opened another app (com.google.android.documentsui)
+- Settings > Backups > About Backup folder: opened a dialog
+- Settings > Backups > Password for backups: opened a dialog
+- Settings > Backups > About Password for backups: opened a dialog
+- Settings > Backups > Restore a backup: opened another app (com.google.android.documentsui)
+- Settings > Backups > About Restore a backup: opened a dialog
+- Settings > Recycle bin: opened a new screen
+- Settings > Watching, tab 1 of 3: opened a new screen
+- Settings > Watching, tab 1 of 3 > Check prices now: changed something on the page
+- Settings > Watching, tab 1 of 3 > Sort: opened a dialog
+- Settings > Watching, tab 1 of 3 > Dropped: changed something on the page
+- Settings > Watching, tab 1 of 3 > On sale: changed something on the page
+- Settings > Watching, tab 1 of 3 > Went up: opened a new screen
 
 ## dark (true black)
 
@@ -119,15 +120,14 @@ Screen: small-phone, 720x1280, text 1x
 - dark (true black): main screen: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
 - dark (true black): tab Watching, tab 1 of 3: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
 - dark (true black): tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
-- Settings > Check prices now: **nothing happened**
-- Settings > Sort: **nothing happened**
-- Settings > Dropped: **nothing happened**
-- Settings > On sale: **nothing happened**
-- Settings > Went up: **nothing happened**
-- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449: opened a new screen
-- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday: opened a new screen
+- Settings > Plenty Connect: opened a new screen
+- Settings > Other ways to sync: opened a new screen
+- Settings > Your data: opened a new screen
+- Settings > Backups: opened a new screen
+- Settings > Recycle bin: opened a new screen
+- Settings > Watching, tab 1 of 3: opened a new screen
 
 ## The icon on the home screen
 
-12 problems
+0 problems
 ```
