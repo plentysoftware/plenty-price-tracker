@@ -1,0 +1,31 @@
+TextView: Watching
+TextView: 5 things · checked today, 12:27 am
+EditText: Search
+RadioButton: All
+RadioButton: Dropped
+RadioButton: On sale
+RadioButton: Went up
+TextView: PRICE DROPPED
+TextView: Headphones
+TextView: The Good Guys · best of 2 shops
+TextView: On sale, was AUD $449
+TextView: AUD $399
+TextView: Laptop
+TextView: JB Hi-Fi · best of 3 shops
+TextView: ▼ AUD $50 yesterday
+TextView: AUD $1,299
+TextView: WENT UP
+TextView: Coffee machine
+TextView: Harvey Norman · best of 2 shops
+TextView: ▲ AUD $30 yesterday
+TextView: AUD $649
+TextView: NO CHANGE
+TextView: Dishwasher
+TextView: The Good Guys · best of 2 shops
+TextView: Waiting for AUD $800
+TextView: AUD $899
+TextView: NEEDS A LOOK
+TextView: Robot vacuum
+TextView: Watching
+TextView: Archive
+TextView: Settings
