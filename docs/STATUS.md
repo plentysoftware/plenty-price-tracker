@@ -2,11 +2,10 @@
 
 ## Version
 
-0.1.0 (beta), released 9 December 2026 (tag v0.1.0, APK on GitHub). Website has download links. Shared code: plenty-apps a1d4cc4.
+0.1.0 (beta), released 9 December 2026 (tag v0.1.0, APK on GitHub). Own F-Droid repo https://pricetracker.plentysoftware.org/ (fingerprint 59d36e24…e2bc), rebuilt after each release. Website and README link both. Shared code: plenty-apps a1d4cc4.
 
 ## Next
 
-- Own F-Droid repo (pricetracker.plentysoftware.org): built (.github/workflows/fdroid-repo.yml), waiting for Declan to set the repo key, Pages and DNS. Then add F-Droid buttons to the README and website.
 - Plenty Connect sync once the server and shared code know Price Tracker.
 
 ## Held (waiting for Declan's go)
