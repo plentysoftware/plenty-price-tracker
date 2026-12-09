@@ -1,0 +1,24 @@
+TextView: Laptop
+TextView: Lowest AUD $1,299 · Highest AUD $1,499 · Dashed line: your price, AUD $1,250
+TextView: SHOPS
+TextView: JB Hi-Fi
+TextView: On sale, was AUD $1,449
+Checked today, 2:23 am
+TextView: AUD $1,299
+TextView: Harvey Norman
+TextView: Checked today, 2:23 am
+TextView: AUD $1,349
+TextView: The Good Guys
+TextView: On sale, was AUD $1,499
+Checked today, 2:23 am
+TextView: AUD $1,399
+TextView: Add a shop
+TextView: TELL ME WHEN
+TextView: It drops to my price
+TextView: AUD $1,250
+TextView: It goes on sale
+TextView: Any price changes
+TextView: It's the lowest yet
+TextView: It's back in stock
+TextView: I bought it
+TextView: Stop watching

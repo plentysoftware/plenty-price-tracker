@@ -1,0 +1,19 @@
+TextView: Add something to watch
+TextView: What do you want to buy?
+EditText: Samsung S800D S-Series Ultra Slim Soundbar (Black) [2024]
+TextView: WHERE YOU CAN BUY IT
+TextView: JB Hi-Fi
+TextView: jbhifi.com.au
+TextView: AUD $599
+TextView: Link
+EditText: https://
+TextView: Paste a link
+TextView: Add link
+TextView: Tip: in your browser, Share › Price Tracker adds a page straight from the shop.
+TextView: TELL ME WHEN
+TextView: It drops to my price
+TextView: It goes on sale
+TextView: Any price changes
+TextView: It's the lowest yet
+TextView: It's back in stock
+TextView: Start watching
