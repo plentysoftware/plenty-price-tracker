@@ -81,10 +81,9 @@ When that's on `main`, tell the Price Tracker chat: it moves to the new shared c
 
 **`plentysoftware.org`: done** by the Price Tracker chat, 9 December 2026 (Declan asked): the third door, `/price-tracker/`, the menus and the footers. It says "Android beta coming soon"; the Price Tracker chat adds the download links once 0.1.0 is out. Nothing to do.
 
-**F-Droid:** Declan to confirm. The Price Tracker chat suggested the Plenty repo rather than a new one, so there's no extra key. If so: an entry in `plenty-fdroid/tools/apps.py` so the repo picks it up, kept out of the "Part of Plenty Apps" rows and the Plenty Apps site pages. It's signed with the same release key.
+**F-Droid: nothing to do.** Declan chose its own repo, like Restock: https://pricetracker.plentysoftware.org/, built by Price Tracker's own workflow. Keep it out of `plenty-fdroid`.
 
 ## 5. Order
 
 1. Server, shared code and the Connect app, in the next Plenty Connect release.
-2. F-Droid, once Price Tracker 0.1.0 is out.
-3. Back to the Price Tracker chat for the new shared code.
+2. Back to the Price Tracker chat for the new shared code.

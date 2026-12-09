@@ -6,7 +6,7 @@
 
 ## Next
 
-- Declan: answer whether Price Tracker goes in the Plenty F-Droid repo.
+- Own F-Droid repo (pricetracker.plentysoftware.org): built (.github/workflows/fdroid-repo.yml), waiting for Declan to set the repo key, Pages and DNS. Then add F-Droid buttons to the README and website.
 - Plenty Connect sync once the server and shared code know Price Tracker.
 
 ## Held (waiting for Declan's go)
