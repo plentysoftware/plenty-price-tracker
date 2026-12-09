@@ -4,6 +4,11 @@
 
 0.1.0 (beta), December 2026. Shared code: plenty-apps a1d4cc4.
 
+## Next
+
+- Release 0.1.0: waiting for the signing secrets on GitHub.
+- Then swap "Android beta coming soon" for download links on plentysoftware.org (home page and /price-tracker/).
+
 ## Held (waiting for Declan's go)
 
 - iOS version (Declan, 9 Dec 2026: Android only for now, iOS later).

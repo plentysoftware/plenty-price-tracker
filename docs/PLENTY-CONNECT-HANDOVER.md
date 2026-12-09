@@ -24,7 +24,7 @@ Line numbers below were read on 9 December and may have moved.
 - `APP_NAMES` (line 60): `pricetracker: 'Plenty Price Tracker'`
 - `FEATURES` (line 76): add `'pricetracker'`
 - `mayMakeId` (line 664): no change needed. Ids start with the person id, so `PERSON_FIRST` already covers them.
-- `recordLabel` (line 1835): `if (coll === 'pricetracker') return d.kind === 'settings' ? 'Price Tracker settings' : String(d.name ?? '').slice(0, 120);`
+- `recordLabel` (line 1835): `if (coll === 'pricetracker') return d.kind === 'settings' ? 'Price Tracker settings' : 'Something being watched';` (no names, see Web page)
 
 **Records.** Two kinds, both `share: "private"`, sent with `lastWins: true`:
 
@@ -58,7 +58,7 @@ A thing:
 
 **Download (`src/download.mjs`):** a `pricetracker` case giving one file the app can restore: `{"app":"pricetracker","version":1,"things":[every record of kind "thing"]}` as `.json`. Leave settings out of it. `COLL_FILE` in `public/app.js` (line 111): `pricetracker: '.json file Price Tracker can restore'`.
 
-**Web page (`public/app.js`):** `APP_NAMES` (line 105). A read-only list is enough for now: name, best price, shop, and whether it's watching or archived. Each person sees only their own.
+**Web page (`public/app.js`):** `APP_NAMES` (line 105). Follow Declan's rule that the web page doesn't show people's information: no names, prices, shops or links. Download only, and only when Price Tracker is turned on.
 
 **Tests:** a thing and the settings record save and come back; a `share` other than private is kept private; another person can't see or write them (`taken`); deleting; the download round-trips.
 
@@ -79,23 +79,12 @@ When that's on `main`, tell the Price Tracker chat: it moves to the new shared c
 
 ## 4. Website and F-Droid
 
-**`plentysoftware.org`:** its own place beside Restock, not inside Plenty Apps.
-- A third door on `public/index.html`, and a page at `/price-tracker/` like `/restock/`, with `docs/icon.svg` copied to `public/brand/price-tracker.svg`.
-- Nav, footer, the page description and the privacy page where they list apps.
-
-Words for the door:
-
-> **Price Tracker**
-> *Watch a price at every shop. Buy when it's right.*
-> Found what you want? Add a link from each shop that has it. Price Tracker checks the prices every day and tells you when one moves.
-> - Any shop's website, side by side
-> - Tells you when it drops, goes on sale or hits your price
-> - Checked by your phone: nobody sees what you're watching
+**`plentysoftware.org`: done** by the Price Tracker chat, 9 December 2026 (Declan asked): the third door, `/price-tracker/`, the menus and the footers. It says "Android beta coming soon"; the Price Tracker chat adds the download links once 0.1.0 is out. Nothing to do.
 
 **F-Droid:** Declan to confirm. The Price Tracker chat suggested the Plenty repo rather than a new one, so there's no extra key. If so: an entry in `plenty-fdroid/tools/apps.py` so the repo picks it up, kept out of the "Part of Plenty Apps" rows and the Plenty Apps site pages. It's signed with the same release key.
 
 ## 5. Order
 
 1. Server, shared code and the Connect app, in the next Plenty Connect release.
-2. Website and F-Droid, once Price Tracker 0.1.0 is out.
+2. F-Droid, once Price Tracker 0.1.0 is out.
 3. Back to the Price Tracker chat for the new shared code.
