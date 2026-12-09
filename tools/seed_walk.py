@@ -58,16 +58,14 @@ if tap("Add something to watch"):
 # 3. links shared from the browser, the way Chrome shares a page (real shops' pages: on the normal phone only)
 links = [] if os.environ.get("PLENTY_SCREEN_VARIANT", "normal") != "normal" else [
     ("jbhifi", "https://www.jbhifi.com.au/products/samsung-s800d-s-series-ultra-slim-soundbar-black-2024"),
-    ("goodguys", "https://www.thegoodguys.com.au/fisher-and-paykel-10kg-front-load-washer-wh1060p4"),
+    ("goodguys", "https://www.thegoodguys.com.au/apple-airpods-pro-3-mfhp4xa"),
     ("harveynorman", "https://www.harveynorman.com.au/apple-airpods-pro-3.html"),
-    ("bunnings", "https://www.bunnings.com.au/ryobi-18v-one-hp-brushless-compact-drill-driver-2ah-kit_p1181046"),
-    ("officeworks", "https://www.officeworks.com.au/shop/officeworks/p/apple-airpods-4-apairpods4"),
 ]
 for name, url in links:
     adb("shell", "am", "force-stop", pkg)
     adb("shell", f"am start -a android.intent.action.SEND -t text/plain --es android.intent.extra.TEXT 'Look at this {url}' -n {pkg}/org.plentysoftware.pricetracker.MainActivity")
     time.sleep(5)
     tap("Something new")
-    time.sleep(50)
+    time.sleep(35)
     shot(f"shared-{name}")
 adb("shell", "am", "force-stop", pkg)

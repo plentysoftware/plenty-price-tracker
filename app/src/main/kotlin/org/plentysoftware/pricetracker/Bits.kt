@@ -104,7 +104,7 @@ object Bits {
         setTypeface(typeface, Typeface.BOLD)
         val dark = PlentyTheme.isDark(c)
         val bg = PlentyTheme.mix(colour, PlentyUi.cardColor(c), if (dark) 0.55f else 0.82f)
-        setTextColor(PlentyTheme.readableAccent(colour, bg, PlentyTheme.highContrast(c)))
+        setTextColor(PlentyTheme.readableAccent(colour, bg, true))
         setPadding(dp(c, 10), dp(c, 3), dp(c, 10), dp(c, 3))
         background = PlentyUi.rounded(c, bg, 10)
     }

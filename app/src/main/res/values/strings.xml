@@ -256,4 +256,6 @@
         <item quantity="one">Added %d thing</item>
         <item quantity="other">Added %d things</item>
     </plurals>
+    <!-- the shared first screen says "Part of Plenty Apps"; Price Tracker is its own thing -->
+    <string name="plenty_welcome_body">Watch a price at every shop, and buy when it\'s right. Made by Plenty Software.</string>
 </resources>

@@ -15,7 +15,6 @@ import org.plentysoftware.settings.SettingsRow
 import org.plentysoftware.settings.SettingsSection
 import org.plentysoftware.settings.SharedPages
 import org.plentysoftware.ui.PlentyBottomBar
-import org.plentysoftware.ui.PlentyUi
 
 /**
  * Price Tracker's settings: the same pages, names and order as every Plenty app (SharedPages.main). The main page is the
@@ -56,7 +55,14 @@ class SettingsActivity : TrackerActivity() {
                 overridePendingTransition(0, 0)
             }
             addContentView(b, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM))
-            PlentyUi.padForBottomBar(screen.binding.plentySettingsScroll, b, extraDp = 8)
+            // the last rows clear of the bar: space at the end of the rows themselves (the shared screen already keeps the
+            // scroll view's own space; two of them setting that would never agree, and the screen would never stop drawing)
+            val rows = screen.binding.plentySettingsHolder
+            val usual = rows.paddingBottom
+            b.addOnLayoutChangeListener { _, _, top, _, bottom, _, _, _, _ ->
+                val want = usual + (bottom - top)
+                if (rows.paddingBottom != want) rows.post { rows.setPadding(rows.paddingLeft, rows.paddingTop, rows.paddingRight, want) }
+            }
             bar = b
         }
     }
