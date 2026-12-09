@@ -59,7 +59,8 @@ object Reader {
         } catch (_: NotAllowed) {
             return Result(null, Problem.NOT_WEB)
         } catch (_: java.net.UnknownHostException) {
-            return Result(null, Problem.OFFLINE)
+            // a shop that's closed its website mustn't look like the phone being offline (that stops the whole check)
+            return Result(null, if (online(context)) Problem.GONE else Problem.OFFLINE)
         } catch (_: IOException) {
             // some shops hang up on anything that isn't a browser
             if (!online(context)) return Result(null, Problem.OFFLINE)
@@ -72,7 +73,7 @@ object Reader {
 
     private fun online(context: Context): Boolean = try {
         val cm = context.getSystemService(android.net.ConnectivityManager::class.java)
-        cm.getNetworkCapabilities(cm.activeNetwork)?.hasCapability(android.net.NetworkCapabilities.NET_CAPABILITY_INTERNET) == true
+        cm.getNetworkCapabilities(cm.activeNetwork)?.hasCapability(android.net.NetworkCapabilities.NET_CAPABILITY_VALIDATED) == true
     } catch (_: Exception) {
         true
     }
@@ -256,7 +257,7 @@ class HiddenBrowser private constructor(private val app: Context) {
         try {
             if (!Reader.isPublic(url)) return Result(null, Problem.NOT_WEB)
         } catch (_: Exception) {
-            return Result(null, Problem.OFFLINE)
+            return Result(null, if (blocked) Problem.BLOCKED else Problem.OFFLINE)
         }
         target = url
         status = 200

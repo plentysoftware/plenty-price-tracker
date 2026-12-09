@@ -61,7 +61,7 @@ object Checks {
     fun more(c: Context) {
         try {
             WorkManager.getInstance(c).enqueueUniqueWork(MORE, ExistingWorkPolicy.REPLACE,
-                OneTimeWorkRequestBuilder<CheckWorker>().setInitialDelay(1, TimeUnit.MINUTES).setConstraints(net(TrackerPrefs(c))).build())
+                OneTimeWorkRequestBuilder<CheckWorker>().setInitialDelay(15, TimeUnit.MINUTES).setConstraints(net(TrackerPrefs(c))).build())
         } catch (_: Exception) {
         }
     }
