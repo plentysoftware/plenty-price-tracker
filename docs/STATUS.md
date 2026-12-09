@@ -2,12 +2,12 @@
 
 ## Version
 
-0.1.0 (beta), December 2026. Shared code: plenty-apps a1d4cc4.
+0.1.0 (beta), released 9 December 2026 (tag v0.1.0, APK on GitHub). Website has download links. Shared code: plenty-apps a1d4cc4.
 
 ## Next
 
-- Release 0.1.0: waiting for the signing secrets on GitHub.
-- Then swap "Android beta coming soon" for download links on plentysoftware.org (home page and /price-tracker/).
+- Declan: answer whether Price Tracker goes in the Plenty F-Droid repo.
+- Plenty Connect sync once the server and shared code know Price Tracker.
 
 ## Held (waiting for Declan's go)
 
