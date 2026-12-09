@@ -1,39 +1,12 @@
-# build-p1-first: failure
+# build-p1-first: success
 
-- commit: 0dc2208f561c8fd661769d6200fcd4d3b1e270ea
+- commit: 0b3aff492882f34045fe6b1f2355adc028bc689e
 - ref: p1-first
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/48194049587
-- time: 2026-12-09T00:18:00Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/48195231066
+- time: 2026-12-09T00:29:39Z
 
 ## Errors
 ```
-e: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/ItemActivity.kt:210:47 Argument type mismatch: actual type is 'Int', but 'String' was expected.
-
-> Task :app:compileFossReleaseKotlin FAILED
-
-> Task :app:compileFossDebugKotlin FAILED
-e: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/ItemActivity.kt:210:47 Argument type mismatch: actual type is 'Int', but 'String' was expected.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796775233781.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/build/reports/problems/problems-report.html
-
-FAILURE: Build completed with 2 failures.
-
-1: Task failed with an exception.
------------
-* What went wrong:
-Execution failed for task ':app:compileFossReleaseKotlin' (registered by plugin 'com.android.internal.application').
-> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: ARGUMENT_TYPE_MISMATCH
-       Kotlin compiler error
-         Argument type mismatch: actual type is 'Int', but 'String' was expected.
---
-* What went wrong:
-Execution failed for task ':app:compileFossDebugKotlin' (registered by plugin 'com.android.internal.application').
-> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: ARGUMENT_TYPE_MISMATCH
-       Kotlin compiler error
-         Argument type mismatch: actual type is 'Int', but 'String' was expected.
 ```
 ## End of the log
 ```
@@ -90,64 +63,61 @@ w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-app
 w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:366:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:426:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
 
+> Task :plenty-apps:commons:compileReleaseJavaWithJavac
 > Task :plenty-apps:commons:compileDebugJavaWithJavac
 > Task :plenty-apps:commons:compressDebugJavaRes
-> Task :plenty-apps:commons:bundleLibCompileToJarDebug
-> Task :plenty-apps:commons:bundleLibRuntimeToJarDebug
-> Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
-> Task :plenty-apps:commons:compileReleaseJavaWithJavac
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
+> Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
+> Task :plenty-apps:commons:bundleLibRuntimeToJarDebug
 > Task :plenty-apps:commons:bundleLibCompileToJarRelease
 > Task :plenty-apps:commons:compressReleaseJavaRes
 > Task :plenty-apps:commons:bundleLibRuntimeToJarRelease
+> Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
+> Task :app:mergeLibDexFossDebug
 
 > Task :app:compileFossReleaseKotlin
-e: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/ItemActivity.kt:210:47 Argument type mismatch: actual type is 'Int', but 'String' was expected.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/Bits.kt:203:22 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/Chart.kt:20:148 'field scaledDensity: Float' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/PageReader.kt:143:64 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/PageReader.kt:164:58 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
 
-> Task :app:compileFossReleaseKotlin FAILED
+> Task :app:compileFossDebugKotlin
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/Bits.kt:203:22 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/Chart.kt:20:148 'field scaledDensity: Float' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/PageReader.kt:143:64 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/PageReader.kt:164:58 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
 
-> Task :app:compileFossDebugKotlin FAILED
-e: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/ItemActivity.kt:210:47 Argument type mismatch: actual type is 'Int', but 'String' was expected.
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796775233781.json
+> Task :app:compileFossReleaseJavaWithJavac
+> Task :app:compileFossDebugJavaWithJavac
+> Task :app:compressFossDebugJavaRes
+> Task :app:mergeFossDebugJavaResource
+> Task :app:dexBuilderFossDebug
+> Task :app:bundleFossDebugClassesToRuntimeJar
+> Task :app:bundleFossDebugClassesToCompileJar
+> Task :app:mergeProjectDexFossDebug
+> Task :app:mergeFossReleaseGeneratedProguardFiles
+> Task :app:compressFossReleaseJavaRes
+> Task :app:mergeFossReleaseJavaResource
+> Task :app:packageFossDebug
+> Task :app:createFossDebugApkListingFileRedirect
+> Task :app:assembleFossDebug
+> Task :app:expandFossReleaseArtProfileWildcards
+> Task :app:compileFossDebugUnitTestKotlin
+> Task :app:compileFossDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:compressFossDebugUnitTestJavaRes
+> Task :app:extractFossDebugUnitTestJavaRes
+> Task :app:testFossDebugUnitTest
+> Task :app:minifyFossReleaseWithR8
+> Task :app:convertShrunkResourcesToBinaryFossRelease
+> Task :app:compileFossReleaseArtProfile
+> Task :app:optimizeFossReleaseResources
+> Task :app:packageFossRelease
+> Task :app:createFossReleaseApkListingFileRedirect
+> Task :app:assembleFossRelease
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796775688671.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/build/reports/problems/problems-report.html
-
-FAILURE: Build completed with 2 failures.
-
-1: Task failed with an exception.
------------
-* What went wrong:
-Execution failed for task ':app:compileFossReleaseKotlin' (registered by plugin 'com.android.internal.application').
-> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: ARGUMENT_TYPE_MISMATCH
-       Kotlin compiler error
-         Argument type mismatch: actual type is 'Int', but 'String' was expected.
-         Location: /home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/ItemActivity.kt:210
-
-* Try:
-> Run with --stacktrace option to get the stack trace.
-> Run with --info or --debug option to get more log output.
-> Run with --scan to get full insights from a Build Scan (powered by Develocity).
-> Get more help at https://help.gradle.org.
-==============================================================================
-
-2: Task failed with an exception.
------------
-* What went wrong:
-Execution failed for task ':app:compileFossDebugKotlin' (registered by plugin 'com.android.internal.application').
-> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
-   > Kotlin compiler: ARGUMENT_TYPE_MISMATCH
-       Kotlin compiler error
-         Argument type mismatch: actual type is 'Int', but 'String' was expected.
-         Location: /home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/ItemActivity.kt:210
-
-* Try:
-> Run with --stacktrace option to get the stack trace.
-> Run with --info or --debug option to get more log output.
-> Run with --scan to get full insights from a Build Scan (powered by Develocity).
-> Get more help at https://help.gradle.org.
-==============================================================================
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
@@ -155,6 +125,9 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD FAILED in 4m 11s
-114 actionable tasks: 114 executed
+BUILD SUCCESSFUL in 8m 12s
+139 actionable tasks: 139 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+<testsuite name="org.plentysoftware.pricetracker.ModelTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-09T00:27:33.078Z" hostname="runnervm5g69j" time="0.238">
+<testsuite name="org.plentysoftware.pricetracker.PageReaderTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-09T00:27:33.323Z" hostname="runnervm5g69j" time="0.059">
 ```
