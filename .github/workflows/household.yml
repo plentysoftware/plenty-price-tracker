@@ -1,0 +1,20 @@
+name: Household
+# Joins this app to a test Plenty Connect household on an Android emulator and goes through every screen, joined
+# (the shared workflow and its test household are in plentysoftware/plenty-apps). By hand only until the Plenty Connect server knows Price Tracker (docs/PLENTY-CONNECT-HANDOVER.md); then add the push trigger back, as in the other apps.
+# Screenshots and a report go to the ci-results branch (folder "household").
+on:
+  workflow_dispatch:
+concurrency:
+  group: household-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  household:
+    uses: plentysoftware/plenty-apps/.github/workflows/household.yml@main
+    with:
+      build: ':app:assembleFossDebug'
+      apk: 'app/build/outputs/apk/foss/debug'
+      dir: '.'
+      name: ${{ github.ref_name == 'main' && 'household' || format('household-{0}', github.ref_name) }}
+      shared: 'plenty-apps'
