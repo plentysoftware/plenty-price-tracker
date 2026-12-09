@@ -1,9 +1,9 @@
 # build-p1-first: success
 
-- commit: 0b3aff492882f34045fe6b1f2355adc028bc689e
+- commit: faa7398d63102c55433398a56ff9aee8426484a1
 - ref: p1-first
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/48195231066
-- time: 2026-12-09T00:29:39Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/48201298170
+- time: 2026-12-09T01:10:52Z
 
 ## Errors
 ```
@@ -88,25 +88,25 @@ w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/ma
 w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/PageReader.kt:143:64 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
 w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/PageReader.kt:164:58 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
 
-> Task :app:compileFossReleaseJavaWithJavac
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
 > Task :app:mergeFossDebugJavaResource
 > Task :app:dexBuilderFossDebug
 > Task :app:bundleFossDebugClassesToRuntimeJar
 > Task :app:bundleFossDebugClassesToCompileJar
+> Task :app:compileFossReleaseJavaWithJavac
 > Task :app:mergeProjectDexFossDebug
 > Task :app:mergeFossReleaseGeneratedProguardFiles
 > Task :app:compressFossReleaseJavaRes
-> Task :app:mergeFossReleaseJavaResource
+> Task :app:compileFossDebugUnitTestKotlin
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-> Task :app:expandFossReleaseArtProfileWildcards
-> Task :app:compileFossDebugUnitTestKotlin
 > Task :app:compileFossDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:mergeFossReleaseJavaResource
 > Task :app:compressFossDebugUnitTestJavaRes
 > Task :app:extractFossDebugUnitTestJavaRes
+> Task :app:expandFossReleaseArtProfileWildcards
 > Task :app:testFossDebugUnitTest
 > Task :app:minifyFossReleaseWithR8
 > Task :app:convertShrunkResourcesToBinaryFossRelease
@@ -115,7 +115,7 @@ w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/ma
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796775688671.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796778141249.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/build/reports/problems/problems-report.html
 
@@ -125,9 +125,9 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 8m 12s
+BUILD SUCCESSFUL in 8m 31s
 139 actionable tasks: 139 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-<testsuite name="org.plentysoftware.pricetracker.ModelTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-09T00:27:33.078Z" hostname="runnervm5g69j" time="0.238">
-<testsuite name="org.plentysoftware.pricetracker.PageReaderTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-09T00:27:33.323Z" hostname="runnervm5g69j" time="0.059">
+<testsuite name="org.plentysoftware.pricetracker.ModelTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-09T01:08:25.327Z" hostname="runnervm5g69j" time="0.1">
+<testsuite name="org.plentysoftware.pricetracker.PageReaderTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-09T01:08:25.432Z" hostname="runnervm5g69j" time="0.043">
 ```
