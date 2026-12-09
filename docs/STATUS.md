@@ -10,7 +10,7 @@
 
 ## Known limits
 
-- Some shops turn apps away (JB Hi-Fi has bot protection). The hidden browser gets past some of it; otherwise Read the price with me, or Type the price.
+- Read correctly in the emulator check: JB Hi-Fi, Harvey Norman and The Good Guys. Bunnings turned the app away. For those: Read the price with me, or Type the price.
 - Plenty Connect sync waits for the server and shared code to know Price Tracker (docs/PLENTY-CONNECT-HANDOVER.md). Until then the app says the server needs an update.
 
 ## Click-test first
