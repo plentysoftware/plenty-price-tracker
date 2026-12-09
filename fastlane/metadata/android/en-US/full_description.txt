@@ -1,0 +1,19 @@
+Found what you want at a few shops? Add a link from each one. Price Tracker checks the prices every day and tells you when one moves.
+
+<b>What it does</b>
+<ul>
+<li><b>Watching:</b> each thing with its best price now, which shop has it, and what changed.</li>
+<li><b>Alerts:</b> any change up or down, at or below your price, on sale, the lowest yet, or back in stock.</li>
+<li><b>Price history:</b> a line for each shop, over 30 days, 3 months or all of it.</li>
+<li><b>Any shop's website:</b> paste links, or share a page from your browser.</li>
+<li><b>Archive:</b> what you bought, what you paid and what you saved.</li>
+<li><b>Sync, if you want it:</b> your own Plenty Connect server, your other phone over Wi-Fi, or a folder. The server only keeps your list and settings; it never looks up prices.</li>
+<li><b>Yours to take:</b> backups, a spreadsheet of every price, and Move to a new phone.</li>
+</ul>
+
+<b>Private</b>
+Your phone opens only the shop pages you add, over https, the way a browser would. No account, no ads, no tracking, and nothing goes to Plenty Software.
+
+Some shops turn apps away. For those, open the shop's page in the app and read the price with it, or type the price in yourself.
+
+This is a beta (versions 0.x). Back up anything important.
