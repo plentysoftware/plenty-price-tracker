@@ -207,7 +207,7 @@ class ItemActivity : TrackerActivity() {
             setPadding(Bits.dp(this@ItemActivity, 16), 0, Bits.dp(this@ItemActivity, 16), 0)
             val a = t.alerts
             val screen = this@ItemActivity
-            fun set(x: Alerts) = store.update(id) { it.copy(alerts = x) }
+            fun set(x: Alerts) = store.update(screen.id) { it.copy(alerts = x) }
             AlertRows.rows(screen, a, t.best()?.currency.orEmpty(), ::set).forEach { addView(it, LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)) }
         })
     }
