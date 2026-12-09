@@ -1,0 +1,133 @@
+# screens-p1-first-small-phone: success
+
+- commit: 0b3aff492882f34045fe6b1f2355adc028bc689e
+- ref: p1-first
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/48195231522
+- time: 2026-12-09T00:51:08Z
+
+## Errors
+```
+```
+## End of the log
+```
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:40 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/interfaces/ItemMoveCallback.kt:23:64 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:68:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/SimpleContact.kt:88:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:242:34 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/models/contacts/Contact.kt:261:38 'static fun compare(p0: String!, p1: String!): Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/FingerprintTab.kt:22:35 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:20:37 'constructor(): Handler' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/MyRecyclerView.kt:232:23 'val adapterPosition: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/RenamePatternTab.kt:135:24 Java type mismatch: inferred type is 'Date?', but 'Date' was expected.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuItemPopup.kt:124:50 'val width: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:35 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/fossify/commons/views/bottomactionmenu/BottomActionMenuView.kt:144:50 'val width: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:253:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/ConnectJoinActivity.kt:266:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/connect/FamilyContacts.kt:332:24 Unnecessary non-null assertion (!!) on a non-null receiver of type 'JsonObject'.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:54:13 'lateinit' is unnecessary: definitely initialized in constructors.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:55:13 'lateinit' is unnecessary: definitely initialized in constructors.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:56:13 'lateinit' is unnecessary: definitely initialized in constructors.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ColourDialog.kt:57:13 'lateinit' is unnecessary: definitely initialized in constructors.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/ConnectPage.kt:218:37 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsFile.kt:247:25 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:489:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/settings/PlentySettingsScreen.kt:574:13 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyEverything.kt:590:26 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/share/PlentyTransferActivity.kt:333:52 Condition is always 'true'.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/sync/SyncCore.kt:284:33 Unnecessary non-null assertion (!!) on a non-null receiver of type 'Pair<String, FileRef>'.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/theme/PlentyRegion.kt:84:45 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/ui/PlentyUi.kt:436:30 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:155:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:156:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:344:20 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:366:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-apps/commons/src/main/kotlin/org/plentysoftware/welcome/PlentyWelcome.kt:426:32 'fun announceForAccessibility(p0: CharSequence!): Unit' is deprecated. Deprecated in Java.
+
+> Task :plenty-apps:commons:compileDebugJavaWithJavac
+> Task :plenty-apps:commons:compressDebugJavaRes
+> Task :plenty-apps:commons:bundleLibCompileToJarDebug
+> Task :plenty-apps:commons:bundleLibRuntimeToDirDebug
+> Task :app:mergeLibDexFossDebug
+
+> Task :app:compileFossDebugKotlin
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/Bits.kt:203:22 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/Chart.kt:20:148 'field scaledDensity: Float' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/PageReader.kt:143:64 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
+w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/main/kotlin/org/plentysoftware/pricetracker/PageReader.kt:164:58 'when' expression over a subject of type 'Any?' is not exhaustive. Add a 'null' or 'else' branch.
+
+> Task :app:compileFossDebugJavaWithJavac
+> Task :app:compressFossDebugJavaRes
+> Task :app:mergeFossDebugJavaResource
+> Task :app:dexBuilderFossDebug
+> Task :app:mergeProjectDexFossDebug
+> Task :app:packageFossDebug
+> Task :app:createFossDebugApkListingFileRedirect
+> Task :app:assembleFossDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796775692396.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 3m 46s
+62 actionable tasks: 62 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+Screen: small-phone, 720x1280, text 1x
+
+## light
+
+- test data from tools/screens_seed.sh: added
+- light: main screen: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
+- light: tab Watching, tab 1 of 3: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
+- light: tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
+- Settings > Check prices now: **nothing happened**
+- Settings > Sort: **nothing happened**
+- Settings > Dropped: **nothing happened**
+- Settings > On sale: **nothing happened**
+- Settings > Went up: **nothing happened**
+- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449: opened a new screen
+- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 > Sync with your other phone, Off: opened a new screen
+- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 > About Sync with your other phone: opened a dialog
+- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 > Sync through a folder, Off: opened a new screen
+- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 > About Sync through a folder: opened a dialog
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday: opened a new screen
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > Edit: opened a new screen
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > More: opened a new screen
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > 3 months: **nothing happened**
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > All: **nothing happened**
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > JB Hi-Fi. AUD $1,299. The page is gone. On sale, was AUD $1,449. Checked today, 12:31 am: opened a dialog
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > Harvey Norman. AUD $1,349. The page is gone. Checked today, 12:31 am: opened a dialog
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > The Good Guys. AUD $1,399. The page is gone. On sale, was AUD $1,499. Checked today, 12:31 am: opened a dialog
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > Add a shop: opened a new screen
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > It drops to my price, AUD $1,250: changed something on the page
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > It drops to my price: opened a dialog
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > It's the lowest yet: changed something on the page
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > It's back in stock: changed something on the page
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > I bought it: opened a dialog
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday > Stop watching: opened a new screen
+
+## dark (true black)
+
+- test data from tools/screens_seed.sh: added
+- dark (true black): main screen: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
+- dark (true black): tab Watching, tab 1 of 3: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
+- dark (true black): tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
+- Settings > Check prices now: **nothing happened**
+- Settings > Sort: **nothing happened**
+- Settings > Dropped: **nothing happened**
+- Settings > On sale: **nothing happened**
+- Settings > Went up: **nothing happened**
+- Settings > Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449: opened a new screen
+- Settings > Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday: opened a new screen
+
+## The icon on the home screen
+
+12 problems
+```
