@@ -1,9 +1,9 @@
 # build-main: success
 
-- commit: 8cd632f427c4d686ac556b1b1ba0d544710bed72
+- commit: bd41a0d5cdeb3338b2924e963517002b80964418
 - ref: main
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/48207803012
-- time: 2026-12-09T01:56:42Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49176168730
+- time: 2026-12-13T23:29:05Z
 
 ## Errors
 ```
@@ -67,8 +67,8 @@ w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-app
 > Task :plenty-apps:commons:compileDebugJavaWithJavac
 > Task :plenty-apps:commons:compressDebugJavaRes
 > Task :plenty-apps:commons:mergeReleaseGeneratedProguardFiles
-> Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:exportReleaseConsumerProguardFiles
+> Task :plenty-apps:commons:bundleLibCompileToJarDebug
 > Task :plenty-apps:commons:bundleLibRuntimeToJarDebug
 > Task :plenty-apps:commons:bundleLibCompileToJarRelease
 > Task :plenty-apps:commons:compressReleaseJavaRes
@@ -91,23 +91,23 @@ w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/ma
 > Task :app:compileFossDebugJavaWithJavac
 > Task :app:compressFossDebugJavaRes
 > Task :app:mergeFossDebugJavaResource
-> Task :app:mergeLibDexFossDebug
 > Task :app:dexBuilderFossDebug
-> Task :app:bundleFossDebugClassesToCompileJar
 > Task :app:bundleFossDebugClassesToRuntimeJar
+> Task :app:bundleFossDebugClassesToCompileJar
 > Task :app:mergeProjectDexFossDebug
 > Task :app:mergeFossReleaseGeneratedProguardFiles
 > Task :app:compressFossReleaseJavaRes
 > Task :app:mergeFossReleaseJavaResource
-> Task :app:packageFossDebug
-> Task :app:createFossDebugApkListingFileRedirect
-> Task :app:assembleFossDebug
-> Task :app:expandFossReleaseArtProfileWildcards
 > Task :app:compileFossDebugUnitTestKotlin
 > Task :app:compileFossDebugUnitTestJavaWithJavac NO-SOURCE
 > Task :app:compressFossDebugUnitTestJavaRes
 > Task :app:extractFossDebugUnitTestJavaRes
+> Task :app:expandFossReleaseArtProfileWildcards
 > Task :app:testFossDebugUnitTest
+> Task :app:mergeLibDexFossDebug
+> Task :app:packageFossDebug
+> Task :app:createFossDebugApkListingFileRedirect
+> Task :app:assembleFossDebug
 > Task :app:minifyFossReleaseWithR8
 > Task :app:convertShrunkResourcesToBinaryFossRelease
 > Task :app:compileFossReleaseArtProfile
@@ -115,7 +115,7 @@ w: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/app/src/ma
 > Task :app:packageFossRelease
 > Task :app:createFossReleaseApkListingFileRedirect
 > Task :app:assembleFossRelease
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1796780881975.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1797204230814.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/build/reports/problems/problems-report.html
 
@@ -125,9 +125,9 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 8m 36s
+BUILD SUCCESSFUL in 5m 10s
 139 actionable tasks: 139 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-<testsuite name="org.plentysoftware.pricetracker.ModelTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-09T01:54:16.327Z" hostname="runnervm5g69j" time="0.271">
-<testsuite name="org.plentysoftware.pricetracker.PageReaderTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-09T01:54:16.611Z" hostname="runnervm5g69j" time="0.09">
+<testsuite name="org.plentysoftware.pricetracker.ModelTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-13T23:26:48.628Z" hostname="runnervm5g69j" time="0.235">
+<testsuite name="org.plentysoftware.pricetracker.PageReaderTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-13T23:26:48.880Z" hostname="runnervm5g69j" time="0.092">
 ```
