@@ -1,9 +1,9 @@
 # screens: success
 
-- commit: 8cd632f427c4d686ac556b1b1ba0d544710bed72
+- commit: bd41a0d5cdeb3338b2924e963517002b80964418
 - ref: main
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/48207803674
-- time: 2026-12-09T02:33:00Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49176168978
+- time: 2026-12-14T05:10:57Z
 
 ## Errors
 ```
@@ -13,7 +13,7 @@
 > Task :app:packageFossDebug
 > Task :app:createFossDebugApkListingFileRedirect
 > Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796780885595.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1797203520547.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/build/reports/problems/problems-report.html
 
@@ -23,7 +23,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 5m 37s
+BUILD SUCCESSFUL in 2m 20s
 62 actionable tasks: 62 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 Screen: normal, 1080x2400, text 1x
@@ -34,7 +34,7 @@ Screen: normal, 1080x2400, text 1x
 - light: main screen: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
 - light: main screen: opened Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday
 - light: tab Watching, tab 1 of 3: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-- light: tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
+- light: tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60
 - Settings > Plenty Connect: opened a new screen
 - Settings > Plenty Connect > Scan the QR code: opened a dialog
 - Settings > Plenty Connect > About Scan the QR code: opened a dialog
@@ -115,7 +115,7 @@ Screen: normal, 1080x2400, text 1x
 - dark (true black): main screen: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
 - dark (true black): main screen: opened Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday
 - dark (true black): tab Watching, tab 1 of 3: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-- dark (true black): tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
+- dark (true black): tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60
 - Settings > Plenty Connect: opened a new screen
 - Settings > Other ways to sync: opened a new screen
 - Settings > Your data: opened a new screen
