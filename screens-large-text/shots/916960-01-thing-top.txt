@@ -13,5 +13,5 @@ TextView: Lowest AUD $1,299 · Highest AUD $1,499 · Dashed line: your price, AU
 TextView: SHOPS
 TextView: JB Hi-Fi
 TextView: On sale, was AUD $1,449
-Checked today, 1:57 am
+Checked today, 2:56 am
 TextView: AUD $1,299

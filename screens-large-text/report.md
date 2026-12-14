@@ -65,16 +65,16 @@ light: tab Watching, tab 1 of 3: Headphones. AUD $399. The Good Guys · best of 
 ![light: tab Archive, tab 2 of 3](shots/016-light-tab-archive-tab-2-of-3.png)  
 light: tab Archive, tab 2 of 3
 
-![light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60](shots/017-light-tab-archive-tab-2-of-3-air-fryer-harvey-norman-11-14-2.png)  
-light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
+![light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60](shots/017-light-tab-archive-tab-2-of-3-air-fryer-harvey-norman-11-19-2.png)  
+light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60
 
-- light: tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
+- light: tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60
 
-![light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60 > Edit](shots/018-light-tab-archive-tab-2-of-3-air-fryer-harvey-norman-11-14-2.png)  
-light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60 > Edit
+![light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60 > Edit](shots/018-light-tab-archive-tab-2-of-3-air-fryer-harvey-norman-11-19-2.png)  
+light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60 > Edit
 
-![light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60 > More (changed)](shots/019-light-tab-archive-tab-2-of-3-air-fryer-harvey-norman-11-14-2.png)  
-light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60 > More (changed)
+![light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60 > More (changed)](shots/019-light-tab-archive-tab-2-of-3-air-fryer-harvey-norman-11-19-2.png)  
+light: tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60 > More (changed)
 
 ![light: tab Settings, tab 3 of 3](shots/020-light-tab-settings-tab-3-of-3.png)  
 light: tab Settings, tab 3 of 3
@@ -467,16 +467,16 @@ dark (true black): tab Watching, tab 1 of 3: Headphones. AUD $399. The Good Guys
 ![dark (true black): tab Archive, tab 2 of 3](shots/100-dark-true-black-tab-archive-tab-2-of-3.png)  
 dark (true black): tab Archive, tab 2 of 3
 
-![dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60](shots/101-dark-true-black-tab-archive-tab-2-of-3-air-fryer-harvey-norm.png)  
-dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
+![dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60](shots/101-dark-true-black-tab-archive-tab-2-of-3-air-fryer-harvey-norm.png)  
+dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60
 
-- dark (true black): tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
+- dark (true black): tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60
 
-![dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60 > Edit](shots/102-dark-true-black-tab-archive-tab-2-of-3-air-fryer-harvey-norm.png)  
-dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60 > Edit
+![dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60 > Edit](shots/102-dark-true-black-tab-archive-tab-2-of-3-air-fryer-harvey-norm.png)  
+dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60 > Edit
 
-![dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60 > More (changed)](shots/103-dark-true-black-tab-archive-tab-2-of-3-air-fryer-harvey-norm.png)  
-dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60 > More (changed)
+![dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60 > More (changed)](shots/103-dark-true-black-tab-archive-tab-2-of-3-air-fryer-harvey-norm.png)  
+dark (true black): tab Archive, tab 2 of 3: Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60 > More (changed)
 
 ![dark (true black): tab Settings, tab 3 of 3](shots/104-dark-true-black-tab-settings-tab-3-of-3.png)  
 dark (true black): tab Settings, tab 3 of 3
