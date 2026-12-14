@@ -1,9 +1,9 @@
 # screens-tablet: success
 
-- commit: 8cd632f427c4d686ac556b1b1ba0d544710bed72
+- commit: bd41a0d5cdeb3338b2924e963517002b80964418
 - ref: main
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/48207803674
-- time: 2026-12-09T02:41:44Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49176168978
+- time: 2026-12-14T05:01:52Z
 
 ## Errors
 ```
@@ -94,7 +94,7 @@
 - Settings > Format > About Temperature: opened a dialog
 - Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
 - Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/09/2026: opened a dialog
+- Settings > Format > Date format, Region default: 12/14/2026: opened a dialog
 - Settings > Format > About Date format: opened a dialog
 - Settings > Format > Time format, Region default: 12-hour: opened a dialog
 - Settings > Format > About Time format: opened a dialog
@@ -111,7 +111,7 @@
 - dark (true black): main screen: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
 - dark (true black): main screen: opened Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday
 - dark (true black): tab Watching, tab 1 of 3: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-- dark (true black): tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/14/2026. Paid $139, saved $60
+- dark (true black): tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60
 - Settings > Plenty Connect: opened a new screen
 - Settings > Other ways to sync: opened a new screen
 - Settings > Your data: opened a new screen
