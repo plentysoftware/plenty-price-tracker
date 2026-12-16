@@ -31,7 +31,7 @@ None.
 - `009.png` dark: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 3 minutes ago: opened another app or Android's own screen
+  - Back up now, 4 minutes ago: opened another app or Android's own screen
 - `010.png` dark: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `011.png` dark: Settings › Recycle bin › Use the recycle bin (switched)
@@ -44,7 +44,7 @@ None.
   - At about, 7:00 am: opened a list of 9 choices
 - `015.png` dark: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 3:29 pm: did nothing on screen
+  - Last full check, Checked today, 3:55 pm: did nothing on screen
 - `016.png` dark: Settings › Shops
   - Shops: opened Shops
 - `017.png` dark: Settings › Notifications
