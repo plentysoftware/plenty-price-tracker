@@ -2,24 +2,27 @@
 
 ## Problems
 
-- normal: the join link didn't show a Join button
+None.
 
 ## normal
 
-- `001.png` normal: first open 1
+- `001.png` normal: joining
 - `002.png` normal: main screen
 - `003.png` normal: Settings
 - `004.png` normal: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `005.png` normal: Settings › Plenty Connect › Paste a join link (over the page)
-  - Paste a join link: opened a dialog
-- `006.png` normal: Settings › Other ways to sync (over the page)
+- `005.png` normal: Settings › Plenty Connect › Sync now (over the page)
+  - Sync now: changed the page
+- `006.png` normal: Settings › Plenty Connect › Sync in the background, Every 15 minutes (over the page)
+  - Sync in the background, Every 15 minutes: opened a dialog
+  - Encrypted link, On: did nothing on screen
+- `007.png` normal: Settings › Other ways to sync (over the page)
   - Other ways to sync: changed the page
-- `007.png` normal: Settings › Your data
+- `008.png` normal: Settings › Your data
   - Your data: opened Your data
   - Choose what to export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `008.png` normal: Settings › Your data › Transfer between devices
+- `009.png` normal: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: did nothing on screen
   - Share: opened another app or Android's own screen
@@ -28,123 +31,123 @@
   - Scan another device's code: did nothing on screen
   - Save prices as a spreadsheet: opened another app or Android's own screen
   - What's stored: did nothing on screen
-- `009.png` normal: Settings › Backups
+- `010.png` normal: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 5 minutes ago: opened another app or Android's own screen
-- `010.png` normal: Settings › Recycle bin
+  - Back up now, 4 minutes ago: opened another app or Android's own screen
+- `011.png` normal: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `011.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
+- `012.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `012.png` normal: Settings › Price checks
+- `013.png` normal: Settings › Price checks
   - Price checks: opened Price checks
-- `013.png` normal: Settings › Price checks › Check prices, Every 24 hours (over the page)
+- `014.png` normal: Settings › Price checks › Check prices, Every 24 hours (over the page)
   - Check prices, Every 24 hours: opened a dialog
-- `014.png` normal: Settings › Price checks › At about, 7:00 am (a list of 9)
+- `015.png` normal: Settings › Price checks › At about, 7:00 am (a list of 9)
   - At about, 7:00 am: opened a list of 9 choices
-- `015.png` normal: Settings › Price checks › Only on Wi-Fi (switched)
+- `016.png` normal: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 3:57 pm: did nothing on screen
-- `016.png` normal: Settings › Shops
+  - Last full check, Checked today, 4:22 pm: did nothing on screen
+- `017.png` normal: Settings › Shops
   - Shops: opened Shops
-- `017.png` normal: Settings › Notifications
+- `018.png` normal: Settings › Notifications
   - Notifications: opened Notifications
-- `018.png` normal: Settings › Notifications › It goes on sale (switched)
+- `019.png` normal: Settings › Notifications › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `019.png` normal: Settings › Notifications › Any price changes (switched)
+- `020.png` normal: Settings › Notifications › Any price changes (switched)
   - Any price changes: switched on, then back
-- `020.png` normal: Settings › Notifications › It's the lowest yet (switched)
+- `021.png` normal: Settings › Notifications › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `021.png` normal: Settings › Notifications › It's back in stock (switched)
+- `022.png` normal: Settings › Notifications › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `022.png` normal: Settings › Notifications › All in one notification (switched)
+- `023.png` normal: Settings › Notifications › All in one notification (switched)
   - All in one notification: switched on, then back
-- `023.png` normal: Settings › Notifications › Quiet time (switched)
+- `024.png` normal: Settings › Notifications › Quiet time (switched)
   - Quiet time: switched on, then back
-- `024.png` normal: Settings › Notifications › From, 9:00 pm (a list of 9)
+- `025.png` normal: Settings › Notifications › From, 9:00 pm (a list of 9)
   - From, 9:00 pm: opened a list of 9 choices
-- `025.png` normal: Settings › Notifications › Until, 7:00 am (a list of 9)
+- `026.png` normal: Settings › Notifications › Until, 7:00 am (a list of 9)
   - Until, 7:00 am: opened a list of 9 choices
-- `026.png` normal: Settings › Notifications › When a price can't be read (switched)
+- `027.png` normal: Settings › Notifications › When a price can't be read (switched)
   - When a price can't be read: switched on, then back
   - Notification settings: opened another app or Android's own screen
-- `027.png` normal: Settings › Permissions
+- `028.png` normal: Settings › Permissions
   - Permissions: opened Permissions
   - Notifications, Allowed: did nothing on screen
   - App permissions: opened another app or Android's own screen
-- `028.png` normal: Settings › Make it yours
+- `029.png` normal: Settings › Make it yours
   - Make it yours: opened Make it yours
   - Add the Watching widget: opened another app or Android's own screen
-- `029.png` normal: Settings › Make it yours › Widget style, Match the app (over the page)
+- `030.png` normal: Settings › Make it yours › Widget style, Match the app (over the page)
   - Widget style, Match the app: opened a dialog
-- `030.png` normal: Settings › Make it yours › Theme, Follow phone (over the page)
+- `031.png` normal: Settings › Make it yours › Theme, Follow phone (over the page)
   - Theme, Follow phone: opened a dialog
-- `031.png` normal: Settings › Make it yours › App colour (a list of 10)
+- `032.png` normal: Settings › Make it yours › App colour (a list of 10)
   - App colour: opened a list of 10 choices
-- `032.png` normal: Settings › Make it yours › Accent (a list of 10)
+- `033.png` normal: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
-- `033.png` normal: Settings › Make it yours › Same colours in every Plenty app (switched)
+- `034.png` normal: Settings › Make it yours › Same colours in every Plenty app (switched)
   - Same colours in every Plenty app: switched on, then back
-- `034.png` normal: Settings › Make it yours › Style, Plenty (over the page)
+- `035.png` normal: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
-- `035.png` normal: Settings › Make it yours › Corners, Round (over the page)
+- `036.png` normal: Settings › Make it yours › Corners, Round (over the page)
   - Corners, Round: opened a dialog
-- `036.png` normal: Settings › Make it yours › Spacing, Normal (over the page)
+- `037.png` normal: Settings › Make it yours › Spacing, Normal (over the page)
   - Spacing, Normal: opened a dialog
-- `037.png` normal: Settings › Make it yours › Names under the tabs, Always (over the page)
+- `038.png` normal: Settings › Make it yours › Names under the tabs, Always (over the page)
   - Names under the tabs, Always: opened a dialog
-- `038.png` normal: Settings › Accessibility
+- `039.png` normal: Settings › Accessibility
   - Accessibility: opened Accessibility
-- `039.png` normal: Settings › Accessibility › Text size, Normal (over the page)
+- `040.png` normal: Settings › Accessibility › Text size, Normal (over the page)
   - Text size, Normal: opened a dialog
-- `040.png` normal: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+- `041.png` normal: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
   - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
-- `041.png` normal: Settings › Accessibility › Bold text (switched)
+- `042.png` normal: Settings › Accessibility › Bold text (switched)
   - Bold text: switched on, then back
-- `042.png` normal: Settings › Accessibility › High contrast (switched)
+- `043.png` normal: Settings › Accessibility › High contrast (switched)
   - High contrast: switched on, then back
-- `043.png` normal: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+- `044.png` normal: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
   - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
-- `044.png` normal: Settings › Accessibility › Easier reading spacing (switched)
+- `045.png` normal: Settings › Accessibility › Easier reading spacing (switched)
   - Easier reading spacing: switched on, then back
-- `045.png` normal: Settings › Accessibility › Show ticks on switches (switched)
+- `046.png` normal: Settings › Accessibility › Show ticks on switches (switched)
   - Show ticks on switches: switched on, then back
-- `046.png` normal: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+- `047.png` normal: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
   - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
-- `047.png` normal: Settings › Accessibility › Bigger buttons (switched)
+- `048.png` normal: Settings › Accessibility › Bigger buttons (switched)
   - Bigger buttons: switched on, then back
-- `048.png` normal: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+- `049.png` normal: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
   - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
-- `049.png` normal: Settings › Accessibility › No swiping (switched)
+- `050.png` normal: Settings › Accessibility › No swiping (switched)
   - No swiping: switched on, then back
-- `050.png` normal: Settings › Accessibility › Less motion (switched)
+- `051.png` normal: Settings › Accessibility › Less motion (switched)
   - Less motion: switched on, then back
-- `051.png` normal: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+- `052.png` normal: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
   - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
-- `052.png` normal: Settings › Accessibility › Messages stay longer (switched)
+- `053.png` normal: Settings › Accessibility › Messages stay longer (switched)
   - Messages stay longer: switched on, then back
   - Phone's accessibility settings: did nothing on screen
-- `053.png` normal: Settings › Language and region
+- `054.png` normal: Settings › Language and region
   - Language and region: opened Language and region
-- `054.png` normal: Settings › Language and region › Language, English (over the page)
+- `055.png` normal: Settings › Language and region › Language, English (over the page)
   - Language, English: opened a dialog
-- `055.png` normal: Settings › Language and region › Region, As the phone: United States (a list of 9)
+- `056.png` normal: Settings › Language and region › Region, As the phone: United States (a list of 9)
   - Region, As the phone: United States: opened a list of 9 choices
-- `056.png` normal: Settings › Language and region › Format
+- `057.png` normal: Settings › Language and region › Format
   - Format: opened Format
-- `057.png` normal: Settings › Language and region › Format › Units, Region default: Imperial (over the page)
+- `058.png` normal: Settings › Language and region › Format › Units, Region default: Imperial (over the page)
   - Units, Region default: Imperial: opened a dialog
-- `058.png` normal: Settings › Language and region › Format › Temperature, Region default: Fahrenheit (°F) (over the page)
+- `059.png` normal: Settings › Language and region › Format › Temperature, Region default: Fahrenheit (°F) (over the page)
   - Temperature, Region default: Fahrenheit (°F): opened a dialog
-- `059.png` normal: Settings › Language and region › Format › Currency, Region default: USD (a list of 9)
+- `060.png` normal: Settings › Language and region › Format › Currency, Region default: USD (a list of 9)
   - Currency, Region default: USD: opened a list of 9 choices
-- `060.png` normal: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+- `061.png` normal: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
   - Thousands marks, $1,234.00: opened a dialog
-- `061.png` normal: Settings › Language and region › Format › Date format, Region default: 12/16/2026 (a list of 9)
+- `062.png` normal: Settings › Language and region › Format › Date format, Region default: 12/16/2026 (a list of 9)
   - Date format, Region default: 12/16/2026: opened a list of 9 choices
-- `062.png` normal: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+- `063.png` normal: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
-- `063.png` normal: Settings › Language and region › Format › First day of the week, Region default: Sunday (over the page)
+- `064.png` normal: Settings › Language and region › Format › First day of the week, Region default: Sunday (over the page)
   - First day of the week, Region default: Sunday: opened a dialog
 
 ## Server log
