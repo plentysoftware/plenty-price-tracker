@@ -192,3 +192,29 @@ fn stock_words() {
     assert_eq!(Problem::of("no-price"), Some(Problem::NoPrice));
     assert_eq!(Problem::words_for("odd"), crate::words::w("pt_p_odd"));
 }
+
+#[test]
+fn not_found_pages_and_turned_away_pages() {
+    for page in [
+        "Page Not Found | Example Shop | Sorry",
+        "404 | Example Shop",
+        "Example Shop | The page you\u{2019}re looking for isn\u{2019}t here",
+        "Error 404 | Oops",
+    ] {
+        assert!(looks_like_not_found(page), "{page}");
+    }
+    for page in [
+        "404 Gaming Mouse | Example Shop | $79",
+        "Apple AirPods 4 | JB Hi-Fi | $249",
+        " | ",
+    ] {
+        assert!(!looks_like_not_found(page), "{page}");
+    }
+    assert_eq!(
+        title_words("<html><head><title>Page not found</title></head><body><h1 class=\"x\">Oops! <span>Gone</span></h1>"),
+        "Page not found | Oops! Gone"
+    );
+    assert!(looks_like_check("429 Too Many Requests | Try again later"));
+    assert!(looks_like_check("Attention Required! | Cloudflare"));
+    assert!(!looks_like_check("Apple AirPods 4 | JB Hi-Fi"));
+}

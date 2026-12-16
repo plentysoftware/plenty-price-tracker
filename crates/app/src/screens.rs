@@ -229,7 +229,12 @@ pub fn show_list(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
         let mut cards = Vec::new();
         for c in g.cards {
             let pic = picture(st, &c.id);
+            let spoken = c.spoken(&w(match c.arrow {
+                Arrow::Up => "pt_up_label",
+                _ => "pt_down_label",
+            }));
             cards.push(CardData {
+                spoken: spoken.into(),
                 id: c.id.into(),
                 name: c.name.into(),
                 sub: c.sub.into(),

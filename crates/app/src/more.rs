@@ -9,7 +9,7 @@ use std::sync::Mutex;
 use plenty_ui::settings::{ids, Page, Row, Value};
 use plenty_ui::shared::{Ctx, Nav, Tapped};
 use pricetracker_logic::{data, fill, pages, w, ACCENT, BAR};
-use slint::{ComponentHandle, SharedString};
+use slint::{ComponentHandle, Model, SharedString};
 
 use crate::kept::lock;
 use crate::screens::{ask, Asking};
@@ -121,7 +121,22 @@ pub fn show_settings(win: &TrackerWindow, st: &Ui, phone: &dyn AppPhone) {
     win.set_settings_header_icon(img);
     win.set_settings_has_header_icon(has);
     win.set_settings_header_is_app(is_app);
-    win.set_settings_sections(crate::settings_sections(&p));
+    let sections = crate::settings_sections(&p);
+    // a shop's Check this shop switch shows only the shop's name: TalkBack hears what it's for
+    for (si, sec) in p.sections.iter().enumerate() {
+        for (ri, row) in sec.rows.iter().enumerate() {
+            let Some(spoken) = pages::shop_spoken(row) else {
+                continue;
+            };
+            if let Some(rows) = sections.row_data(si).map(|d| d.rows) {
+                if let Some(mut d) = rows.row_data(ri) {
+                    d.value = spoken.into();
+                    rows.set_row_data(ri, d);
+                }
+            }
+        }
+    }
+    win.set_settings_sections(sections);
 }
 
 fn tapped(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, s: usize, r: usize) {
@@ -811,10 +826,15 @@ pub fn wire(win: &TrackerWindow, st: &St, phone: &Rc<dyn AppPhone>) {
         if let Some(id) = id {
             let _ = pricetracker_logic::act::bring_back(&mut lock(&st.k), &id, now);
         }
+        // Watching's count and Settings' pages behind the bin show it back at once (the Pixel check saw
+        // "0 things · not checked yet" right after a restore)
+        crate::screens::show_list(&win, st, phone);
+        show_settings(&win, st, phone);
         show_bin(&win, st, phone);
     });
     on!(on_bin_empty, |win, st, phone| {
         let _ = lock(&st.k).store.empty_bin(phone.now(), true);
+        show_settings(&win, st, phone);
         show_bin(&win, st, phone);
     });
     on!(on_link_done, |win, st, phone, text: SharedString| {

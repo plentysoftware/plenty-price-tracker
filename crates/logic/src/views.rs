@@ -266,6 +266,29 @@ pub struct Card {
     pub price: String,
 }
 
+impl Card {
+    /// What TalkBack reads for the card: its name, price, shop line and status, with only the parts that have words
+    /// ("Test AirPods. JB Hi-Fi", never "Test AirPods. . JB Hi-Fi"). `arrow_word` says the arrow ("Down"), if any.
+    pub fn spoken(&self, arrow_word: &str) -> String {
+        let arrow = if self.arrow == Arrow::None {
+            ""
+        } else {
+            arrow_word
+        };
+        let status = [arrow, self.status.as_str()]
+            .into_iter()
+            .filter(|s| !s.trim().is_empty())
+            .collect::<Vec<_>>()
+            .join(" ");
+        [self.name.as_str(), &self.price, &self.sub, &status]
+            .into_iter()
+            .map(str::trim)
+            .filter(|s| !s.is_empty())
+            .collect::<Vec<_>>()
+            .join(". ")
+    }
+}
+
 /// A group of cards under a heading ("" for none).
 #[derive(Debug, Clone, PartialEq, Eq, Default)]
 pub struct Group {
@@ -892,6 +915,10 @@ mod tests {
         assert_eq!(c.arrow, Arrow::Down);
         assert_eq!(c.status, "$201 yesterday");
         assert_eq!(c.tone, Tone::Green);
+        assert_eq!(
+            c.spoken("Down"),
+            format!("{}. $1,299. {}. Down $201 yesterday", c.name, c.sub)
+        );
         let groups = watching(&f, std::slice::from_ref(&t), "", "all", "state");
         assert_eq!(groups[0].title, "Price dropped");
         assert!(watching(&f, std::slice::from_ref(&t), "", "up", "state").is_empty());
@@ -910,6 +937,31 @@ mod tests {
         );
         assert_eq!(v.one_price, "");
         assert_eq!(v.facts, "Lowest $1,299 · Highest $1,500");
+    }
+
+    #[test]
+    fn a_cards_words_skip_its_empty_parts() {
+        // Archive's card has no price of its own (the Pixel check read "Test AirPods. . JB Hi-Fi")
+        let c = Card {
+            name: "Test AirPods".into(),
+            sub: "JB Hi-Fi".into(),
+            ..Card::default()
+        };
+        assert_eq!(c.spoken("Down"), "Test AirPods. JB Hi-Fi");
+        let c = Card {
+            status: "Last price $249".into(),
+            ..c
+        };
+        assert_eq!(c.spoken(""), "Test AirPods. JB Hi-Fi. Last price $249");
+        // and on the real Archive list
+        let now = 1_797_458_400_000;
+        let f = fmt(now);
+        let mut t = thing_with(&[(now - pricetracker::DAY, 24_900)]);
+        t.archived = STOPPED.into();
+        let groups = archive(&f, std::slice::from_ref(&t), "", "all");
+        let spoken = groups[0].cards[0].spoken("Down");
+        assert!(!spoken.contains(". ."), "{spoken}");
+        assert!(spoken.starts_with(&format!("{}. ", t.name)), "{spoken}");
     }
 
     #[test]

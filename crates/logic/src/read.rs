@@ -2,6 +2,13 @@
 //! and light on data), then Android's browser out of sight for shops that turn plain requests away or draw their
 //! prices with scripts. Only the page the person gave, only over https, only out on the internet: every hop is
 //! checked (Plenty Core's `plenty_web::next_hop`), and the browser stays on the shop's own site.
+//!
+//! A price only ever comes from a real product page. An answer that isn't one gives no price, and the link keeps its
+//! last good one: a page that's gone (404, 410, or a "page not found" page) says "The page is gone"; any other
+//! answer that isn't 2xx (403, 429, 5xx…), a bot check or "access denied" page says the shop didn't let the app read
+//! it right now. 0.1.0 did the same for a plain request, but took a guess from the browser's page whatever its status
+//! said (JB Hi-Fi's "$79", 16 Dec 2026); only a bot check that clears itself, leaving the page's own product data,
+//! is read after an error status now (Android's browser keeps the challenge's 403 once the real page has opened).
 
 use pricetracker::reading::{self, Problem, Reading};
 use pricetracker::web;
@@ -77,6 +84,9 @@ pub fn read(net: &dyn Net, link: &str, use_browser: bool) -> Result<Reading, Pro
         Ok((body, kind, at)) => {
             let html = plenty_web::page_text(&body, &kind);
             let head: String = html.chars().take(3000).collect();
+            if reading::looks_like_not_found(&reading::title_words(&html)) {
+                return Err(Problem::Gone);
+            }
             if reading::looks_like_check(&head) {
                 blocked = true;
             } else {
@@ -164,6 +174,7 @@ pub fn in_browser(net: &dyn Net, url: &str, blocked: bool) -> Result<Reading, Pr
         net.wait(1000);
         i += 1;
     }
+    let cleared = i > 0 && i < 12;
     // until the page's prices stop changing
     let mut last = String::new();
     let mut steady = 0;
@@ -187,6 +198,10 @@ pub fn in_browser(net: &dyn Net, url: &str, blocked: bool) -> Result<Reading, Pr
         if state.status == 404 || state.status == 410 {
             return Err(Problem::Gone);
         }
+        let shown = words(b);
+        if reading::looks_like_not_found(&shown) {
+            return Err(Problem::Gone);
+        }
         let href = reading::js_text(&b.run("location.href", 15));
         if !web::same_site(url, &href) {
             return Err(if blocked || state.failed {
@@ -201,8 +216,13 @@ pub fn in_browser(net: &dyn Net, url: &str, blocked: bool) -> Result<Reading, Pr
         let path = path.trim_end_matches('/');
         let own = web::path_of(url);
         let moved = !path.is_empty() && !own.starts_with(path) && !path.starts_with(&own);
-        let check = reading::looks_like_check(&words(b));
+        let check = reading::looks_like_check(&shown);
+        // an answer that isn't 2xx is an error or a block page: no price from it, unless a bot check cleared itself
+        // and left the page's own product data (the browser keeps the check's status)
+        let ok = (200..300).contains(&state.status);
         match r {
+            Some(r) if !ok && (r.guess || !cleared || check) => Err(Problem::Blocked),
+            None if !ok => Err(Problem::Blocked),
             Some(r) if check && r.guess => Err(Problem::Blocked),
             None if check => Err(Problem::Blocked),
             None => Err(if state.status >= 400 || state.failed {
@@ -291,6 +311,102 @@ mod tests {
             (r.price, r.was, r.currency.as_str()),
             (8000, Some(10_000), "AUD")
         );
+    }
+
+    // Saved answers from made-up shops (`samples/`): what a server sends when it isn't a product page, each with a
+    // price-like number on it. No live call is made.
+    const TOO_MANY: &str = include_str!("../samples/too-many-requests-429.html");
+    const CAPTCHA: &str = include_str!("../samples/captcha-403.html");
+    const GONE: &str = include_str!("../samples/gone-404.html");
+    const SOFT_GONE: &str = include_str!("../samples/soft-404-200.html");
+    const SHOP: &str = "https://www.example-shop.com.au/apple-airpods-4";
+    /// What the page script finds on each of them: the biggest price on the page, a guess.
+    const GUESS: &str = r#"{"price":79,"name":"Wireless Earbuds","guess":true}"#;
+
+    fn turned_away(status: u16, page: &str) -> Result<Reading, Problem> {
+        let net = FakeNet::default().status(SHOP, status).with_browser(
+            FakeBrowser::answering(SHOP, GUESS)
+                .status(status)
+                .showing(page),
+        );
+        read(&net, SHOP, true)
+    }
+
+    #[test]
+    fn no_price_from_a_page_that_turned_the_app_away() {
+        // 429: asked too often (JB Hi-Fi, 16 Dec 2026: "$79" on the first read)
+        assert_eq!(turned_away(429, TOO_MANY), Err(Problem::Blocked));
+        // 403 with a bot check that never clears
+        assert_eq!(turned_away(403, CAPTCHA), Err(Problem::Blocked));
+        // a server error, whatever the page shows
+        assert_eq!(turned_away(503, PAGE), Err(Problem::Blocked));
+        // without the browser, the plain request's status alone says so
+        let net = FakeNet::default().status(SHOP, 429);
+        assert_eq!(read(&net, SHOP, false), Err(Problem::Blocked));
+        let net = FakeNet::default().status(SHOP, 403);
+        assert_eq!(read(&net, SHOP, false), Err(Problem::Blocked));
+        // the words a person sees
+        assert_eq!(
+            Problem::words_for(Problem::Blocked.key()),
+            "The shop didn't let Price Tracker read the page right now"
+        );
+    }
+
+    #[test]
+    fn no_price_from_a_page_that_is_gone() {
+        // 404 and 410, with prices on the page
+        assert_eq!(turned_away(404, GONE), Err(Problem::Gone));
+        assert_eq!(turned_away(410, GONE), Err(Problem::Gone));
+        let net = FakeNet::default().status(SHOP, 404);
+        assert_eq!(read(&net, SHOP, false), Err(Problem::Gone));
+        // "page not found" answered as 200: the plain request sees its title
+        let net = FakeNet::default().page(SHOP, SOFT_GONE);
+        assert_eq!(read(&net, SHOP, false), Err(Problem::Gone));
+        // and the browser, its words
+        assert_eq!(turned_away(200, SOFT_GONE), Err(Problem::Gone));
+        assert_eq!(Problem::words_for(Problem::Gone.key()), "The page is gone");
+    }
+
+    #[test]
+    fn a_cleared_bot_check_still_reads_the_page_data() {
+        // the browser keeps the check's 403 once the real page opens: its own product data is read
+        let data = r#"{"price":249,"name":"AirPods 4"}"#;
+        let browser = FakeBrowser::answering(SHOP, data)
+            .status(403)
+            .words_in_turn(&[
+                "Just a moment... | Checking your browser",
+                "AirPods 4 | Example Shop",
+            ]);
+        let net = FakeNet::default().status(SHOP, 403).with_browser(browser);
+        assert_eq!(read(&net, SHOP, true).map(|r| r.price), Ok(24_900));
+        // but never a guess from its words
+        let browser = FakeBrowser::answering(SHOP, GUESS)
+            .status(403)
+            .words_in_turn(&[
+                "Just a moment... | Checking your browser",
+                "AirPods 4 | Example Shop",
+            ]);
+        let net = FakeNet::default().status(SHOP, 403).with_browser(browser);
+        assert_eq!(read(&net, SHOP, true), Err(Problem::Blocked));
+        // nor the data on an error page that was never a check
+        let browser = FakeBrowser::answering(SHOP, data).status(403);
+        let net = FakeNet::default().status(SHOP, 403).with_browser(browser);
+        assert_eq!(read(&net, SHOP, true), Err(Problem::Blocked));
+    }
+
+    #[test]
+    fn a_failed_check_keeps_the_last_good_price() {
+        let old = pricetracker::model::Link {
+            price: Some(24_900),
+            ..pricetracker::model::Link::new(SHOP)
+        };
+        let after = old.failed(Problem::Blocked, 5);
+        assert_eq!(
+            (after.price, after.notes.problem.as_str()),
+            (Some(24_900), "blocked")
+        );
+        let after = old.failed(Problem::Gone, 5);
+        assert_eq!(after.price, Some(24_900));
     }
 
     #[test]
