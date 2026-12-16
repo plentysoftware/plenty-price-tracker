@@ -1,4 +1,6 @@
 {
   "about": "Words the Rust rewrite says differently from 0.1.0 on purpose (the Standard and the family's words), each replacing 0.1.0's under its name.",
-  "words": {}
+  "words": {
+    "pt_p_blocked": "The shop didn't let Price Tracker read the page right now"
+  }
 }

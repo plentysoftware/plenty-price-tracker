@@ -7,7 +7,7 @@ import { ScrollView } from "std-widgets.slint";
 export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, Tab }
 
 // tone: 0 grey, 1 green, 2 amber, 3 red; arrow: 0 none, 1 down, 2 up
-export struct CardData { id: string, name: string, sub: string, status: string, tone: int, arrow: int, price: string, picture: image, has-picture: bool }
+export struct CardData { id: string, name: string, sub: string, status: string, tone: int, arrow: int, price: string, picture: image, has-picture: bool, spoken: string }
 export struct GroupData { title: string, cards: [CardData] }
 export struct ShopData { id: string, shop: string, lines: string, price: string, spoken: string }
 export struct LineData { shop: string, path: string, colour: color }
@@ -35,13 +35,13 @@ component Tone inherits Rectangle {
 
 component ThingCard inherits Rectangle {
     in property <CardData> data;
-    in property <string> arrow-word;
     callback clicked;
     min-height: 72px;
     border-radius: PlentyTheme.card-corner;
     background: PlentyTheme.card;
     accessible-role: button;
-    accessible-label: data.name + ". " + data.price + ". " + data.sub + ". " + arrow-word + " " + data.status;
+    // only the parts that have words (the Rust side's Card::spoken; the Pixel check read "Test AirPods. . JB Hi-Fi")
+    accessible-label: data.spoken != "" ? data.spoken : data.name;
     accessible-action-default => { root.clicked(); }
     HorizontalLayout {
         padding: 14px;
@@ -342,7 +342,6 @@ export component TrackerWindow inherits PlentyWindow {
                         if g.title != "": SectionTitle { text: g.title; }
                         for c in g.cards: ThingCard {
                             data: c;
-                            arrow-word: c.arrow == 1 ? root.w-down : c.arrow == 2 ? root.w-up : "";
                             clicked => { root.card-tapped(c.id); }
                         }
                     }

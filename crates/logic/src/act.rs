@@ -339,6 +339,10 @@ mod tests {
         assert!(!delete(&mut k, &saved.id, 16).unwrap().1);
         bring_back(&mut k, &saved.id, 17).unwrap();
         assert_eq!(k.things(18).len(), 1);
+        // back on Watching as it was: counted, and with when it was last checked (the Watching line reads both)
+        let back = k.things(18);
+        assert!(back[0].watching());
+        assert_ne!(back[0].links[0].notes.checked, 0);
         assert_eq!(typed_amount("$1,299.50"), Some(129_950));
         assert_eq!(typed_amount("free"), None);
     }

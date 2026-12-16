@@ -11,7 +11,7 @@ use pricetracker::web;
 
 use crate::keep::Kept;
 use crate::views::Fmt;
-use crate::{w, REPO};
+use crate::{fill, w, REPO};
 
 /// Price checks.
 pub const CHECKS: &str = "price_checks";
@@ -25,6 +25,26 @@ pub const SHOP_KEY: &str = "pt_shop_on";
 pub const PICTURES_KEY: &str = "pt_pictures";
 /// The widget's row (Make it yours › Widgets).
 pub const ADD_WIDGET: &str = "pt_add_widget";
+
+/// What TalkBack says for a shop's Check this shop switch, which shows only the shop's name: "Check this shop,
+/// JB Hi-Fi", then how it's going (TalkBack adds on or off). None for any other row.
+pub fn shop_spoken(row: &Row) -> Option<String> {
+    let Row::Toggle {
+        key: SHOP_KEY,
+        title,
+        summary,
+        ..
+    } = row.base()
+    else {
+        return None;
+    };
+    let mut s = fill("pt_s_shop_spoken", &[title.as_str()]);
+    if let Some(words) = summary.as_deref().filter(|w| !w.trim().is_empty()) {
+        s.push_str(". ");
+        s.push_str(words);
+    }
+    Some(s)
+}
 
 /// The app, as Plenty Core's Settings sees it.
 pub fn app() -> App {
@@ -342,6 +362,10 @@ mod tests {
         k.put(&t, 1).unwrap();
         let s = own_page(SHOPS, &k, &f, true).unwrap();
         assert_eq!(s.sections[0].rows[0].title(), "JB Hi-Fi");
+        // TalkBack hears what the switch is for, not only the shop's name
+        let spoken = shop_spoken(&s.sections[0].rows[0]).unwrap();
+        assert!(spoken.starts_with("Check this shop, JB Hi-Fi"), "{spoken}");
+        assert_eq!(shop_spoken(&checks.sections[0].rows[0]), None);
         assert!(set(
             &mut k,
             SHOP_KEY,

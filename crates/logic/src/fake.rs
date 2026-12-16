@@ -55,6 +55,9 @@ pub struct FakeBrowser {
     url: String,
     answer: String,
     opened: RefCell<String>,
+    status: u16,
+    /// The page's title and first words, each time they're asked for (the last one stays).
+    words: RefCell<Vec<String>>,
 }
 
 impl FakeBrowser {
@@ -64,8 +67,65 @@ impl FakeBrowser {
             url: url.into(),
             answer: answer.into(),
             opened: RefCell::new(String::new()),
+            status: 200,
+            words: RefCell::new(vec!["Drill | Shop".into()]),
         }
     }
+
+    /// The page answered with this HTTP status.
+    pub fn status(mut self, status: u16) -> FakeBrowser {
+        self.status = status;
+        self
+    }
+
+    /// The page is this saved answer: its title and first words are what the page script sees.
+    pub fn showing(self, html: &str) -> FakeBrowser {
+        self.words_in_turn(&[&words_of(html)])
+    }
+
+    /// The page's title and first words change as it's asked (a bot check that clears itself).
+    pub fn words_in_turn(self, words: &[&str]) -> FakeBrowser {
+        *self.words.borrow_mut() = words.iter().map(|w| w.to_string()).collect();
+        self
+    }
+
+    fn next_words(&self) -> String {
+        let mut w = self.words.borrow_mut();
+        if w.len() > 1 {
+            w.remove(0)
+        } else {
+            w.first().cloned().unwrap_or_default()
+        }
+    }
+}
+
+/// What the browser's words script would give for a saved page: its title, then its first words.
+pub fn words_of(html: &str) -> String {
+    let lower = html.to_ascii_lowercase();
+    let title = lower
+        .find("<title>")
+        .and_then(|a| lower[a..].find("</title>").map(|b| &html[a + 7..a + b]))
+        .unwrap_or("");
+    let body = lower.find("<body").map_or(html, |a| &html[a..]);
+    let mut text = String::new();
+    let mut in_tag = false;
+    for c in body.chars() {
+        match c {
+            '<' => in_tag = true,
+            '>' => {
+                in_tag = false;
+                text.push(' ');
+            }
+            _ if !in_tag => text.push(c),
+            _ => {}
+        }
+    }
+    let text = text.split_whitespace().collect::<Vec<_>>().join(" ");
+    format!(
+        "{} | {}",
+        title.trim(),
+        text.chars().take(500).collect::<String>()
+    )
 }
 
 fn quoted(s: &str) -> String {
@@ -79,14 +139,14 @@ impl Browser for FakeBrowser {
     fn state(&self) -> PageState {
         PageState {
             finished: true,
-            status: 200,
+            status: self.status,
             failed: false,
             no_browser: false,
         }
     }
     fn run(&self, script: &str, _seconds: i32) -> String {
         if script == pricetracker::reading::WORDS_JS {
-            quoted("Drill | Shop")
+            quoted(&self.next_words())
         } else if script == pricetracker::reading::SETTLE_JS {
             quoted("3:1:1000")
         } else if script == "location.href" {

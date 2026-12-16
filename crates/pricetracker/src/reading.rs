@@ -13,7 +13,10 @@
 //! - **a page read in Android's browser** (shops that turn plain requests away or draw their prices with scripts):
 //!   [`PAGE_JS`] runs in the page and finds the same data, or else the most prominent price (a guess), and its "was"
 //!   price only next to it;
-//! - **a bot check** ("Just a moment…"): [`looks_like_check`].
+//! - **a bot check** ("Just a moment…"), or a shop turning the app away for now ("Too many requests"):
+//!   [`looks_like_check`];
+//! - **a "page not found" page**, even one that answers as if it were fine: [`looks_like_not_found`]. Neither of these
+//!   is ever read for a price, whatever numbers are on it.
 
 use serde_json::{Map, Value};
 
@@ -596,9 +599,75 @@ pub fn looks_like_check(words: &str) -> bool {
         "request unsuccessful",
         "access denied",
         "press & hold",
+        // turned away for asking too often, or by the shop's firewall (the JB Hi-Fi check, 16 Dec 2026)
+        "too many requests",
+        "attention required",
+        "unusual traffic",
+        "you have been blocked",
+        "request blocked",
+        "403 forbidden",
     ]
     .iter()
     .any(|w| t.contains(w))
+}
+
+/// A shop's "this page isn't here" page, by its title and first words: a page that answers 200 but is really a 404.
+/// Any price on it is someone else's (a "you may also like" list), so it's never read.
+pub fn looks_like_not_found(words: &str) -> bool {
+    let t = words.to_lowercase().replace(['\u{2019}', '\u{2018}'], "'");
+    let t = t.trim();
+    // a title of just "404" ("404 | Shop"), never a product called "404 Gaming Mouse"
+    ["404 |", "404 -", "404:"].iter().any(|w| t.starts_with(w))
+        || t == "404"
+        || [
+            "page not found",
+            "page cannot be found",
+            "page can't be found",
+            "page could not be found",
+            "page couldn't be found",
+            "page doesn't exist",
+            "page does not exist",
+            "page no longer exists",
+            "page you are looking for",
+            "page you're looking for",
+            "page you were looking for",
+            "page you requested",
+            "404 not found",
+            "error 404",
+            "404 error",
+        ]
+        .iter()
+        .any(|w| t.contains(w))
+}
+
+/// A page's title and first heading, as words (for [`looks_like_not_found`] on a page read without the browser).
+pub fn title_words(html: &str) -> String {
+    let lower = html.to_ascii_lowercase();
+    let inside = |tag: &str| -> String {
+        let Some(open) = lower.find(&format!("<{tag}")) else {
+            return String::new();
+        };
+        let Some(start) = lower[open..].find('>').map(|i| open + i + 1) else {
+            return String::new();
+        };
+        let end = lower[start..]
+            .find(&format!("</{tag}"))
+            .map_or(lower.len(), |i| start + i);
+        let raw = html.get(start..end).unwrap_or("");
+        // the heading's own words, not its tags
+        let mut out = String::new();
+        let mut in_tag = false;
+        for c in raw.chars().take(400) {
+            match c {
+                '<' => in_tag = true,
+                '>' => in_tag = false,
+                _ if !in_tag => out.push(c),
+                _ => {}
+            }
+        }
+        clean(&out)
+    };
+    format!("{} | {}", inside("title"), inside("h1"))
 }
 
 /// A script's answer as the text it holds (Android's `evaluateJavascript` hands back JSON: `"…"`, or `null`).

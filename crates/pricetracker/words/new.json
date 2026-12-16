@@ -21,6 +21,7 @@
     "pt_close": "Close",
     "pt_remove": "Remove",
     "pt_one_price": "One price so far: %1$s at %2$s on %3$s. The chart starts once it changes.",
-    "pt_stored_lines": "Watching: %1$s\nArchive: %2$s\nRecycle bin: %3$s\nPrices kept: %4$s\nOn this phone: %5$s"
+    "pt_stored_lines": "Watching: %1$s\nArchive: %2$s\nRecycle bin: %3$s\nPrices kept: %4$s\nOn this phone: %5$s",
+    "pt_s_shop_spoken": "Check this shop, %1$s"
   }
 }
