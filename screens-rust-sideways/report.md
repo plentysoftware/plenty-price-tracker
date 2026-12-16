@@ -30,65 +30,71 @@ None.
   - Choose what to import: opened another app or Android's own screen
 - `011.png` sideways: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
-  - Save to a folder: did nothing on screen
+  - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-  - Send to a device nearby: did nothing on screen
+- `012.png` sideways: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+  - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
-  - Scan another device's code: did nothing on screen
+  - Scan another device's code: opened another app or Android's own screen
   - Save prices as a spreadsheet: opened another app or Android's own screen
-  - What's stored: did nothing on screen
-- `012.png` sideways: Settings › Backups
+- `013.png` sideways: Settings › Your data › What's stored (over the page)
+  - What's stored: opened a dialog
+- `014.png` sideways: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-- `013.png` sideways: Settings › Backups › Password for backups (switched)
+- `015.png` sideways: Settings › Backups › Password for backups (switched)
   - Password for backups: switched on, then back
-- `014.png` sideways: Settings › Backups › Cancel (over the page)
+- `016.png` sideways: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
   - Back up now, 5 minutes ago: opened another app or Android's own screen
-- `015.png` sideways: Settings › Recycle bin
-  - Recycle bin: opened Archive
-- `016.png` sideways: Settings › Recycle bin › All (switched)
-  - All: switched (no change shown), then back
-- `017.png` sideways: Settings › Recycle bin › Bought (switched)
-  - Bought: switched on, then back
-- `018.png` sideways: Settings › Recycle bin › Stopped (switched)
-  - Stopped: switched on, then back
-- `019.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499
-  - Vacuum. . The Good Guys · 27 October.  Last price AUD $499: opened Vacuum
-- `020.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Edit
-  - Edit: opened Edit
-- `021.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › More (over the page)
-  - More: opened a dialog
-- `022.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `023.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › 3 months (switched)
-  - 3 months: switched on, then back
-- `024.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › All (switched)
+- `017.png` sideways: Settings › Watching
+  - Watching: opened Watching
+- `018.png` sideways: Settings › Watching › Check prices now (over the page)
+  - Check prices now: changed the page
+- `019.png` sideways: Settings › Watching › Sort (over the page)
+  - Sort: opened a dialog
+- `020.png` sideways: Settings › Watching › All (switched)
   - All: switched on, then back
-- `025.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › The Good Guys. AUD $499. Checked today, 6:32 pm (over the page)
-  - The Good Guys. AUD $499. Checked today, 6:32 pm: opened a dialog
-- `026.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Add a shop
+- `021.png` sideways: Settings › Watching › Dropped (switched)
+  - Dropped: switched on, then back
+- `022.png` sideways: Settings › Watching › On sale (switched)
+  - On sale: switched on, then back
+- `023.png` sideways: Settings › Watching › Went up (switched)
+  - Went up: switched on, then back
+- `024.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday
+  - Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday: opened Coffee machine
+- `025.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Edit
+  - Edit: opened Edit
+- `026.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › More (over the page)
+  - More: opened a dialog
+- `027.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 30 days (switched)
+  - 30 days: switched (no change shown), then back
+- `028.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 3 months (switched)
+  - 3 months: switched on, then back
+- `029.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
+  - All: switched on, then back
+- `030.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 7:11 pm (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 7:11 pm: opened a dialog
+- `031.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 7:11 pm (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 7:11 pm: opened a dialog
+- `032.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
   - Add a shop: opened Edit
-- `027.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Watch again (over the page)
-  - Watch again: changed the page
-- `028.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › The Good Guys. AUD $499. The page is gone. Checked today, 6:41 pm (over the page)
-  - The Good Guys. AUD $499. The page is gone. Checked today, 6:41 pm: opened a dialog
-- `029.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › It drops to my price (switched)
+- `033.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `030.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Cancel (over the page)
+- `034.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Cancel (over the page)
   - Cancel: changed the page
-- `031.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › It goes on sale (switched)
+- `035.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `032.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Any price changes (switched)
+- `036.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Any price changes (switched)
   - Any price changes: switched on, then back
-- `033.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › It's the lowest yet (switched)
+- `037.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `034.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › It's back in stock (switched)
+- `038.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `035.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › I bought it (over the page)
+- `039.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › I bought it (over the page)
   - I bought it: opened a dialog
-- `036.png` sideways: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Stop watching
-  - Stop watching: opened Archive
-  - (came back to Watching, not Vacuum)
-  - (came back to , not Archive)
+- `040.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Stop watching
+  - Stop watching: opened Watching
+  - (came back to , not Coffee machine)
+  - (came back to , not Watching)
   - (came back to , not Settings)
