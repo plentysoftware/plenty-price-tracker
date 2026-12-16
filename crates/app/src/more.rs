@@ -4,6 +4,7 @@
 //! Permissions, the recycle bin, and Your data's export and import.
 
 use std::rc::Rc;
+use std::sync::Mutex;
 
 use plenty_ui::settings::{ids, Page, Row, Value};
 use plenty_ui::shared::{Ctx, Nav, Tapped};
@@ -128,6 +129,43 @@ fn tapped(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, s: usize, r: u
     let Some(row) = p.sections.get(s).and_then(|x| x.rows.get(r)).cloned() else {
         return;
     };
+    // Backups' Password for backups: set one (typed), or forget it
+    if let Row::Toggle {
+        key: "plenty_backup_password",
+        on,
+        ..
+    } = row.base()
+    {
+        if *on {
+            if let Err(e) = phone.set_backup_password(None) {
+                say(win, &e, false);
+            }
+            show_settings(win, st, phone);
+        } else {
+            st.s.pw_for = "backup".into();
+            win.set_pw_title(w("plenty_backup_password").into());
+            win.set_pw_text(w("plenty_backup_password_info").into());
+            win.set_pw_label(w("plenty_protect_password").into());
+            win.set_pw_value(SharedString::new());
+            win.set_dialog(6);
+        }
+        return;
+    }
+    // What this app sends to Plenty Connect (things, settings)
+    if let Some(kind) = row.sends_kind() {
+        let on = matches!(row.base(), Row::Toggle { on: true, .. });
+        {
+            let mut k = lock(&st.k);
+            k.state.set_sends(kind, !on);
+            let _ = k.save_state();
+        }
+        if !on {
+            // turned back on: what's here goes up again at the next sync
+            phone.run_job("sync");
+        }
+        show_settings(win, st, phone);
+        return;
+    }
     // a shop's Check this shop switch: which shop is its place in the list
     if let Row::Toggle {
         key: pages::SHOP_KEY,
@@ -230,6 +268,8 @@ fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
             crate::open_lock(win, purpose, &l);
         }
         "join" | "paste" | "join_link" => open_join(win),
+        "scan" => crate::othersync::scan_to_join(phone),
+        "connect_this" => connect_this(phone),
         "sync_now" => {
             say(win, &w("plenty_connect_syncing"), false);
             phone.run_job("sync");
@@ -294,6 +334,18 @@ fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
         }
         "backup_now" | "choose_export" | "move_share" => {
             let (name, bytes) = data::export(&lock(&st.k), phone);
+            // a backup is locked with the backup password, as the daily ones are
+            let bytes = if id == "backup_now" {
+                match data::locked(phone.backup_password().as_deref(), bytes) {
+                    Ok(b) => b,
+                    Err(e) => {
+                        say(win, &e.0, false);
+                        return;
+                    }
+                }
+            } else {
+                bytes
+            };
             if let Err(e) = phone.share_file(&name, "application/json", &bytes) {
                 say(win, &e, false);
             }
@@ -304,32 +356,59 @@ fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
                 Box::new(|got| {
                     later(move |win, st, phone| {
                         let Some(bytes) = got else { return };
-                        let said = {
-                            let mut k = lock(&st.k);
-                            let r = if bytes.starts_with(b"{")
-                                && String::from_utf8_lossy(&bytes).contains("plenty_settings")
-                            {
-                                let v: serde_json::Value =
-                                    serde_json::from_slice(&bytes).unwrap_or_default();
-                                let n = data::take_settings(&mut k, &v);
-                                Ok(plenty_ui::words::word("plenty_everything_did_settings")
-                                    .replace("%1$d", &n.to_string()))
-                            } else {
-                                data::restore(&mut k, phone, &bytes)
-                            };
-                            r.unwrap_or_else(|e| e)
-                        };
-                        say(win, &said, false);
-                        if !lock(&st.k).state.welcomed {
-                            crate::screens::welcomed(win, st, phone);
+                        // a locked backup: its password first
+                        if data::is_locked(&bytes) {
+                            st.s.locked = Some(bytes);
+                            st.s.pw_for = "restore".into();
+                            win.set_pw_title(w("plenty_protect_open_title").into());
+                            win.set_pw_text(
+                                fill("plenty_protect_open_body", &[&w("app_home_name")]).into(),
+                            );
+                            win.set_pw_label(w("plenty_protect_password").into());
+                            win.set_pw_value(SharedString::new());
+                            win.set_dialog(6);
+                            return;
                         }
-                        crate::screens::refresh(win, st, phone);
+                        restore_bytes(win, st, phone, bytes);
                     });
                 }),
             );
         }
         _ => phone.log(&format!("settings: {id} not here yet")),
     }
+}
+
+/// A file picked in Your data or Backups, restored: a settings file, or a Price Tracker file (or backup).
+pub fn restore_bytes(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, bytes: Vec<u8>) {
+    let said = {
+        let mut k = lock(&st.k);
+        let r = if bytes.starts_with(b"{")
+            && String::from_utf8_lossy(&bytes).contains("plenty_settings")
+        {
+            let v: serde_json::Value = serde_json::from_slice(&bytes).unwrap_or_default();
+            let n = data::take_settings(&mut k, &v);
+            Ok(plenty_ui::words::word("plenty_everything_did_settings")
+                .replace("%1$d", &n.to_string()))
+        } else {
+            data::restore(&mut k, phone, &bytes)
+        };
+        r.unwrap_or_else(|e| e)
+    };
+    say(win, &said, false);
+    if !lock(&st.k).state.welcomed {
+        crate::screens::welcomed(win, st, phone);
+    }
+    crate::screens::refresh(win, st, phone);
+}
+
+/// Backups' Password for backups, as typed.
+pub fn backup_password(win: &TrackerWindow, st: &Ui, phone: &dyn AppPhone, pass: &str) {
+    if !pass.is_empty() {
+        if let Err(e) = phone.set_backup_password(Some(pass)) {
+            say(win, &e, false);
+        }
+    }
+    show_settings(win, st, phone);
 }
 
 /// The answer to a question Settings asked (leaving Plenty Connect).
@@ -373,12 +452,53 @@ pub fn open_join_with(win: &TrackerWindow, link: &str) {
 }
 
 fn link_done(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, text: &str) {
-    let (Some(link), Some(client)) = (plenty_sync::link::JoinLink::parse(text), phone.client())
-    else {
+    let Some(link) = plenty_sync::link::JoinLink::parse(text) else {
         win.set_link_problem(w("plenty_connect_bad_link").into());
         return;
     };
-    match client.join(&link, &phone.device_name(), None) {
+    join(win, st, phone, &link);
+}
+
+/// Another Plenty app here that's joined (its package and how), when there is one: Plenty Connect's page offers
+/// the same household (0.1.0's welcome back).
+static WELCOME: Mutex<Option<(String, plenty_sync::family::Status)>> = Mutex::new(None);
+
+/// What the look-up of another joined Plenty app found (at the start, away from the screen).
+pub fn set_welcome(found: Option<(String, plenty_sync::family::Status)>) {
+    *WELCOME.lock().unwrap_or_else(|e| e.into_inner()) = found;
+}
+
+pub(crate) fn welcome() -> Option<(String, plenty_sync::family::Status)> {
+    WELCOME.lock().unwrap_or_else(|e| e.into_inner()).clone()
+}
+
+/// Joins the household another Plenty app here is in, as the same person (its join code, asked of it).
+pub fn connect_this(phone: &dyn AppPhone) {
+    if let Some((pkg, _)) = welcome() {
+        phone.code_from(
+            &pkg,
+            Box::new(|got| {
+                later(move |win, st, phone| match got {
+                    Ok(link) => join(win, st, phone, &link),
+                    Err(e) => say(win, &e, false),
+                });
+            }),
+        );
+    }
+}
+
+/// Joins with a join link (pasted, scanned, opened, or from another Plenty app here).
+fn join(
+    win: &TrackerWindow,
+    st: &mut Ui,
+    phone: &dyn AppPhone,
+    link: &plenty_sync::link::JoinLink,
+) {
+    let Some(client) = phone.client() else {
+        win.set_link_problem(w("plenty_connect_bad_link").into());
+        return;
+    };
+    match client.join(link, &phone.device_name(), None) {
         Ok(_) => {
             win.set_dialog(0);
             phone.run_job("sync");
@@ -388,7 +508,12 @@ fn link_done(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, text: &str)
                 show_settings(win, st, phone);
             }
         }
-        Err(e) => win.set_link_problem(e.message.into()),
+        Err(e) => {
+            win.set_link_problem(e.message.clone().into());
+            if win.get_dialog() != 5 {
+                say(win, &e.message, false);
+            }
+        }
     }
 }
 
@@ -420,14 +545,23 @@ fn connect_page(k: &pricetracker_logic::keep::Kept, phone: &dyn AppPhone) -> Pag
         sync_now: SyncNow::Idle,
         waiting_for: None,
         every: 15,
-        kinds: Vec::new(),
+        kinds: vec![
+            (
+                "things".into(),
+                w("pt_kind_things"),
+                k.state.sends("things"),
+            ),
+            (
+                "settings".into(),
+                w("pt_kind_settings"),
+                k.state.sends("settings"),
+            ),
+        ],
         stays_here: Vec::new(),
-        welcome_back: None,
+        welcome_back: welcome()
+            .filter(|_| !joined)
+            .map(|(_, s)| (s.person.unwrap_or_default(), s.house.unwrap_or_default())),
     });
-    for s in &mut p.sections {
-        s.rows
-            .retain(|r| !matches!(r, Row::Action { id: "scan", .. }));
-    }
     p.sections.retain(|s| !s.rows.is_empty());
     p
 }
@@ -448,13 +582,13 @@ fn folder_name(tree: &str) -> String {
 }
 
 /// Settings › Backups: one a day, the newest 7 kept (family answer 20), a second copy in a folder the person picks
-/// (0.1.0's backup folder carries over), and Back up now.
+/// (0.1.0's backup folder carries over), Password for backups (0.1.0's, carried over), and Back up now.
 fn backups_page(k: &pricetracker_logic::keep::Kept, phone: &dyn AppPhone) -> Page {
     let tree = &k.state.backup_tree;
     let mut p = plenty_ui::settings::backups(&plenty_ui::settings::Backups {
         folder: (!tree.is_empty()).then(|| folder_name(tree)),
         every: "DAILY".into(),
-        password: false,
+        password: phone.has_backup_password(),
         joined: false,
         to_connect: false,
         last: k.state.last_backup,
@@ -463,7 +597,16 @@ fn backups_page(k: &pricetracker_logic::keep::Kept, phone: &dyn AppPhone) -> Pag
         keep: data::KEEP_BACKUPS,
     });
     for s in &mut p.sections {
-        s.rows.retain(|r| matches!(r, Row::Action { .. }));
+        s.rows.retain(|r| {
+            matches!(
+                r,
+                Row::Action { .. }
+                    | Row::Toggle {
+                        key: "plenty_backup_password",
+                        ..
+                    }
+            )
+        });
     }
     p.sections.retain(|s| !s.rows.is_empty());
     p

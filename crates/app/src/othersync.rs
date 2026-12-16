@@ -35,8 +35,9 @@ struct Here {
     unpairing: Option<String>,
     /// A sync started from a page is running.
     running: bool,
-    /// Scan a code once the camera is allowed (asked at this time, ms).
-    scan_after_camera: Option<i64>,
+    /// Scan a code once the camera is allowed: when it was asked (ms), and whether it's a join code (else another
+    /// device's pairing code).
+    scan_after_camera: Option<(i64, bool)>,
 }
 
 thread_local! {
@@ -284,14 +285,7 @@ pub(crate) fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id:
         "pair" => open(win, st, phone, "pair"),
         "phone_sync_now" | "folder_sync_now" => sync_now(win, st, phone),
         "pair_show" => pair_show(phone),
-        "pair_scan" => {
-            if phone.camera_allowed() {
-                scan(phone);
-            } else {
-                here(|h| h.scan_after_camera = Some(now_ms()));
-                phone.ask("camera");
-            }
-        }
+        "pair_scan" => with_camera(phone, false),
         // Backups has a Choose folder too: this one is the folder page's
         "choose_folder" if on_folder_page(st) => {
             phone.pick_folder(Box::new(move |tree| {
@@ -337,26 +331,51 @@ pub(crate) fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id:
     true
 }
 
-/// The camera was allowed after Scan the other device's code asked for it (checked each second): the scan opens.
+/// Plenty Connect's Scan a code: the camera (asked for first, if need be), then the join dialog with the code in it.
+pub(crate) fn scan_to_join(phone: &dyn AppPhone) {
+    with_camera(phone, true);
+}
+
+fn with_camera(phone: &dyn AppPhone, join: bool) {
+    if phone.camera_allowed() {
+        scan(phone, join);
+    } else {
+        here(|h| h.scan_after_camera = Some((now_ms(), join)));
+        phone.ask("camera");
+    }
+}
+
+/// The camera was allowed after a scan asked for it (checked each second): the scan opens.
 pub(crate) fn camera_check(phone: &dyn AppPhone) {
-    let Some(at) = here(|h| h.scan_after_camera) else {
+    let Some((at, join)) = here(|h| h.scan_after_camera) else {
         return;
     };
     if phone.camera_allowed() {
         here(|h| h.scan_after_camera = None);
-        scan(phone);
+        scan(phone, join);
     } else if now_ms() - at > 60_000 {
         // not allowed: nothing opens later by surprise
         here(|h| h.scan_after_camera = None);
     }
 }
 
-fn scan(phone: &dyn AppPhone) {
+fn scan(phone: &dyn AppPhone, join: bool) {
+    let prompt = w(if join {
+        "plenty_connect_scan"
+    } else {
+        "plenty_sync_scan_prompt"
+    });
     phone.scan_code(
-        &w("plenty_sync_scan_prompt"),
+        &prompt,
         Box::new(move |code| {
             let Some(code) = code else { return };
-            later(move |win, _st, phone| pair_scan(win, phone, code));
+            later(move |win, _st, phone| {
+                if join {
+                    crate::more::open_join_with(win, code.trim());
+                } else {
+                    pair_scan(win, phone, code);
+                }
+            });
         }),
     );
 }
@@ -543,6 +562,7 @@ pub(crate) fn chose(
                 }
             }
             "own" => {
+                st.s.pw_for = "folder".into();
                 win.set_pw_title(w("plenty_sync_password_title").into());
                 win.set_pw_text(w("plenty_sync_password_body").into());
                 win.set_pw_label(w("plenty_sync_lock_own").into());

@@ -173,6 +173,14 @@ pub trait AppPhone: Phone {
     fn has_backup_password(&self) -> bool {
         false
     }
+    /// The backup password, when one is set.
+    fn backup_password(&self) -> Option<String> {
+        None
+    }
+    /// Sets the backup password, or forgets it with None (kept sealed by the Keystore, where 0.1.0 kept it).
+    fn set_backup_password(&self, _password: Option<&str>) -> Result<(), String> {
+        Err(w("plenty_move_failed"))
+    }
     /// Other ways to sync's place on this phone (pairings, the folder, how it went), when the phone has one.
     fn sync_keep(&self) -> Option<Arc<plenty_sync::phone::keep::Keep>> {
         None
@@ -218,6 +226,23 @@ pub trait AppPhone: Phone {
     /// Another app's name, from its package.
     fn app_label(&self, _package: &str) -> Option<String> {
         None
+    }
+    /// Another Plenty app here that's joined to Plenty Connect (its package and how it's joined), looked up away from
+    /// the screen.
+    fn joined_here(
+        &self,
+        then: Box<dyn FnOnce(Option<(String, plenty_sync::family::Status)>) + Send>,
+    ) {
+        then(None);
+    }
+    /// A join code from another Plenty app here (so this one joins the same household as the same person), asked
+    /// away from the screen.
+    fn code_from(
+        &self,
+        _package: &str,
+        then: Box<dyn FnOnce(Result<plenty_sync::link::JoinLink, String>) + Send>,
+    ) {
+        then(Err(w("plenty_connect_bad_link")));
     }
 }
 
@@ -432,6 +457,14 @@ pub fn run(win: &TrackerWindow, phone: Rc<dyn AppPhone>) {
     }
     // your other devices and the folder: the next round at the next whole interval
     othersync::schedule(phone.as_ref());
+    // another Plenty app here already joined: Plenty Connect's page offers the same household
+    if !phone.client().is_some_and(|c| c.is_joined()) {
+        phone.joined_here(Box::new(|found| {
+            more::set_welcome(found);
+            // first open asks "Use Plenty Connect?" instead
+            later(|win, st, phone| screens::offer_connect(win, st, phone));
+        }));
+    }
     if let Ok(mut s) = st.try_borrow_mut() {
         screens::refresh(win, &mut s, phone.as_ref());
         screens::arrived(win, &mut s, phone.as_ref());
@@ -454,14 +487,20 @@ pub fn run(win: &TrackerWindow, phone: Rc<dyn AppPhone>) {
     std::mem::forget(timer);
 }
 
-fn words(win: &TrackerWindow) {
+/// First open's one screen (with Join Plenty Connect).
+pub(crate) fn first_open_words(win: &TrackerWindow) {
     let fo = plenty_ui::first_open::one_screen_join(&w("app_launcher_name"), &w("pt_promise"));
     win.set_fo_title(fo.title.into());
     win.set_fo_body(fo.body.into());
+    win.set_fo_tagline(fo.tagline.into());
     win.set_fo_main(fo.main.into());
     win.set_fo_second(fo.second.into());
     win.set_fo_third(fo.third.into());
     win.set_fo_link(fo.link.into());
+}
+
+fn words(win: &TrackerWindow) {
+    first_open_words(win);
     win.set_w_use(w("pt_use").into());
     win.set_w_cancel(w("cancel").into());
     win.set_w_close(w("pt_close").into());

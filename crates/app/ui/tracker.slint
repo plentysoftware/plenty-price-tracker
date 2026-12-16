@@ -195,6 +195,7 @@ export component TrackerWindow inherits PlentyWindow {
     in property <string> fo-second;
     in property <string> fo-third;
     in property <string> fo-link;
+    in property <string> fo-tagline;
     callback fo-start();
     callback fo-backup();
     callback fo-join();
@@ -557,6 +558,7 @@ export component TrackerWindow inherits PlentyWindow {
         second: root.fo-second;
         third: root.fo-third;
         link: root.fo-link;
+        tagline: root.fo-tagline;
         steps: 1;
         main-pressed => { root.fo-start(); }
         second-pressed => { root.fo-backup(); }

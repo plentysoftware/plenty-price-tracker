@@ -1,7 +1,8 @@
 //! Your data and backups (0.1.0's `TrackerData` and `TrackerBackup`): the app's own file of everything being
 //! watched and the archive with every price, Restore (adds, never writes over), the spreadsheet of every price, a
 //! backup a day kept 7 (family answer 20), and the settings as the Kotlin settings file writes them, for settings
-//! files, Transfer and Plenty Connect's settings copy.
+//! files, Transfer and Plenty Connect's settings copy. With a backup password (Settings › Backups, 0.1.0's
+//! `PlentyBackupLock`), each backup is locked with it as it's written, and a locked file asks for it on Restore.
 
 use plenty_backup::csv;
 use plenty_ui::settings::Value as SValue;
@@ -82,11 +83,39 @@ pub fn backup_due(last: i64, now: i64) -> bool {
     now - last > 20 * pricetracker::HOUR
 }
 
-/// Makes the daily backup into the app's own `backups` folder (the newest 7 kept), and notes when.
-pub fn daily_backup(k: &mut Kept, phone: &dyn Phone) -> Result<(), Problem> {
+/// A backup's bytes, locked with the backup password when there is one (the same locked file as 0.1.0's
+/// `PlentyProtect`). A backup that should be locked and can't be is never written unlocked.
+pub fn locked(password: Option<&str>, bytes: Vec<u8>) -> Result<Vec<u8>, Problem> {
+    let Some(p) = password.filter(|p| !p.is_empty()) else {
+        return Ok(bytes);
+    };
+    let mut out = Vec::new();
+    plenty_backup::schedule::lock(p, &mut bytes.as_slice(), &mut out)
+        .map_err(|e| Problem(e.to_string()))?;
+    Ok(out)
+}
+
+/// Whether a file is locked with a password (a locked backup).
+pub fn is_locked(bytes: &[u8]) -> bool {
+    plenty_crypto::locked::is_locked(bytes)
+}
+
+/// A locked file opened with its password, or what to say.
+pub fn unlock(bytes: &[u8], password: &str) -> Result<Vec<u8>, String> {
+    plenty_crypto::locked::unlock(bytes, password).map_err(|_| w("plenty_protect_wrong"))
+}
+
+/// Makes the daily backup into the app's own `backups` folder (the newest 7 kept), locked with the backup password
+/// when there is one, and notes when.
+pub fn daily_backup(
+    k: &mut Kept,
+    phone: &dyn Phone,
+    password: Option<&str>,
+) -> Result<(), Problem> {
     let dir = k.dir().join("backups");
     std::fs::create_dir_all(&dir).map_err(|e| Problem(e.to_string()))?;
     let (name, bytes) = backup(k, phone);
+    let bytes = locked(password, bytes)?;
     std::fs::write(dir.join(&name), bytes).map_err(|e| Problem(e.to_string()))?;
     let mut names: Vec<String> = std::fs::read_dir(&dir)
         .map(|d| {
@@ -156,6 +185,17 @@ mod tests {
     use super::*;
     use crate::fake::FakePhone;
     use pricetracker::model::{Alerts, Link, Point, Thing};
+
+    #[test]
+    fn a_locked_backup_opens_with_its_password_only() {
+        let plain = b"{\"plenty\": 1}".to_vec();
+        assert_eq!(locked(None, plain.clone()).unwrap(), plain);
+        let shut = locked(Some("correct horse battery"), plain.clone()).unwrap();
+        assert!(is_locked(&shut));
+        assert!(!is_locked(&plain));
+        assert_eq!(unlock(&shut, "correct horse battery").unwrap(), plain);
+        assert_eq!(unlock(&shut, "wrong"), Err(w("plenty_protect_wrong")));
+    }
 
     #[test]
     fn the_file_restore_and_the_spreadsheet() {

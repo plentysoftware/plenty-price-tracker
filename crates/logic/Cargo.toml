@@ -14,6 +14,7 @@ plenty-model = { path = "../../plenty-core/crates/plenty-model" }
 plenty-ui = { path = "../../plenty-core/crates/plenty-ui" }
 plenty-web = { path = "../../plenty-core/crates/plenty-web" }
 plenty-backup = { path = "../../plenty-core/crates/plenty-backup" }
+plenty-crypto = { path = "../../plenty-core/crates/plenty-crypto" }
 plenty-sync = { path = "../../plenty-core/crates/plenty-sync", default-features = false }
 
 [dev-dependencies]

@@ -212,6 +212,7 @@ pub fn next_in(now: i64) -> i64 {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use plenty_model::source::SyncSource;
     use pricetracker::model::{Alerts, Link, Point};
 
     fn thing(name: &str, prices: &[(i64, i64)], updated: i64) -> Thing {
