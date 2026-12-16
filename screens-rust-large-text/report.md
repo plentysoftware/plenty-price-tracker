@@ -65,10 +65,10 @@ None.
   - 3 months: switched on, then back
 - `026.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
   - All: switched on, then back
-- `027.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 7:34 pm (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 7:34 pm: opened a dialog
-- `028.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 7:34 pm (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 7:34 pm: opened a dialog
+- `027.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 7:57 pm (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 7:57 pm: opened a dialog
+- `028.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 7:57 pm (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 7:57 pm: opened a dialog
 - `029.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
   - Add a shop: opened Edit
 - `030.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
@@ -80,7 +80,7 @@ None.
 - `033.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Any price changes (switched)
   - Any price changes: switched on, then back
 - `034.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's the lowest yet (switched)
-  - It's the lowest yet: switched (no change shown), then back
+  - It's the lowest yet: switched on, then back
 - `035.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's back in stock (switched)
   - It's back in stock: switched on, then back
 - `036.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › I bought it (over the page)
