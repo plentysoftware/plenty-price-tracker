@@ -6,7 +6,7 @@
 use pricetracker::reading::{self, Problem, Reading};
 use pricetracker::web;
 
-use crate::phone::{Hop, Net, NoAnswer};
+use crate::phone::{Hop, Net};
 
 /// The biggest page taken.
 pub const MAX_PAGE: u64 = 8 * 1024 * 1024;
@@ -24,7 +24,7 @@ enum Fetch {
     /// Not somewhere the app may go.
     NotWeb,
     /// No answer.
-    None(NoAnswer),
+    None,
     /// An answer with a problem.
     Status(u16),
 }
@@ -40,7 +40,7 @@ fn fetch(
     let mut address = url.to_string();
     for _ in 0..MAX_HOPS {
         let next = plenty_web::next_hop(&address, None, &resolve).map_err(|_| Fetch::NotWeb)?;
-        match net.hop(&next, max, accept).map_err(Fetch::None)? {
+        match net.hop(&next, max, accept).map_err(|_| Fetch::None)? {
             Hop::Redirect(to) => {
                 address = web::clean(&plenty_web::resolve(&next, &to)).ok_or(Fetch::NotWeb)?;
             }
@@ -48,7 +48,7 @@ fn fetch(
             Hop::Status(s) => return Err(Fetch::Status(s)),
         }
     }
-    Err(Fetch::None(NoAnswer::Broken))
+    Err(Fetch::None)
 }
 
 /// Shopify's own data for a product page.
@@ -105,7 +105,7 @@ pub fn read(net: &dyn Net, link: &str, use_browser: bool) -> Result<Reading, Pro
         Err(Fetch::NotWeb) => return Err(Problem::NotWeb),
         Err(Fetch::Status(404 | 410)) => return Err(Problem::Gone),
         Err(Fetch::Status(_)) => blocked = true,
-        Err(Fetch::None(_)) => {
+        Err(Fetch::None) => {
             if !net.online() {
                 return Err(Problem::Offline);
             }
