@@ -37,34 +37,53 @@ None.
   - Choose what to import: opened another app or Android's own screen
 - `015.png` normal: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
-  - Save to a folder: did nothing on screen
+  - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-  - Send to a device nearby: did nothing on screen
+- `016.png` normal: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+  - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
-  - Scan another device's code: did nothing on screen
+  - Scan another device's code: opened another app or Android's own screen
   - Save prices as a spreadsheet: opened another app or Android's own screen
-  - What's stored: did nothing on screen
-- `016.png` normal: Settings › Backups
+- `017.png` normal: Settings › Your data › What's stored (over the page)
+  - What's stored: opened a dialog
+- `018.png` normal: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-- `017.png` normal: Settings › Backups › Password for backups (switched)
+- `019.png` normal: Settings › Backups › Password for backups (switched)
   - Password for backups: switched on, then back
-- `018.png` normal: Settings › Backups › Cancel (over the page)
+- `020.png` normal: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
   - Back up now, 6 minutes ago: opened another app or Android's own screen
-- `019.png` normal: Settings › Recycle bin
-  - Recycle bin: opened Archive
-- `020.png` normal: Settings › Recycle bin › Watching
+- `021.png` normal: Settings › Watching
   - Watching: opened Watching
-- `021.png` normal: Settings › Recycle bin › Watching › Add something to watch
+- `022.png` normal: Settings › Watching › Add something to watch
   - Add something to watch: opened Add something to watch
-- `022.png` normal: Settings › Recycle bin › Watching › Watching (switched)
+- `023.png` normal: Settings › Watching › Add something to watch › Paste a link (over the page)
+  - Paste a link: changed the page
+- `024.png` normal: Settings › Watching › Add something to watch › Add link (over the page)
+  - Add link: changed the page
+- `025.png` normal: Settings › Watching › Add something to watch › It drops to my price (switched)
+  - It drops to my price: switched on, then back
+- `026.png` normal: Settings › Watching › Add something to watch › Cancel (over the page)
+  - Cancel: changed the page
+- `027.png` normal: Settings › Watching › Add something to watch › It goes on sale (switched)
+  - It goes on sale: switched on, then back
+- `028.png` normal: Settings › Watching › Add something to watch › Start watching (over the page)
+  - Start watching: changed the page
+- `029.png` normal: Settings › Watching › Add something to watch › Any price changes (switched)
+  - Any price changes: switched on, then back
+- `030.png` normal: Settings › Watching › Add something to watch › It's the lowest yet (switched)
+  - It's the lowest yet: switched on, then back
+- `031.png` normal: Settings › Watching › Add something to watch › It's back in stock (switched)
+  - It's back in stock: switched on, then back
+- `032.png` normal: Settings › Watching › Watching (switched)
   - Watching: switched (no change shown), then back
-- `023.png` normal: Settings › Recycle bin › Watching › Archive
+- `033.png` normal: Settings › Watching › Archive
   - Archive: opened Archive
-- `024.png` normal: Settings › Recycle bin › Watching › Settings
-  - Settings: opened Settings
+- `034.png` normal: Settings › Watching › Archive › Watching
+  - Watching: opened Watching
   - (came back to , not Archive)
+  - (came back to , not Watching)
   - (came back to , not Settings)
 
 ## Server log
