@@ -55,7 +55,7 @@ pub enum Undo {
     /// A thing moved to the bin.
     Delete(String),
     /// A shop removed: (thing, link, where it was).
-    Link(String, Link, usize),
+    Link(String, Box<Link>, usize),
 }
 
 /// The form's thing.
@@ -835,7 +835,7 @@ fn menu_picked(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, i: usize)
             Some("remove") => {
                 let got = act::remove_link(&mut lock(&st.k), &thing, &link, now);
                 if let Ok(Some((l, at, said))) = got {
-                    st.s.undo = Some(Undo::Link(thing.clone(), l, at));
+                    st.s.undo = Some(Undo::Link(thing.clone(), Box::new(l), at));
                     say(win, &said, true);
                 }
                 show_thing(win, st, phone);
