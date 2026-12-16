@@ -44,7 +44,7 @@ None.
   - At about, 7:00 am: opened a list of 9 choices
 - `015.png` sideways: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 3:55 pm: did nothing on screen
+  - Last full check, Checked today, 4:21 pm: did nothing on screen
 - `016.png` sideways: Settings › Shops
   - Shops: opened Shops
 - `017.png` sideways: Settings › Notifications
