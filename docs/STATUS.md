@@ -8,8 +8,8 @@
 
 - [x] 1. Outline
 - [x] 2. Engine with tests (`crates/pricetracker`: 62 tests, 0.1.0's vectors and its file shapes)
-- [ ] 3. Core pieces (`pricetracker-core`: shell `webpage`)
-- [ ] 4. App (`crates/logic`, `crates/app`, `android/`, build.yml, release.yml)
+- [x] 3. Core pieces (`pricetracker-core`: shell `webpage`, Check green)
+- [ ] 4. App: `crates/logic` done (tests green on GitHub); `crates/app`, `android/`, build.yml, release.yml written, first Build under way
 - [ ] 5. Plenty Connect: nothing needed (server already keeps `pricetracker`)
 
 ## Decisions made for Declan

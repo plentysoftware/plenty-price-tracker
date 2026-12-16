@@ -8,10 +8,9 @@ name: F-Droid repo
 # The Release workflow publishes with GitHub's own token, which doesn't start "release published"
 # workflows, so this follows the Release run instead.
 
+# From 0.21.0 (the Rust rewrite) Price Tracker is published in the Plenty Apps F-Droid repo (plenty-fdroid) instead,
+# and this repo gets nothing new (answer R6): it no longer follows the Release run; by hand only (for the Moved notice).
 on:
-  workflow_run:
-    workflows: [Release]
-    types: [completed]
   workflow_dispatch:
 
 permissions:

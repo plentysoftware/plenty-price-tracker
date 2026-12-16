@@ -15,6 +15,10 @@
     "pt_down_label": "Down",
     "pt_up_label": "Up",
     "pt_bin_kind": "Thing",
-    "pt_read_with_me_title": "%1$s's page"
+    "pt_read_with_me_title": "%1$s's page",
+    "pt_promise": "What you watch stays on this phone. Price Tracker opens only the shop pages you add, straight from your phone. No ads, no tracking, no account.",
+    "pt_use": "Use",
+    "pt_close": "Close",
+    "pt_remove": "Remove"
   }
 }

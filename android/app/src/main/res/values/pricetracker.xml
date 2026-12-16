@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The names, icon colour and widget words Android shows, the only words Android needs outside Rust -->
+<resources>
+    <string name="app_name">Plenty Price Tracker</string>
+    <string name="app_home_name">Price Tracker</string>
+    <string name="settings">Settings</string>
+    <string name="pt_share_label">Watch the price</string>
+    <string name="pt_widget_description">The things you\'re watching, with their best prices</string>
+    <color name="tracker_icon_background">#FF0A6661</color>
+    <color name="pt_widget_bg">#FF0A6661</color>
+</resources>
