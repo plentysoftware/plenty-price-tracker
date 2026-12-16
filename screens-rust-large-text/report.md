@@ -44,7 +44,7 @@ None.
   - At about, 7:00 am: opened a list of 9 choices
 - `015.png` large-text: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 3:55 pm: did nothing on screen
+  - Last full check, Checked today, 4:21 pm: did nothing on screen
 - `016.png` large-text: Settings › Shops
   - Shops: opened Shops
 - `017.png` large-text: Settings › Notifications
@@ -72,3 +72,24 @@ None.
   - Permissions: opened Permissions
   - Notifications, Allowed: did nothing on screen
   - App permissions: opened another app or Android's own screen
+- `028.png` large-text: Settings › Make it yours
+  - Make it yours: opened Make it yours
+  - Add the Watching widget: opened another app or Android's own screen
+- `029.png` large-text: Settings › Make it yours › Widget style, Match the app (over the page)
+  - Widget style, Match the app: opened a dialog
+- `030.png` large-text: Settings › Make it yours › Theme, Follow phone (over the page)
+  - Theme, Follow phone: opened a dialog
+- `031.png` large-text: Settings › Make it yours › App colour (a list of 10)
+  - App colour: opened a list of 10 choices
+- `032.png` large-text: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `033.png` large-text: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `034.png` large-text: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+- `035.png` large-text: Settings › Make it yours › Corners, Round (over the page)
+  - Corners, Round: opened a dialog
+- `036.png` large-text: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+- `037.png` large-text: Settings › Make it yours › Names under the tabs, Always (over the page)
+  - Names under the tabs, Always: opened a dialog
