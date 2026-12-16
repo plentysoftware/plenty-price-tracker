@@ -47,53 +47,57 @@ None.
 - `016.png` small-phone: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
   - Back up now, 5 minutes ago: opened another app or Android's own screen
-- `017.png` small-phone: Settings › Watching
+- `017.png` small-phone: Settings › Recycle bin
+  - Recycle bin: opened Recycle bin
+- `018.png` small-phone: Settings › Recycle bin › Use the recycle bin (switched)
+  - Use the recycle bin: switched on, then back
+- `019.png` small-phone: Settings › Watching
   - Watching: opened Watching
-- `018.png` small-phone: Settings › Watching › Check prices now (over the page)
+- `020.png` small-phone: Settings › Watching › Check prices now (over the page)
   - Check prices now: changed the page
-- `019.png` small-phone: Settings › Watching › Sort (over the page)
+- `021.png` small-phone: Settings › Watching › Sort (over the page)
   - Sort: opened a dialog
-- `020.png` small-phone: Settings › Watching › All (switched)
+- `022.png` small-phone: Settings › Watching › All (switched)
   - All: switched on, then back
-- `021.png` small-phone: Settings › Watching › Dropped (switched)
+- `023.png` small-phone: Settings › Watching › Dropped (switched)
   - Dropped: switched on, then back
-- `022.png` small-phone: Settings › Watching › On sale (switched)
+- `024.png` small-phone: Settings › Watching › On sale (switched)
   - On sale: switched on, then back
-- `023.png` small-phone: Settings › Watching › Went up (switched)
+- `025.png` small-phone: Settings › Watching › Went up (switched)
   - Went up: switched on, then back
-- `024.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday
+- `026.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday
   - Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday: opened Coffee machine
-- `025.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Edit
+- `027.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Edit
   - Edit: opened Edit
-- `026.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › More (over the page)
+- `028.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › More (over the page)
   - More: opened a dialog
-- `027.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 30 days (switched)
+- `029.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 30 days (switched)
   - 30 days: switched (no change shown), then back
-- `028.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 3 months (switched)
+- `030.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 3 months (switched)
   - 3 months: switched on, then back
-- `029.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
+- `031.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
   - All: switched on, then back
-- `030.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 7:11 pm (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 7:11 pm: opened a dialog
-- `031.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 7:11 pm (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 7:11 pm: opened a dialog
-- `032.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
+- `032.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 7:35 pm (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 7:35 pm: opened a dialog
+- `033.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 7:35 pm (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 7:35 pm: opened a dialog
+- `034.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
   - Add a shop: opened Edit
-- `033.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
+- `035.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `034.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Cancel (over the page)
+- `036.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Cancel (over the page)
   - Cancel: changed the page
-- `035.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It goes on sale (switched)
+- `037.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `036.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Any price changes (switched)
+- `038.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Any price changes (switched)
   - Any price changes: switched on, then back
-- `037.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's the lowest yet (switched)
+- `039.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `038.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's back in stock (switched)
+- `040.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `039.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › I bought it (over the page)
+- `041.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › I bought it (over the page)
   - I bought it: opened a dialog
-- `040.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Stop watching
+- `042.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Stop watching
   - Stop watching: opened Watching
   - (came back to , not Coffee machine)
   - (came back to , not Watching)
