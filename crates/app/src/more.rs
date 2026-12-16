@@ -251,6 +251,7 @@ fn set_value(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, key: &str, 
 fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
     match id {
         "help" => phone.open_link(&format!("{}#help", pricetracker_logic::REPO)),
+        "plenty_software" => phone.open_link(plenty_ui::actions::WEBSITE),
         "android_notifications" => phone.open_system("notifications"),
         "plenty_bin" | "bin" | "recycle_bin" => show_bin(win, st, phone),
         "add_widget" | pages::ADD_WIDGET => {
