@@ -762,7 +762,7 @@ impl crate::AppPhone for Android<'static> {
     }
     fn joined_here(
         &self,
-        then: Box<dyn FnOnce(Option<(String, plenty_sync::family::Status)>) + Send>,
+        then: crate::JoinedHere,
     ) {
         let p: &'static ShellPhone = self.0;
         std::thread::spawn(move || then(plenty_shell::family::joined_here(p)));

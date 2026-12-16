@@ -58,6 +58,9 @@ fn app_icon(name: &str) -> Option<&'static [u8]> {
 const APP_ICON: &[u8] = include_bytes!("../ui/logo.svg");
 
 /// What the screens need from the phone besides what the logic needs (the shell on Android).
+/// Told another Plenty app here that's joined to Plenty Connect: its package and how it's joined.
+pub type JoinedHere = Box<dyn FnOnce(Option<(String, plenty_sync::family::Status)>) + Send>;
+
 pub trait AppPhone: Phone {
     /// Opens a link (the privacy policy, Help, a shop's page in the person's browser).
     fn open_link(&self, _url: &str) {}
@@ -231,7 +234,7 @@ pub trait AppPhone: Phone {
     /// the screen.
     fn joined_here(
         &self,
-        then: Box<dyn FnOnce(Option<(String, plenty_sync::family::Status)>) + Send>,
+        then: JoinedHere,
     ) {
         then(None);
     }
