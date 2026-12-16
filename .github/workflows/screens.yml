@@ -4,7 +4,8 @@ name: Screens
 # small phone, a tablet, sideways and dark. The app is built once for the
 # emulator (x86_64), then checked on each screen. Screenshots and a report go to the
 # ci-results branch: "screens" and "screens-<variant>" for main, "screens-<branch>" and "screens-<branch>-<variant>"
-# for a work branch (rust).
+# for a work branch (rust). tools/screens_seed.sh first shows first open, then adds made-up things to watch (as 0.1.0
+# kept them, so the app takes them over), and afterwards goes through a thing's page and adding one.
 on:
   workflow_dispatch:
   push:
@@ -102,7 +103,9 @@ jobs:
           script: |
             adb install -r screens.apk
             for p in POST_NOTIFICATIONS; do adb shell pm grant org.plentysoftware.pricetracker.debug android.permission.$p || true; done
+            PLENTY_SCREEN_VARIANT=${{ matrix.variant }} bash tools/screens_seed.sh org.plentysoftware.pricetracker.debug before 2>&1 | tee -a build.log
             bash -c 'set -o pipefail; PLENTY_SCREEN_VARIANTS=${{ matrix.variant }} python3 plenty-core/tools/screens.py org.plentysoftware.pricetracker.debug out 2>&1 | tee -a build.log'
+            PLENTY_SCREEN_VARIANT=${{ matrix.variant }} bash tools/screens_seed.sh org.plentysoftware.pricetracker.debug walk 2>&1 | tee -a build.log
       - name: Save the screenshots and report
         if: always()
         env:

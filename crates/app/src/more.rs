@@ -1,5 +1,6 @@
 //! Settings (the third tab): Plenty Core's pages in the family order with Price Tracker's own (Price checks, Shops,
-//! Notifications' rows, Your data's spreadsheet, Product pictures), Plenty Connect (join, Sync now, leave), Backups,
+//! Notifications' rows, Your data's spreadsheet, Product pictures), Plenty Connect (join, Sync now, leave), Other ways
+//! to sync (`othersync`), Backups,
 //! Permissions, the recycle bin, and Your data's export and import.
 
 use std::rc::Rc;
@@ -50,7 +51,7 @@ fn page(st: &Ui, phone: &dyn AppPhone) -> Page {
         ids::CONNECT => Some(connect.clone()),
         ids::BACKUPS => Some(backups.clone()),
         ids::PERMISSIONS => Some(perms.clone()),
-        _ => pages::own_page(id, &k, &f, true),
+        _ => crate::othersync::page(phone, id).or_else(|| pages::own_page(id, &k, &f, true)),
     })
 }
 
@@ -111,8 +112,9 @@ pub fn show_settings(win: &TrackerWindow, st: &Ui, phone: &dyn AppPhone) {
     let icon = {
         let k = lock(&st.k);
         let cx = ctx_with(st, phone, &k);
-        st.nav
-            .header_icon(&st.shared, &cx, &|id| pages::own_page(id, &k, &f, true))
+        st.nav.header_icon(&st.shared, &cx, &|id| {
+            crate::othersync::page(phone, id).or_else(|| pages::own_page(id, &k, &f, true))
+        })
     };
     let (img, has, is_app) = crate::settings_header_icon(&icon, APP_ICON);
     win.set_settings_header_icon(img);
@@ -157,7 +159,13 @@ fn tapped(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, s: usize, r: u
             win.set_dialog(1);
         }
         Tapped::Set(key, v) => set_value(win, st, phone, &key, &v),
-        Tapped::Action(id) => action(win, st, phone, &id),
+        Tapped::Action(id) => {
+            if !crate::othersync::row_action(win, st, phone, &id, r)
+                && !crate::othersync::action(win, st, phone, &id)
+            {
+                action(win, st, phone, &id);
+            }
+        }
         Tapped::Colour => {
             if let Row::Colour {
                 title,
@@ -252,6 +260,7 @@ fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
             );
         }
         "notifications" => phone.ask("notifications"),
+        "camera" => phone.ask("camera"),
         "android_permissions" => phone.open_system("app"),
         "feedback" => {
             phone.open_link("mailto:support@plentysoftware.org?subject=Plenty%20Price%20Tracker")
@@ -460,15 +469,23 @@ fn backups_page(k: &pricetracker_logic::keep::Kept, phone: &dyn AppPhone) -> Pag
     p
 }
 
-/// Settings › Permissions: notifications are all Price Tracker asks for.
+/// Settings › Permissions: notifications, and the camera (only to scan another device's pairing code).
 fn permissions_page(phone: &dyn AppPhone) -> Page {
     plenty_ui::settings::permissions(
-        &[plenty_ui::settings::Need {
-            id: "notifications",
-            title: w("plenty_perm_notifications"),
-            why: w("pt_perm_notifications"),
-            allowed: phone.notifications_allowed(),
-        }],
+        &[
+            plenty_ui::settings::Need {
+                id: "notifications",
+                title: w("plenty_perm_notifications"),
+                why: w("pt_perm_notifications"),
+                allowed: phone.notifications_allowed(),
+            },
+            plenty_ui::settings::Need {
+                id: "camera",
+                title: w("plenty_perm_camera"),
+                why: w("plenty_perm_camera_why"),
+                allowed: phone.camera_allowed(),
+            },
+        ],
         Vec::<Row>::new(),
     )
 }

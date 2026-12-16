@@ -2,7 +2,7 @@
 //! (`pricetracker-logic`) and, on Android, to the phone through Plenty Core's shell (`android`).
 //!
 //! - Watching and Archive, with Settings the third tab (Declan's call); a thing's own page; the add and change form;
-//!   first open; Settings, the bin and the dialogs.
+//!   first open; Settings (with Other ways to sync), the bin and the dialogs.
 //! - [`AppPhone`]: what the screens ask of the phone besides what the logic asks.
 
 #![allow(clippy::too_many_arguments)]
@@ -39,6 +39,7 @@ plenty_ui::lock_glue!(TrackerWindow);
 mod android;
 pub mod kept;
 mod more;
+mod othersync;
 mod screens;
 
 use kept::lock;
@@ -64,7 +65,7 @@ pub trait AppPhone: Phone {
     fn open_system(&self, _page: &str) {}
     /// Hide from screenshots.
     fn secure_screen(&self, _on: bool) {}
-    /// Asks for a permission (`notifications`).
+    /// Asks for a permission (`notifications`, `camera`).
     fn ask(&self, _permission: &str) {}
     /// The phone's own dark mode is on.
     fn phone_dark(&self) -> bool {
@@ -120,6 +121,8 @@ pub trait AppPhone: Phone {
     }
     /// Runs a background job soon (`sync`).
     fn run_job(&self, _job: &str) {}
+    /// Runs a background job once, in `secs` seconds.
+    fn run_later(&self, _job: &str, _secs: i64) {}
     /// Reads one link's price, away from the screen; `then` hears it (on another thread).
     fn read_link(
         &self,
@@ -156,6 +159,64 @@ pub trait AppPhone: Phone {
     /// A thing a notification or the widget opened, or a Plenty Connect join link ([`JOIN_PLACE`], then the
     /// link), once.
     fn opened_at(&self) -> Option<String> {
+        None
+    }
+    /// The camera may be used (scanning a pairing code).
+    fn camera_allowed(&self) -> bool {
+        false
+    }
+    /// Scans a QR code with the camera: its text, or None.
+    fn scan_code(&self, _prompt: &str, then: Box<dyn FnOnce(Option<String>) + Send>) {
+        then(None);
+    }
+    /// A backup password is set (Settings › Backups, kept in the Keystore): a folder can be locked with it.
+    fn has_backup_password(&self) -> bool {
+        false
+    }
+    /// Other ways to sync's place on this phone (pairings, the folder, how it went), when the phone has one.
+    fn sync_keep(&self) -> Option<Arc<plenty_sync::phone::keep::Keep>> {
+        None
+    }
+    /// One sync with your other devices and the folder, away from the screen; `then` hears how it went.
+    fn other_sync(
+        &self,
+        _listen_ms: i64,
+        _manual: bool,
+        then: Box<dyn FnOnce(plenty_sync::phone::runner::Ran) + Send>,
+    ) {
+        then(plenty_sync::phone::runner::Ran::default());
+    }
+    /// Pairs with another device, away from the screen: showing this phone's code (`scanned` None; `show` hears the
+    /// code's link) or using the other's (`scanned`). `check` asks the person whether the six digits match; `stop`
+    /// ends it early; `then` hears the other device's name.
+    fn pair(
+        &self,
+        _scanned: Option<String>,
+        _show: Box<dyn Fn(String) + Send + Sync>,
+        _check: Box<dyn Fn(String, String) -> bool + Send + Sync>,
+        _stop: Arc<std::sync::atomic::AtomicBool>,
+        then: Box<dyn FnOnce(Result<String, plenty_sync::phone::runner::PairProblem>) + Send>,
+    ) {
+        then(Err(plenty_sync::phone::runner::PairProblem::NoWifi));
+    }
+    /// Pairings the other Plenty apps here have made that this one hasn't (`mine`: the ones it has).
+    fn pair_offers(
+        &self,
+        _mine: Vec<String>,
+        then: Box<dyn FnOnce(Vec<plenty_sync::family::PairOffer>) + Send>,
+    ) {
+        then(Vec::new());
+    }
+    /// The other Plenty apps here that use this pairing too.
+    fn pair_used_by(&self, _id: String, then: Box<dyn FnOnce(Vec<String>) + Send>) {
+        then(Vec::new());
+    }
+    /// Unpairs in every Plenty app here.
+    fn unpair_everywhere(&self, _id: String) {}
+    /// Stops syncing through the folder (what's in it stays).
+    fn stop_folder(&self) {}
+    /// Another app's name, from its package.
+    fn app_label(&self, _package: &str) -> Option<String> {
         None
     }
 }
@@ -369,6 +430,8 @@ pub fn run(win: &TrackerWindow, phone: Rc<dyn AppPhone>) {
     if phone.client().is_some_and(|c| c.is_joined()) {
         phone.run_job("sync");
     }
+    // your other devices and the folder: the next round at the next whole interval
+    othersync::schedule(phone.as_ref());
     if let Ok(mut s) = st.try_borrow_mut() {
         screens::refresh(win, &mut s, phone.as_ref());
         screens::arrived(win, &mut s, phone.as_ref());

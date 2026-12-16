@@ -1,6 +1,6 @@
 [package]
 name = "pricetracker-logic"
-description = "Plenty Price Tracker's app logic without screens: what's kept in Plenty Core's store, the takeover of 0.1.0, reading a shop's page (a plain request, then Android's browser out of sight), the checks and their notifications, the changes people make (with the bin and Undo), Plenty Connect's round (ids per person), Your data, the settings copy, what each screen shows, the Settings pages and the widget, all testable on a computer through the Phone and Net traits"
+description = "Plenty Price Tracker's app logic without screens: what's kept in Plenty Core's store, the takeover of 0.1.0, reading a shop's page (a plain request, then Android's browser out of sight), the checks and their notifications, the changes people make (with the bin and Undo), Plenty Connect's round (ids per person), other-device and folder sync, Your data, the settings copy, what each screen shows, the Settings pages and the widget, all testable on a computer through the Phone and Net traits"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
@@ -14,6 +14,7 @@ plenty-model = { path = "../../plenty-core/crates/plenty-model" }
 plenty-ui = { path = "../../plenty-core/crates/plenty-ui" }
 plenty-web = { path = "../../plenty-core/crates/plenty-web" }
 plenty-backup = { path = "../../plenty-core/crates/plenty-backup" }
+plenty-sync = { path = "../../plenty-core/crates/plenty-sync", default-features = false }
 
 [dev-dependencies]
 tempfile = "3"

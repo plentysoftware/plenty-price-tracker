@@ -1,11 +1,41 @@
 #!/usr/bin/env bash
-# Test data for the Screens check (plenty-apps' tools/screens.py runs this after first open, each pass, with adb on hand
-# and PLENTY_PKG set): sample things to watch, then a walk through the screens screens.py doesn't open by itself.
+# Sample things for the Screens check (made-up names and prices), with adb on hand.
+#
+#   screens_seed.sh <package> before   first open as a new person sees it (a picture in out/shots), then the sample
+#                                      things written as 0.1.0 kept them (files/things.json), so the Rust app takes
+#                                      them over at its next start: Watching, Archive, Shops and the rest have
+#                                      something in them when Plenty Core's tools/screens.py goes through them
+#   screens_seed.sh <package> walk     after screens.py: a thing's page, Add something to watch, and (on the normal
+#                                      phone) real shops' pages shared from the browser (seed_walk.py)
+# PLENTY_SCREEN_VARIANT: the screen being checked (normal, dark...); first open's picture and the walk are the normal
+# phone's only.
 set -u
-pkg="${PLENTY_PKG:?}"
+pkg="${1:?the app's package}"
+step="${2:?before or walk}"
 here="$(cd "$(dirname "$0")" && pwd)"
-adb shell am force-stop "$pkg"
-python3 "$here/seed_things.py" | adb exec-in "run-as $pkg sh -c 'mkdir -p files && cat > files/things.json'"
-echo "sample things: $?"
-python3 "$here/seed_walk.py" "$pkg"
-echo "walkthrough: done"
+case "$step" in
+  before)
+    # on the normal phone only: the other screens are set up by screens.py itself, after this
+    if [ "${PLENTY_SCREEN_VARIANT:-normal}" = normal ]; then
+      mkdir -p out/shots
+      adb shell am force-stop "$pkg"
+      adb shell monkey -p "$pkg" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
+      sleep 8
+      adb exec-out screencap -p > out/shots/000-first-open.png
+      adb shell am force-stop "$pkg"
+    fi
+    # what that first start kept goes, so the takeover runs again with the sample things
+    adb shell "run-as $pkg sh -c 'rm -rf files/rust files/rust.spare'"
+    python3 "$here/seed_things.py" | adb exec-in "run-as $pkg sh -c 'mkdir -p files && cat > files/things.json'"
+    echo "sample things: $?"
+    ;;
+  walk)
+    [ "${PLENTY_SCREEN_VARIANT:-normal}" = normal ] || exit 0
+    PLENTY_PKG="$pkg" python3 "$here/seed_walk.py" "$pkg"
+    echo "walkthrough: done"
+    ;;
+  *)
+    echo "before or walk"
+    exit 2
+    ;;
+esac
