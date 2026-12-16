@@ -47,7 +47,7 @@ each line on the Pixel in part B.
 - [x] The takeover of `things.json` (with each link's notes, rev, dirty), `pictures/`, `deleted_things.txt`, the bin, `tracker_prefs`, `Prefs`, `tracker_checks`, `tracker_backup`, `tracker_sync`; 0.1.0's WorkManager jobs cancelled
 - [x] Plenty Connect: `pricetracker`, `<person>.t-<id>` and `<person>.settings`, private, the newer wins with both histories kept, Kotlin phones and Rust phones together
 - [x] WebView cookies: the same folder as 0.1.0's
-- [ ] Household check on GitHub (household.yml) once the app builds
+- [x] Household check on GitHub (household.yml): joined and every screen gone through, no problems (run 49843730410)
 
 ## New in 0.21.0 (decisions made for Declan)
 
