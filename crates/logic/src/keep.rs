@@ -160,7 +160,7 @@ impl State {
     /// Whether a shop's site is checked.
     pub fn shop_on(&self, url: &str) -> bool {
         let site = pricetracker::web::site(url);
-        !self.shops_off.iter().any(|s| *s == site)
+        !self.shops_off.contains(&site)
     }
 }
 

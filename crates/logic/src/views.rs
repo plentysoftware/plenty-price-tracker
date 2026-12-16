@@ -190,7 +190,7 @@ pub fn price_with(mine: &str, thousands: bool, c: i64, currency: &str) -> String
         }
         grouped.push(ch);
     }
-    let n = if abs % 100 == 0 {
+    let n = if abs.is_multiple_of(100) {
         grouped
     } else {
         format!("{grouped}.{:02}", abs % 100)
@@ -841,7 +841,10 @@ mod tests {
         let groups = watching(&f, std::slice::from_ref(&t), "", "all", "state");
         assert_eq!(groups[0].title, "Price dropped");
         assert!(watching(&f, std::slice::from_ref(&t), "", "up", "state").is_empty());
-        assert_eq!(watching_line(&f, &[t.clone()]), "1 thing · not checked yet");
+        assert_eq!(
+            watching_line(&f, std::slice::from_ref(&t)),
+            "1 thing · not checked yet"
+        );
         let v = thing(&f, &t, 30);
         assert_eq!(v.pill, "Lowest price yet");
         assert_eq!(v.line, "JB Hi-Fi · $201 less than when you added it");
