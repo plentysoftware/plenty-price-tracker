@@ -7,7 +7,7 @@
 ## Where the rewrite is (part A)
 
 - [x] 1. Outline
-- [ ] 2. Engine with tests (`crates/pricetracker`)
+- [x] 2. Engine with tests (`crates/pricetracker`: 62 tests, 0.1.0's vectors and its file shapes)
 - [ ] 3. Core pieces (`pricetracker-core`: shell `webpage`)
 - [ ] 4. App (`crates/logic`, `crates/app`, `android/`, build.yml, release.yml)
 - [ ] 5. Plenty Connect: nothing needed (server already keeps `pricetracker`)

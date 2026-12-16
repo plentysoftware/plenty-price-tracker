@@ -8,3 +8,9 @@ local.properties
 *.jks
 *.keystore
 __pycache__/
+
+# Rust
+/target
+/crates/app/jniLibs
+/crates/app/target
+/android/app/src/main/jniLibs
