@@ -464,13 +464,24 @@ export component TrackerWindow inherits PlentyWindow {
                                 accessible-role: none;
                             }
                         }
-                        if root.th-lines.length > 1: HorizontalLayout {
+                        if root.th-lines.length == 2: HorizontalLayout {
                             spacing: 14px;
                             alignment: start;
                             for l in root.th-lines: HorizontalLayout {
                                 spacing: 6px;
                                 VerticalLayout { alignment: center; Rectangle { width: 14px; height: 4px; border-radius: 2px; background: l.colour; } }
                                 Text { text: l.shop; color: PlentyTheme.text; font-size: 0.857rem; }
+                            }
+                        }
+                        // three shops or more, one to a line: side by side they were wider than the card, and the
+                        // chart ran off its edge
+                        if root.th-lines.length > 2: VerticalLayout {
+                            spacing: 4px;
+                            for l in root.th-lines: HorizontalLayout {
+                                spacing: 6px;
+                                alignment: start;
+                                VerticalLayout { alignment: center; Rectangle { width: 14px; height: 4px; border-radius: 2px; background: l.colour; } }
+                                Text { text: l.shop; color: PlentyTheme.text; font-size: 0.857rem; wrap: word-wrap; }
                             }
                         }
                         if root.th-facts != "": Text { text: root.th-facts; color: PlentyTheme.quiet; font-size: 0.857rem; wrap: word-wrap; }
@@ -682,7 +693,9 @@ export component TrackerWindow inherits PlentyWindow {
         title: root.qr-title;
         main-label: root.qr-share;
         cancel-label: root.w-close;
-        HorizontalLayout { alignment: center; QrCode { code: root.qr-code; label: root.qr-title; } }
+        // as wide as the dialog allows: a fixed 260px was wider than a small phone's dialog, and the words under it
+        // were cut off on the right
+        HorizontalLayout { alignment: center; QrCode { code: root.qr-code; label: root.qr-title; size: min(260px, root.width - 100px); } }
         Text { text: root.qr-hint; color: PlentyTheme.text; font-size: 1rem; wrap: word-wrap; }
         main => { root.dialog = 0; root.qr-shared(); }
         cancel => { root.dialog = 0; root.qr-closed(); }

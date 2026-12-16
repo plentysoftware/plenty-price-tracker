@@ -62,8 +62,13 @@ def tap(text):
     p = find(text)
     if p: adb("shell", "input", "tap", str(p[0]), str(p[1])); time.sleep(1.5)
     return p is not None
+def size():
+    """The screen in pixels (CI's emulator is far smaller than the Pixel's 1080 by 2424)."""
+    m = re.search(r"(\d+)x(\d+)", adb("shell", "wm", "size").split("Override size:")[-1])
+    return (int(m.group(1)), int(m.group(2))) if m else (1080, 2400)
 def scroll():
-    adb("shell", "input", "swipe", "540", "1900", "540", "700", "400"); time.sleep(1)
+    w, h = size()
+    adb("shell", "input", "swipe", str(w // 2), str(h * 3 // 4), str(w // 2), str(h // 4), "400"); time.sleep(1)
 def start():
     adb("shell", "am", "force-stop", pkg)
     adb("shell", "monkey", "-p", pkg, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(4)
@@ -98,6 +103,7 @@ for name, url in links:
     time.sleep(5)
     clean()
     tap("Something new")
+    tap("Use")
     time.sleep(35)
     shot(f"shared-{name}")
 adb("shell", "am", "force-stop", pkg)
