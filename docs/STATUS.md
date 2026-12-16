@@ -2,27 +2,28 @@
 
 ## Version
 
-0.1.0 (beta), released 9 December 2026 (tag v0.1.0, APK on GitHub). Own F-Droid repo https://pricetracker.plentysoftware.org/ (fingerprint 59d36e24…e2bc), rebuilt after each release. Website and README link both. Shared code: plenty-apps a1d4cc4.
+0.1.0 (beta, Kotlin) released 9 December 2026 on `main`. **0.21.0, the Rust rewrite, is being built on `rust`** (part A on the laptop, part B on the phone). Outline: inbox `4-Apps/Price-Tracker/20261217 Plenty Price Tracker Rust outline 1.0.0.md`.
 
-## Next
+## Where the rewrite is (part A)
 
-- Plenty Connect sync once the server and shared code know Price Tracker.
+- [x] 1. Outline
+- [ ] 2. Engine with tests (`crates/pricetracker`)
+- [ ] 3. Core pieces (`pricetracker-core`: shell `webpage`)
+- [ ] 4. App (`crates/logic`, `crates/app`, `android/`, build.yml, release.yml)
+- [ ] 5. Plenty Connect: nothing needed (server already keeps `pricetracker`)
+
+## Decisions made for Declan
+
+1. Each shop gets a Check this shop switch (Settings › Price tracking › Shops), and Privacy and security gets Product pictures (answer 27).
+2. A new Watching widget (Make it yours › Widgets).
+3. Price reading stays in the app's engine until a second app needs it in Core.
+4. The daily check is an hourly WorkManager job that waits for the hour; 0.1.0's `price-checks` work is cancelled at takeover.
+5. Shops that turn plain requests away are read in Core's new shell `webpage` (a hidden WebView), and Read the price with me uses its web screen.
 
 ## Held (waiting for Declan's go)
 
-- iOS version (Declan, 9 Dec 2026: Android only for now, iOS later).
+- iOS version (Declan, 9 Dec 2026: Android only for now).
 
-## Known limits
+## Known limits (0.1.0)
 
-- Read correctly in the emulator check: JB Hi-Fi, Harvey Norman and The Good Guys. Bunnings turned the app away. For those: Read the price with me, or Type the price.
-- Plenty Connect sync waits for the server and shared code to know Price Tracker (docs/PLENTY-CONNECT-HANDOVER.md). Until then the app says the server needs an update.
-
-## Click-test first
-
-1. Share a JB Hi-Fi, Harvey Norman and The Good Guys page from the browser: does each price come up?
-2. Leave it overnight: does the daily check run at about 7 am, and do notifications come?
-3. Settings tab, and back to Watching.
-
-## For the Plenty Connect chat
-
-See docs/PLENTY-CONNECT-HANDOVER.md.
+- Bunnings turned the app away in the emulator check: Read the price with me, or Type the price.
