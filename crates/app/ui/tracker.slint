@@ -74,7 +74,7 @@ export component TrackerWindow inherits PlentyWindow {
         if (root.lock-shown) { if (root.lock-can-cancel) { root.lock-cancel(); } }
         else if (root.dialog == 1) { root.dialog = 0; root.chose(-1); }
         else if (root.dialog == 12) { root.dialog = 0; root.qr-closed(); }
-        else if (root.dialog == 6) { root.dialog = 0; root.pw-value = ""; }
+        else if (root.dialog == 6) { root.dialog = 0; root.pw-value = ""; root.pw-cancelled(); }
         else if (root.dialog != 0) { root.dialog = 0; }
         else if (root.screen == 1) { root.settings-back(); }
         else if (root.screen == 3) { root.thing-back(); }
@@ -142,6 +142,9 @@ export component TrackerWindow inherits PlentyWindow {
     in property <float> th-own-at;
     in property <string> th-facts;
     in property <string> th-chart-spoken;
+    // only one price so far: a dot and these words in place of the chart
+    in property <string> th-one-price;
+    in property <color> th-one-colour;
     in property <string> w-shops;
     in property <[ShopData]> th-shops;
     in property <string> th-no-shops;
@@ -264,6 +267,8 @@ export component TrackerWindow inherits PlentyWindow {
     in property <string> pw-label;
     in-out property <string> pw-value;
     callback pw-done(string);
+    // the password dialog closed without one (Password for backups' switch goes back off)
+    callback pw-cancelled();
     in property <string> colour-title;
     in property <[color]> colour-palette;
     in property <color> colour-chosen;
@@ -321,6 +326,9 @@ export component TrackerWindow inherits PlentyWindow {
                 VerticalLayout {
                     padding: 14px;
                     spacing: 10px;
+                    // a short list (Archive's Bought, one thing) stays as tall as its cards: without it the cards
+                    // were stretched to fill the screen, their lines spread apart
+                    alignment: start;
                     if root.empty: VerticalLayout {
                         padding-top: 64px;
                         spacing: 16px;
@@ -406,7 +414,18 @@ export component TrackerWindow inherits PlentyWindow {
                     }
                 }
                 if root.th-has-history: SectionTitle { text: root.w-history; }
-                if root.th-has-history: Card {
+                if root.th-has-history && root.th-one-price != "": Card {
+                    HorizontalLayout {
+                        padding: 16px;
+                        spacing: 12px;
+                        VerticalLayout {
+                            alignment: center;
+                            Rectangle { width: 14px; height: 14px; border-radius: 7px; background: root.th-one-colour; accessible-role: none; }
+                        }
+                        Text { text: root.th-one-price; color: PlentyTheme.text; font-size: 1rem; wrap: word-wrap; horizontal-stretch: 1; vertical-alignment: center; }
+                    }
+                }
+                if root.th-has-history && root.th-one-price == "": Card {
                     VerticalLayout {
                         padding: 16px;
                         spacing: 10px;
@@ -424,6 +443,8 @@ export component TrackerWindow inherits PlentyWindow {
                                 height: parent.height;
                                 viewbox-width: 100;
                                 viewbox-height: 100;
+                                // the whole box, not a square in its middle
+                                fit: ImageFit.fill;
                                 commands: l.path;
                                 stroke: l.colour;
                                 stroke-width: 2.5px;
@@ -435,6 +456,7 @@ export component TrackerWindow inherits PlentyWindow {
                                 height: parent.height;
                                 viewbox-width: 100;
                                 viewbox-height: 100;
+                                fit: ImageFit.fill;
                                 commands: "M 0 " + root.th-own-at + " L 2 " + root.th-own-at + " M 6 " + root.th-own-at + " L 8 " + root.th-own-at + " M 12 " + root.th-own-at + " L 14 " + root.th-own-at + " M 18 " + root.th-own-at + " L 20 " + root.th-own-at + " M 24 " + root.th-own-at + " L 26 " + root.th-own-at + " M 30 " + root.th-own-at + " L 32 " + root.th-own-at + " M 36 " + root.th-own-at + " L 38 " + root.th-own-at + " M 42 " + root.th-own-at + " L 44 " + root.th-own-at + " M 48 " + root.th-own-at + " L 50 " + root.th-own-at + " M 54 " + root.th-own-at + " L 56 " + root.th-own-at + " M 60 " + root.th-own-at + " L 62 " + root.th-own-at + " M 66 " + root.th-own-at + " L 68 " + root.th-own-at + " M 72 " + root.th-own-at + " L 74 " + root.th-own-at + " M 78 " + root.th-own-at + " L 80 " + root.th-own-at + " M 84 " + root.th-own-at + " L 86 " + root.th-own-at + " M 90 " + root.th-own-at + " L 92 " + root.th-own-at + " M 96 " + root.th-own-at + " L 98 " + root.th-own-at;
                                 stroke: PlentyTheme.quiet;
                                 stroke-width: 1.5px;
@@ -511,8 +533,9 @@ export component TrackerWindow inherits PlentyWindow {
                         icon: @image-url("icons/shop.svg");
                         has-icon: true;
                         label: l.shop;
-                        line: l.sub;
-                        value: l.price;
+                        // the price under the address, not beside it: beside, the name and address wrapped into four
+                        // short lines
+                        line: l.price == "" ? l.sub : l.sub == "" ? l.price : l.sub + "\n" + l.price;
                     }
                     IconButton {
                         icon: @image-url("../../../plenty-core/crates/plenty-ui/ui/icons/close.svg");
@@ -671,7 +694,7 @@ export component TrackerWindow inherits PlentyWindow {
         if root.pw-text != "": Text { text: root.pw-text; color: PlentyTheme.text; font-size: 1.071rem; wrap: word-wrap; }
         TextBox { label: root.pw-label; text <=> root.pw-value; input-type: InputType.password; }
         main => { root.dialog = 0; root.pw-done(root.pw-value); root.pw-value = ""; }
-        cancel => { root.dialog = 0; root.pw-value = ""; }
+        cancel => { root.dialog = 0; root.pw-value = ""; root.pw-cancelled(); }
     }
     if root.dialog == 11: Dialog {
         title: root.colour-title;

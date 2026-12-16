@@ -54,6 +54,62 @@ pub fn restore(k: &mut Kept, phone: &dyn Phone, bytes: &[u8]) -> Result<String, 
     Ok(file::added_words(added))
 }
 
+/// Your data › Transfer between devices › What's stored: how much the app keeps here (things, prices, the bin) and
+/// how much room its own private folder takes.
+pub fn whats_stored(k: &Kept, phone: &dyn Phone) -> String {
+    let now = phone.now();
+    let things = k.things(now);
+    let watching = things.iter().filter(|t| t.watching()).count();
+    let prices: usize = things
+        .iter()
+        .flat_map(|t| t.links.iter())
+        .map(|l| l.history.len())
+        .sum();
+    let room = phone
+        .app_dir()
+        .or_else(|| phone.data_dir())
+        .map(|d| folder_size(&d))
+        .unwrap_or(0);
+    format!(
+        "{}\n\n{}",
+        w("plenty_stored_intro"),
+        crate::fill(
+            "pt_stored_lines",
+            &[
+                &watching.to_string(),
+                &(things.len() - watching).to_string(),
+                &k.binned(now).len().to_string(),
+                &prices.to_string(),
+                &size_words(room),
+            ],
+        )
+    )
+}
+
+/// The bytes in a folder and everything in it (links not followed).
+fn folder_size(dir: &std::path::Path) -> u64 {
+    let Ok(list) = std::fs::read_dir(dir) else {
+        return 0;
+    };
+    list.flatten()
+        .map(|e| match std::fs::symlink_metadata(e.path()) {
+            Ok(m) if m.is_dir() => folder_size(&e.path()),
+            Ok(m) if m.is_file() => m.len(),
+            _ => 0,
+        })
+        .sum()
+}
+
+/// "820 KB", "1.4 MB".
+fn size_words(bytes: u64) -> String {
+    let kb = bytes as f64 / 1024.0;
+    if kb < 1024.0 {
+        format!("{} KB", kb.ceil() as u64)
+    } else {
+        format!("{:.1} MB", kb / 1024.0)
+    }
+}
+
 /// The spreadsheet of every price change at every shop (`.csv`), each cell guarded.
 pub fn spreadsheet(k: &Kept, phone: &dyn Phone) -> (String, Vec<u8>) {
     let zone = tz(phone);
@@ -185,6 +241,13 @@ mod tests {
     use super::*;
     use crate::fake::FakePhone;
     use pricetracker::model::{Alerts, Link, Point, Thing};
+
+    #[test]
+    fn sizes_in_words() {
+        assert_eq!(size_words(0), "0 KB");
+        assert_eq!(size_words(1500), "2 KB");
+        assert_eq!(size_words(3 * 1024 * 1024 / 2), "1.5 MB");
+    }
 
     #[test]
     fn a_locked_backup_opens_with_its_password_only() {

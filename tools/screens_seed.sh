@@ -21,6 +21,8 @@ case "$step" in
       adb shell am force-stop "$pkg"
       adb shell monkey -p "$pkg" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1
       sleep 8
+      # a clean picture: the shade closed, and the emulator's "Pixel Launcher isn't responding" waited out
+      python3 "$here/seed_walk.py" "$pkg" clean
       adb exec-out screencap -p > out/shots/000-first-open.png
       adb shell am force-stop "$pkg"
     fi

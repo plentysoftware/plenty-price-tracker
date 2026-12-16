@@ -656,6 +656,10 @@ impl crate::AppPhone for Android<'static> {
     fn camera_allowed(&self) -> bool {
         plenty_shell::permission::has(self.0, plenty_shell::permission::CAMERA)
     }
+    fn nearby(&self) -> Option<(String, String)> {
+        let host = plenty_shell::net::local_address(self.0)?.to_string();
+        Some((host, plenty_shell::phone::package(self.0)?))
+    }
     fn scan_code(&self, prompt: &str, then: Box<dyn FnOnce(Option<String>) + Send>) {
         let _ = plenty_shell::files::pick(
             self.0,

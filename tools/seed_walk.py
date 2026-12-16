@@ -1,4 +1,8 @@
-"""Goes through a thing's page, adding one and (on the normal phone) real shops' pages. Pictures, and what each screen says, go to out/shots."""
+"""Goes through a thing's page, adding one and (on the normal phone) real shops' pages. Pictures, and what each screen says, go to out/shots.
+
+    seed_walk.py <package>         the walk
+    seed_walk.py <package> clean   only clears the screen for a picture (the notification shade, a "Pixel Launcher
+                                   isn't responding" from the emulator), for screens_seed.sh's first-open picture"""
 import os, re, subprocess, sys, time, xml.etree.ElementTree as ET
 pkg = sys.argv[1]
 out = os.path.join("out", "shots")
@@ -11,7 +15,28 @@ def dump():
     x = adb("shell", "cat", "/sdcard/ui.xml")
     try: return ET.fromstring(x[x.index("<?xml"):] if "<?xml" in x else x)
     except Exception: return None
+def clean():
+    """The screen as the app draws it: the notification shade closed, and the emulator's own "… isn't responding"
+    (Pixel Launcher's, on a slow first start) waited out with its Wait button."""
+    for _ in range(3):
+        adb("shell", "cmd", "statusbar", "collapse")
+        root = dump()
+        if root is None:
+            return
+        words = [(e.get("text") or "") for e in root.iter("node")]
+        if not any("isn't responding" in t or "isn\u2019t responding" in t or "is not responding" in t for t in words):
+            return
+        for e in root.iter("node"):
+            if (e.get("text") or "") in ("Wait", "WAIT") or (e.get("resource-id") or "").endswith("aerr_wait"):
+                b = re.findall(r"\d+", e.get("bounds") or "")
+                if len(b) == 4:
+                    adb("shell", "input", "tap", str((int(b[0]) + int(b[2])) // 2), str((int(b[1]) + int(b[3])) // 2))
+                break
+        else:
+            adb("shell", "input", "keyevent", "4")
+        time.sleep(3)
 def shot(name):
+    clean()
     n[0] += 1
     base = os.path.join(out, f"9{stamp}-{n[0]:02d}-{name}")
     with open(base + ".png", "wb") as f:
@@ -42,6 +67,12 @@ def scroll():
 def start():
     adb("shell", "am", "force-stop", pkg)
     adb("shell", "monkey", "-p", pkg, "-c", "android.intent.category.LAUNCHER", "1"); time.sleep(4)
+    clean()
+
+
+if len(sys.argv) > 2 and sys.argv[2] == "clean":
+    clean()
+    sys.exit(0)
 
 
 # 1. a thing's page, all the way down
@@ -65,6 +96,7 @@ for name, url in links:
     adb("shell", "am", "force-stop", pkg)
     adb("shell", f"am start -a android.intent.action.SEND -t text/plain --es android.intent.extra.TEXT 'Look at this {url}' -n {pkg}/org.plentysoftware.pricetracker.MainActivity")
     time.sleep(5)
+    clean()
     tap("Something new")
     time.sleep(35)
     shot(f"shared-{name}")

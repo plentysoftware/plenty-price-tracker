@@ -43,6 +43,9 @@ pub mod views;
 #[cfg(test)]
 pub mod fake;
 
+/// Plenty Core's backups and moving (the app's Transfer between devices sends to a device nearby with its `lan`).
+pub use plenty_backup;
+
 /// The app colour: deep teal.
 pub const BAR: u32 = 0x0A6661;
 /// The accent: price-tag yellow.
