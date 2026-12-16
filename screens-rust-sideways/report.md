@@ -45,7 +45,7 @@ None.
   - Password for backups: switched on, then back
 - `015.png` sideways: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
-  - Back up now, 6 minutes ago: opened another app or Android's own screen
+  - Back up now, 5 minutes ago: opened another app or Android's own screen
 - `016.png` sideways: Settings › Recycle bin
   - Recycle bin: opened Archive
 - `017.png` sideways: Settings › Recycle bin › Watching
