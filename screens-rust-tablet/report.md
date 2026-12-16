@@ -59,94 +59,88 @@ None.
   - At about, 7:00 am: opened a list of 14 choices
 - `022.png` tablet: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 9:05 pm: did nothing on screen
+  - Last full check, Checked today, 9:26 pm: did nothing on screen
 - `023.png` tablet: Settings › Shops
   - Shops: opened Shops
-- `024.png` tablet: Settings › Shops › Harvey Norman. Working (switched)
-  - Harvey Norman. Working: switched on, then back
-- `025.png` tablet: Settings › Shops › Harvey Norman (switched)
-  - Harvey Norman: switched on, then back
-- `026.png` tablet: Settings › Shops › JB Hi-Fi. Needs a look · The shop turned the app away (switched)
-  - JB Hi-Fi. Needs a look · The shop turned the app away: switched on, then back
-- `027.png` tablet: Settings › Shops › JB Hi-Fi (switched)
-  - JB Hi-Fi: switched on, then back
-- `028.png` tablet: Settings › Shops › The Good Guys. Working (switched)
-  - The Good Guys. Working: switched on, then back
-- `029.png` tablet: Settings › Shops › The Good Guys (switched)
-  - The Good Guys: switched on, then back
-- `030.png` tablet: Settings › Notifications
+- `024.png` tablet: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
+  - Check this shop, Harvey Norman. Working: switched on, then back
+- `025.png` tablet: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now (switched)
+  - Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now: switched on, then back
+- `026.png` tablet: Settings › Shops › Check this shop, The Good Guys. Working (switched)
+  - Check this shop, The Good Guys. Working: switched on, then back
+- `027.png` tablet: Settings › Notifications
   - Notifications: opened Notifications
-- `031.png` tablet: Settings › Notifications › It goes on sale (switched)
+- `028.png` tablet: Settings › Notifications › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `032.png` tablet: Settings › Notifications › Any price changes (switched)
+- `029.png` tablet: Settings › Notifications › Any price changes (switched)
   - Any price changes: switched on, then back
-- `033.png` tablet: Settings › Notifications › It's the lowest yet (switched)
+- `030.png` tablet: Settings › Notifications › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `034.png` tablet: Settings › Notifications › It's back in stock (switched)
+- `031.png` tablet: Settings › Notifications › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `035.png` tablet: Settings › Notifications › All in one notification (switched)
+- `032.png` tablet: Settings › Notifications › All in one notification (switched)
   - All in one notification: switched on, then back
-- `036.png` tablet: Settings › Notifications › Quiet time (switched)
+- `033.png` tablet: Settings › Notifications › Quiet time (switched)
   - Quiet time: switched on, then back
-- `037.png` tablet: Settings › Notifications › From, 9:00 pm (a list of 14)
+- `034.png` tablet: Settings › Notifications › From, 9:00 pm (a list of 14)
   - From, 9:00 pm: opened a list of 14 choices
-- `038.png` tablet: Settings › Notifications › Until, 7:00 am (a list of 14)
+- `035.png` tablet: Settings › Notifications › Until, 7:00 am (a list of 14)
   - Until, 7:00 am: opened a list of 14 choices
-- `039.png` tablet: Settings › Notifications › When a price can't be read (switched)
+- `036.png` tablet: Settings › Notifications › When a price can't be read (switched)
   - When a price can't be read: switched on, then back
   - Notification settings: opened another app or Android's own screen
-- `040.png` tablet: Settings › Permissions
+- `037.png` tablet: Settings › Permissions
   - Permissions: opened Permissions
   - Notifications, Allowed: did nothing on screen
   - Camera, Not allowed: opened another app or Android's own screen
   - App permissions: opened another app or Android's own screen
-- `041.png` tablet: Settings › Watching
+- `038.png` tablet: Settings › Watching
   - Watching: opened Watching
-- `042.png` tablet: Settings › Watching › Check prices now (over the page)
+- `039.png` tablet: Settings › Watching › Check prices now (over the page)
   - Check prices now: changed the page
-- `043.png` tablet: Settings › Watching › Sort (over the page)
+- `040.png` tablet: Settings › Watching › Sort (over the page)
   - Sort: opened a dialog
-- `044.png` tablet: Settings › Watching › All (switched)
+- `041.png` tablet: Settings › Watching › All (switched)
   - All: switched on, then back
-- `045.png` tablet: Settings › Watching › Dropped (switched)
+- `042.png` tablet: Settings › Watching › Dropped (switched)
   - Dropped: switched on, then back
-- `046.png` tablet: Settings › Watching › On sale (switched)
+- `043.png` tablet: Settings › Watching › On sale (switched)
   - On sale: switched on, then back
-- `047.png` tablet: Settings › Watching › Went up (switched)
+- `044.png` tablet: Settings › Watching › Went up (switched)
   - Went up: switched on, then back
-- `048.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday
+- `045.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday
   - Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday: opened Coffee machine
-- `049.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Edit
+- `046.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Edit
   - Edit: opened Edit
-- `050.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › More (over the page)
+- `047.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › More (over the page)
   - More: opened a dialog
-- `051.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 30 days (switched)
+- `048.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 30 days (switched)
   - 30 days: switched (no change shown), then back
-- `052.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 3 months (switched)
+- `049.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 3 months (switched)
   - 3 months: switched on, then back
-- `053.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
+- `050.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
   - All: switched on, then back
-- `054.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 9:17 pm (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 9:17 pm: opened a dialog
-- `055.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 9:17 pm (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 9:17 pm: opened a dialog
-- `056.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
+- `051.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 9:37 pm (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 9:37 pm: opened a dialog
+- `052.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 9:37 pm (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 9:37 pm: opened a dialog
+- `053.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
   - Add a shop: opened Edit
-- `057.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
+- `054.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `058.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Cancel (over the page)
+- `055.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Cancel (over the page)
   - Cancel: changed the page
-- `059.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It goes on sale (switched)
+- `056.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `060.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Any price changes (switched)
+- `057.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Any price changes (switched)
   - Any price changes: switched on, then back
-- `061.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's the lowest yet (switched)
+- `058.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `062.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's back in stock (switched)
+- `059.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `063.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › I bought it (over the page)
+- `060.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › I bought it (over the page)
   - I bought it: opened a dialog
-- `064.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Stop watching
+- `061.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Stop watching
   - Stop watching: opened Watching
   - (came back to , not Coffee machine)
   - (came back to , not Watching)
