@@ -874,7 +874,7 @@ fn menu_picked(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, i: usize)
 }
 
 /// Read the price with me: the shop's page on screen; its price, if it's right, or Type the price.
-fn read_with_me(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, link: &str) {
+fn read_with_me(_win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, link: &str) {
     let Some(l) = lock(&st.k)
         .thing(&st.s.thing, phone.now())
         .and_then(|t| t.links.into_iter().find(|l| l.id == link))
