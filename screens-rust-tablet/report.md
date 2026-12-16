@@ -6,30 +6,29 @@ None.
 
 ## tablet
 
-- `001.png` tablet: first open 1
-- `002.png` tablet: main screen
-- `003.png` tablet: Settings
-- `004.png` tablet: Settings › Plenty Connect
+- `001.png` tablet: main screen
+- `002.png` tablet: Settings
+- `003.png` tablet: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
   - Scan the QR code: opened another app or Android's own screen
-- `005.png` tablet: Settings › Plenty Connect › Paste a join link (over the page)
+- `004.png` tablet: Settings › Plenty Connect › Paste a join link (over the page)
   - Paste a join link: opened a dialog
-- `006.png` tablet: Settings › Other ways to sync
+- `005.png` tablet: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `007.png` tablet: Settings › Other ways to sync › Sync with another device, Off
+- `006.png` tablet: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `008.png` tablet: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `007.png` tablet: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `009.png` tablet: Settings › Other ways to sync › Sync through a folder, Off
+- `008.png` tablet: Settings › Other ways to sync › Sync through a folder, Off
   - Sync through a folder, Off: opened Sync through a folder
   - Choose folder, None: opened another app or Android's own screen
-- `010.png` tablet: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+- `009.png` tablet: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
   - Lock the sync files, With the backup password: opened a dialog
-- `011.png` tablet: Settings › Your data
+- `010.png` tablet: Settings › Your data
   - Your data: opened Your data
   - Choose what to export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `012.png` tablet: Settings › Your data › Transfer between devices
+- `011.png` tablet: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: did nothing on screen
   - Share: opened another app or Android's own screen
@@ -38,83 +37,115 @@ None.
   - Scan another device's code: did nothing on screen
   - Save prices as a spreadsheet: opened another app or Android's own screen
   - What's stored: did nothing on screen
-- `013.png` tablet: Settings › Backups
+- `012.png` tablet: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-- `014.png` tablet: Settings › Backups › Password for backups (switched)
+- `013.png` tablet: Settings › Backups › Password for backups (switched)
   - Password for backups: switched on, then back
   - Back up now, 5 minutes ago: did nothing on screen
-- `015.png` tablet: Settings › Backups › Cancel (over the page)
+- `014.png` tablet: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
-- `016.png` tablet: Settings › Recycle bin
+- `015.png` tablet: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
-- `017.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
+- `016.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
   - Use the recycle bin: switched on, then back
-- `018.png` tablet: Settings › Price checks
+- `017.png` tablet: Settings › Price checks
   - Price checks: opened Price checks
-- `019.png` tablet: Settings › Price checks › Check prices, Every 24 hours (over the page)
+- `018.png` tablet: Settings › Price checks › Check prices, Every 24 hours (over the page)
   - Check prices, Every 24 hours: opened a dialog
-- `020.png` tablet: Settings › Price checks › At about, 7:00 am (a list of 14)
+- `019.png` tablet: Settings › Price checks › At about, 7:00 am (a list of 14)
   - At about, 7:00 am: opened a list of 14 choices
-- `021.png` tablet: Settings › Price checks › Only on Wi-Fi (switched)
+- `020.png` tablet: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 6:09 pm: did nothing on screen
-- `022.png` tablet: Settings › Shops
+  - Last full check, Checked today, 6:32 pm: did nothing on screen
+- `021.png` tablet: Settings › Shops
   - Shops: opened Shops
-- `023.png` tablet: Settings › Notifications
+- `022.png` tablet: Settings › Shops › Harvey Norman. Working (switched)
+  - Harvey Norman. Working: switched on, then back
+- `023.png` tablet: Settings › Shops › Harvey Norman (switched)
+  - Harvey Norman: switched on, then back
+- `024.png` tablet: Settings › Shops › JB Hi-Fi. Needs a look · The shop turned the app away (switched)
+  - JB Hi-Fi. Needs a look · The shop turned the app away: switched on, then back
+- `025.png` tablet: Settings › Shops › JB Hi-Fi (switched)
+  - JB Hi-Fi: switched on, then back
+- `026.png` tablet: Settings › Shops › The Good Guys. Working (switched)
+  - The Good Guys. Working: switched on, then back
+- `027.png` tablet: Settings › Shops › The Good Guys (switched)
+  - The Good Guys: switched on, then back
+- `028.png` tablet: Settings › Notifications
   - Notifications: opened Notifications
-- `024.png` tablet: Settings › Notifications › It goes on sale (switched)
+- `029.png` tablet: Settings › Notifications › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `025.png` tablet: Settings › Notifications › Any price changes (switched)
+- `030.png` tablet: Settings › Notifications › Any price changes (switched)
   - Any price changes: switched on, then back
-- `026.png` tablet: Settings › Notifications › It's the lowest yet (switched)
+- `031.png` tablet: Settings › Notifications › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `027.png` tablet: Settings › Notifications › It's back in stock (switched)
+- `032.png` tablet: Settings › Notifications › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `028.png` tablet: Settings › Notifications › All in one notification (switched)
+- `033.png` tablet: Settings › Notifications › All in one notification (switched)
   - All in one notification: switched on, then back
-- `029.png` tablet: Settings › Notifications › Quiet time (switched)
+- `034.png` tablet: Settings › Notifications › Quiet time (switched)
   - Quiet time: switched on, then back
-- `030.png` tablet: Settings › Notifications › From, 9:00 pm (a list of 14)
+- `035.png` tablet: Settings › Notifications › From, 9:00 pm (a list of 14)
   - From, 9:00 pm: opened a list of 14 choices
-- `031.png` tablet: Settings › Notifications › Until, 7:00 am (a list of 14)
+- `036.png` tablet: Settings › Notifications › Until, 7:00 am (a list of 14)
   - Until, 7:00 am: opened a list of 14 choices
-- `032.png` tablet: Settings › Notifications › When a price can't be read (switched)
+- `037.png` tablet: Settings › Notifications › When a price can't be read (switched)
   - When a price can't be read: switched on, then back
   - Notification settings: opened another app or Android's own screen
-- `033.png` tablet: Settings › Permissions
+- `038.png` tablet: Settings › Permissions
   - Permissions: opened Permissions
   - Notifications, Allowed: did nothing on screen
   - Camera, Not allowed: opened another app or Android's own screen
   - App permissions: opened another app or Android's own screen
-- `034.png` tablet: Settings › Watching
+- `039.png` tablet: Settings › Watching
   - Watching: opened Watching
-- `035.png` tablet: Settings › Watching › Add something to watch
-  - Add something to watch: opened Add something to watch
-- `036.png` tablet: Settings › Watching › Add something to watch › Paste a link (over the page)
-  - Paste a link: changed the page
-- `037.png` tablet: Settings › Watching › Add something to watch › Add link (over the page)
-  - Add link: changed the page
-- `038.png` tablet: Settings › Watching › Add something to watch › It drops to my price (switched)
+- `040.png` tablet: Settings › Watching › Check prices now (over the page)
+  - Check prices now: changed the page
+- `041.png` tablet: Settings › Watching › Sort (over the page)
+  - Sort: opened a dialog
+- `042.png` tablet: Settings › Watching › All (switched)
+  - All: switched on, then back
+- `043.png` tablet: Settings › Watching › Dropped (switched)
+  - Dropped: switched on, then back
+- `044.png` tablet: Settings › Watching › On sale (switched)
+  - On sale: switched on, then back
+- `045.png` tablet: Settings › Watching › Went up (switched)
+  - Went up: switched on, then back
+- `046.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday
+  - Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday: opened Coffee machine
+- `047.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Edit
+  - Edit: opened Edit
+- `048.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › More (over the page)
+  - More: opened a dialog
+- `049.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 30 days (switched)
+  - 30 days: switched (no change shown), then back
+- `050.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 3 months (switched)
+  - 3 months: switched on, then back
+- `051.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
+  - All: switched on, then back
+- `052.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 6:44 pm (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 6:44 pm: opened a dialog
+- `053.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 6:44 pm (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 6:44 pm: opened a dialog
+- `054.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
+  - Add a shop: opened Edit
+- `055.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `039.png` tablet: Settings › Watching › Add something to watch › Cancel (over the page)
+- `056.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Cancel (over the page)
   - Cancel: changed the page
-- `040.png` tablet: Settings › Watching › Add something to watch › It goes on sale (switched)
+- `057.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `041.png` tablet: Settings › Watching › Add something to watch › Any price changes (switched)
+- `058.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Any price changes (switched)
   - Any price changes: switched on, then back
-- `042.png` tablet: Settings › Watching › Add something to watch › It's the lowest yet (switched)
+- `059.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `043.png` tablet: Settings › Watching › Add something to watch › It's back in stock (switched)
+- `060.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `044.png` tablet: Settings › Watching › Add something to watch › Start watching (over the page)
-  - Start watching: changed the page
-- `045.png` tablet: Settings › Watching › Watching (switched)
-  - Watching: switched (no change shown), then back
-- `046.png` tablet: Settings › Watching › Archive
-  - Archive: opened Archive
-- `047.png` tablet: Settings › Watching › Archive › Watching
-  - Watching: opened Watching
-  - (came back to , not Archive)
+- `061.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › I bought it (over the page)
+  - I bought it: opened a dialog
+- `062.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Stop watching
+  - Stop watching: opened Watching
+  - (came back to , not Coffee machine)
   - (came back to , not Watching)
   - (came back to , not Settings)
