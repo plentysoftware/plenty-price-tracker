@@ -544,7 +544,7 @@ pub struct ChartLine {
 }
 
 /// A thing's own page.
-#[derive(Debug, Clone, PartialEq, Eq, Default)]
+#[derive(Debug, Clone, PartialEq, Default)]
 pub struct ThingView {
     /// The thing's name.
     pub name: String,
