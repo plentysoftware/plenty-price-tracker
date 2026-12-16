@@ -25,6 +25,12 @@
 
 ## Runs (rust)
 
+- **1e9ff79 (17 Dec, part B follow-ups): all green.** Build 49907973982, Screens 49907973949, Household 49907973946 (e73cdec's Screens 49903561789 and Household 49903561632 finished green too). Plenty Core `pricetracker-core` 826a594.
+  1. **A price never comes from an error, blocked or not-found page.** JB Hi-Fi's AirPods page read "$79" on first read: the plain request got 429, the browser out of sight opened the block page, and its biggest number was taken as a guess. Now an answer that isn't 2xx (403, 429, 5xx), a bot check, "too many requests", "attention required" or "access denied" page gives no price: "The shop didn't let Price Tracker read the page right now" (`pt_p_blocked`, in words/changed.json), and the link keeps its last good price. 404, 410 and a "page not found" page (also one answered as 200, by its title and first heading) say "The page is gone". 0.1.0 did the same for the plain request (kept), but took the browser's guess whatever its status (not kept). One exception: a bot check that clears itself in the browser, leaving the page's own product data (not a guess), is still read, because Core's `PlentyWebPage` keeps the challenge's 403 once the real page opens (it never resets the status on a new main-frame load: a Core follow-up worth considering). Tests use saved made-up answers in `crates/logic/samples/` (429, 403 check, 404 and a 200 "not found", each with a price on it); no live calls.
+  2. **Archive's card label** joins only the parts that have words ("Test AirPods. JB Hi-Fi"); the label is built in Rust (`views::Card::spoken`) for Watching and Archive.
+  3. **After a restore from the bin**, Watching and Settings behind the bin are drawn again at once. The logic already counted a restored thing; the restored Test AirPods may simply have been in Archive (Watching then truly had 0 things), but nothing is left stale now.
+  4. **Settings > Shops:** each switch is spoken "Check this shop, JB Hi-Fi", then how it's going (TalkBack adds on or off). Core's `SwitchRow` has a `spoken` label (826a594); a settings switch row's value, never drawn, carries it.
+
 - **e73cdec (17 Dec, part B fix): Build 49903561796 green** (6cb4cae's Build 49900918714 green too); Screens 49903561789 and Household 49903561632 were still running when the phone check ended. The Edit fields re-checked on its APK: 317 px tall, not 500.
 - **c1e547a: all green (17 Dec), the screenshot fixes.** Build 49893160703, Screens 49893160688, Household 49893160692 (see Seeded screenshots below).
 - **1d15f66: all green (17 Dec).** Build 49871977904 (three debug APKs), Screens 49871978148 (six screen kinds), Household 49871977850. On the way: dee6d52's Build failed on Android clippy (a complex callback type, now `JoinedHere`); 33af5eb's on `cargo fmt`; the Plenty Software row in Settings now opens plentysoftware.org (33af5eb).
@@ -63,9 +69,7 @@ Used only the `.debug` build (6cb4cae's APK first, then e73cdec's), beside Decla
 - Screenshots: they're black on the phone until "Allow screenshots?" is answered in Privacy and security (Hide from screenshots is on at first), so looks weren't judged, only the text tree.
 
 **To look at (not fixed, couldn't tell):**
-- JB Hi-Fi's `apple-airpods-4` page read "$79" on the first read ("Read from the page's words, so check it's right"), then "The page is gone" on the next check. The real price is higher, and the laptop's plain request got 429, so the $79 may come from a block or not-found page. Worth a look at how a page that is gone or blocked can still give a price.
-- Archive's card label reads "Test AirPods. . JB Hi-Fi" (an empty part), and Watching said "0 things · not checked yet" right after a restore from the bin.
-- Settings > Shops rows read only the shop's name to TalkBack for the switch, not "Check this shop".
+- Fixed on the laptop after the phone check, all green at **1e9ff79** (see Runs): the four below.
 - uiautomator's plain `dump` served a stale tree after a dialog opened; `dump --windows` was right.
 
 - [ ] An update over 0.1.0 keeps everything (things, pictures, the bin, settings, cookies, pairings, the backup password): Declan
