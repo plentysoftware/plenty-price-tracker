@@ -44,7 +44,7 @@ None.
   - At about, 7:00 am: opened a list of 14 choices
 - `015.png` tablet: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 3:29 pm: did nothing on screen
+  - Last full check, Checked today, 3:55 pm: did nothing on screen
 - `016.png` tablet: Settings › Shops
   - Shops: opened Shops
 - `017.png` tablet: Settings › Notifications
