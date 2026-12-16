@@ -1,0 +1,13 @@
+[package]
+name = "pricetracker"
+description = "Plenty Price Tracker's engine: things, shops' links and their prices in whole cents, price history, the second look at a wild jump, alerts and what to tell, best, lowest and saved, web addresses (https only, never the home network), shop names, reading a price from a shop's page (schema.org Product, meta tags, microdata, Shopify, the page's own script), bot-check pages, the checks' timing and quiet time, the settings and their rules, backups and Restore, Send to someone, the spreadsheet's rows, Plenty Connect's record shapes, the takeover of 0.1.0's files, and the words"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+plenty-web = { path = "../../plenty-core/crates/plenty-web" }
+
+[lints]
+workspace = true
