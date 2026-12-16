@@ -28,6 +28,13 @@ case "$step" in
     adb shell "run-as $pkg sh -c 'rm -rf files/rust files/rust.spare'"
     python3 "$here/seed_things.py" | adb exec-in "run-as $pkg sh -c 'mkdir -p files && cat > files/things.json'"
     echo "sample things: $?"
+    # the made-up person already answered "Allow screenshots in this app?" with Allow, so the pictures aren't black
+    # (until it's answered the app hides itself from screenshots)
+    printf '%s\n' "<?xml version='1.0' encoding='utf-8' standalone='yes' ?>" '<map>' \
+      '    <boolean name="plenty_screenshots_asked" value="true" />' \
+      '    <boolean name="plenty_secure_screen" value="false" />' '</map>' |
+      adb exec-in "run-as $pkg sh -c 'mkdir -p shared_prefs && cat > shared_prefs/Prefs.xml'"
+    echo "screenshots allowed: $?"
     ;;
   walk)
     [ "${PLENTY_SCREEN_VARIANT:-normal}" = normal ] || exit 0

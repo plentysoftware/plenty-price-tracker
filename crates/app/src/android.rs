@@ -760,10 +760,7 @@ impl crate::AppPhone for Android<'static> {
     fn app_label(&self, package: &str) -> Option<String> {
         plenty_shell::family::app_label(self.0, package)
     }
-    fn joined_here(
-        &self,
-        then: crate::JoinedHere,
-    ) {
+    fn joined_here(&self, then: crate::JoinedHere) {
         let p: &'static ShellPhone = self.0;
         std::thread::spawn(move || then(plenty_shell::family::joined_here(p)));
     }

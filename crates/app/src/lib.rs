@@ -232,10 +232,7 @@ pub trait AppPhone: Phone {
     }
     /// Another Plenty app here that's joined to Plenty Connect (its package and how it's joined), looked up away from
     /// the screen.
-    fn joined_here(
-        &self,
-        then: JoinedHere,
-    ) {
+    fn joined_here(&self, then: JoinedHere) {
         then(None);
     }
     /// A join code from another Plenty app here (so this one joins the same household as the same person), asked
