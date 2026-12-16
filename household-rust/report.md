@@ -54,33 +54,37 @@ None.
 - `020.png` normal: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
   - Back up now, 6 minutes ago: opened another app or Android's own screen
-- `021.png` normal: Settings › Watching
+- `021.png` normal: Settings › Recycle bin
+  - Recycle bin: opened Recycle bin
+- `022.png` normal: Settings › Recycle bin › Use the recycle bin (switched)
+  - Use the recycle bin: switched on, then back
+- `023.png` normal: Settings › Watching
   - Watching: opened Watching
-- `022.png` normal: Settings › Watching › Add something to watch
+- `024.png` normal: Settings › Watching › Add something to watch
   - Add something to watch: opened Add something to watch
-- `023.png` normal: Settings › Watching › Add something to watch › Paste a link (over the page)
+- `025.png` normal: Settings › Watching › Add something to watch › Paste a link (over the page)
   - Paste a link: changed the page
-- `024.png` normal: Settings › Watching › Add something to watch › Add link (over the page)
+- `026.png` normal: Settings › Watching › Add something to watch › Add link (over the page)
   - Add link: changed the page
-- `025.png` normal: Settings › Watching › Add something to watch › It drops to my price (switched)
+- `027.png` normal: Settings › Watching › Add something to watch › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `026.png` normal: Settings › Watching › Add something to watch › Cancel (over the page)
+- `028.png` normal: Settings › Watching › Add something to watch › Cancel (over the page)
   - Cancel: changed the page
-- `027.png` normal: Settings › Watching › Add something to watch › It goes on sale (switched)
+- `029.png` normal: Settings › Watching › Add something to watch › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `028.png` normal: Settings › Watching › Add something to watch › Start watching (over the page)
+- `030.png` normal: Settings › Watching › Add something to watch › Start watching (over the page)
   - Start watching: changed the page
-- `029.png` normal: Settings › Watching › Add something to watch › Any price changes (switched)
+- `031.png` normal: Settings › Watching › Add something to watch › Any price changes (switched)
   - Any price changes: switched on, then back
-- `030.png` normal: Settings › Watching › Add something to watch › It's the lowest yet (switched)
+- `032.png` normal: Settings › Watching › Add something to watch › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `031.png` normal: Settings › Watching › Add something to watch › It's back in stock (switched)
+- `033.png` normal: Settings › Watching › Add something to watch › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `032.png` normal: Settings › Watching › Watching (switched)
+- `034.png` normal: Settings › Watching › Watching (switched)
   - Watching: switched (no change shown), then back
-- `033.png` normal: Settings › Watching › Archive
+- `035.png` normal: Settings › Watching › Archive
   - Archive: opened Archive
-- `034.png` normal: Settings › Watching › Archive › Watching
+- `036.png` normal: Settings › Watching › Archive › Watching
   - Watching: opened Watching
   - (came back to , not Archive)
   - (came back to , not Watching)
