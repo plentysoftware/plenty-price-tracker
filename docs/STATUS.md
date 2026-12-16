@@ -2,7 +2,7 @@
 
 ## Version
 
-0.1.0 (beta, Kotlin) released 9 December 2026 on `main`. **0.21.0, the Rust rewrite, is on `rust`**: part A done on the laptop, parity with 0.1.0 built and green at 1d15f66 (17 Dec), part B (the Pixel) next. Outline: inbox `4-Apps/Price-Tracker/20261217 Plenty Price Tracker Rust outline 1.0.0.md`. The full inventory is docs/REWRITE.md.
+0.1.0 (beta, Kotlin) released 9 December 2026 on `main`. **0.21.0, the Rust rewrite, is on `rust`**: part A done on the laptop, parity with 0.1.0 built and green at 1d15f66, the screenshot fixes green at c1e547a (17 Dec), part B (the Pixel) next. Outline: inbox `4-Apps/Price-Tracker/20261217 Plenty Price Tracker Rust outline 1.0.0.md`. The full inventory is docs/REWRITE.md.
 
 ## Parity with 0.1.0 (17 Dec 2026)
 
@@ -25,21 +25,22 @@
 
 ## Runs (rust)
 
+- **c1e547a: all green (17 Dec), the screenshot fixes.** Build 49893160703, Screens 49893160688, Household 49893160692 (see Seeded screenshots below).
 - **1d15f66: all green (17 Dec).** Build 49871977904 (three debug APKs), Screens 49871978148 (six screen kinds), Household 49871977850. On the way: dee6d52's Build failed on Android clippy (a complex callback type, now `JoinedHere`); 33af5eb's on `cargo fmt`; the Plenty Software row in Settings now opens plentysoftware.org (33af5eb).
 - **Screens' pictures were black until 1d15f66.** tools/screens_seed.sh had a stray `'` (in `${1:?…}`) since 97840ab, so nothing was seeded and the step didn't notice; and the app hides itself from screenshots until "Allow screenshots?" is answered. Now the seed fails the check if it breaks, and the made-up person has answered Allow (`shared_prefs/Prefs.xml`, taken over at start). ci-results `screens-rust` at 1d15f66 shows the made-up things.
 
-### Seeded screenshots (ci-results `screens-rust`, 1d15f66): for part B
+### Seeded screenshots (ci-results `screens-rust`, 1d15f66, then fixed at c1e547a)
 
 Good: Watching shows 5 made-up things in Price dropped / Went up / No change (On sale, was, yesterday's moves); Archive shows Air fryer (bought, saved $60) and Vacuum (stopped); Settings, Plenty Connect, Paste a join link, Other ways to sync (device, Pair a device, folder, Lock the sync files), Your data, Move your data, Backups and Password for backups, a thing's page (price, history ranges, shops, Tell me when, More, What did you pay?) all draw cleanly.
 
-To look at on the Pixel:
-1. **Backups › Password for backups:** after Cancel in the password dialog the switch stays on (shot 014), with no password set.
-2. **Settings › Recycle bin** landed on the Archive tab (shot 015): the row may sit under the bottom bar so the tap hit Archive, or the row opens the wrong page. Check which.
-3. **Archive with Bought or Stopped picked** (shots 016–018): each card grows tall, its three lines spread out with big gaps, unlike under All.
-4. **A thing's shop rows:** "Checked today, 6:33 pm" wraps, leaving "pm" alone on a line; in Edit, "The Good Guys" and "thegoodguys.com.au" wrap into four short lines beside the price.
-5. **Price history** with one price is a short line floating in a large empty box.
-6. Not the app: first open's picture (000) caught "Pixel Launcher isn't responding" from the emulator; the walk's three shared-shop pictures show the notification shade (left pulled down), so seed_walk.py should collapse it first (`adb shell cmd statusbar collapse`).
-7. Transfer between devices: Save to a folder, Send to a device nearby, Scan another device's code and What's stored "did nothing on screen" in the check: see each opens what it should.
+Fixed on the laptop (17 Dec), all green at **c1e547a**: Build 49893160703 (after a rerun: Maven Central answered 429 Too Many Requests), Screens 49893160688, Household 49893160692. ci-results `screens-rust` at c1e547a shows each:
+1. **Password for backups:** Cancel (or Back) in the password dialog puts the switch back off (new `pw-cancelled`).
+2. **Settings › Recycle bin** opened the right page all along: the row's middle sat under the bottom bar (Slint reports a row's whole box even when the list shows only part of it), so the walk's tap hit Archive. Plenty Core's tools/screens.py (`pricetracker-core` 5e14f0a) now waits for a scroll to bring such a row up, before tapping the bar's tabs. Shot 017: Recycle bin.
+3. **Archive with Bought or Stopped:** the list keeps its cards' height (`alignment: start`); a short list was stretched to fill the screen. Walk shots archive-bought, archive-stopped.
+4. **Shop rows:** a time ("7:57 pm") and a price ("AUD $1,449") stay on one line; in Edit, the price goes under the shop's address, so name and address have the full width.
+5. **Price history:** the chart fills its box (it was drawn as a square in the middle: Slint's Path keeps its shape unless `fit: fill`); with one price so far a dot and "One price so far: AUD $499 at The Good Guys on 17 October. The chart starts once it changes."; three shops or more list one to a line (side by side they pushed the chart off the card).
+6. **Transfer between devices:** Save to a folder (Android's Save as), Send to a device nearby (a QR code over the Wi-Fi with Plenty Core's `lan`, as Plenty Files does; closes once fetched), Scan another device's code (camera, then brought in as a file, a locked one asks its password), What's stored (things, the bin, prices kept, the room on the phone). The QR code now fits a small phone's dialog (its words were cut off).
+7. **seed_walk.py:** closes the notification shade and waits out "… isn't responding" before each picture, scrolls by the emulator's own size (it never scrolled), taps Use for a shared link, and pictures Archive's filters and a one-price thing. First open's picture is no longer black (screenshots are allowed before it), but it now shows Watching empty: with the made-up person's settings in place the app starts as an update, and a brand-new first open hides itself from screenshots until Allow is answered.
 
 Next steps: part B on the Pixel.
 
