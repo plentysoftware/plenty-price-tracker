@@ -92,6 +92,9 @@ if tap("Archive"):
     for chip in ("Bought", "Stopped"):
         if tap(chip):
             shot(f"archive-{chip.lower()}")
+    # a thing with only one price: its dot and words in place of a chart
+    if tap("Vacuum"):
+        shot("one-price")
 # 2. adding one
 start()
 if tap("Add something to watch"):
