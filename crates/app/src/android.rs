@@ -520,8 +520,7 @@ impl crate::AppPhone for Android<'static> {
         Some(text)
     }
     fn opened_at(&self) -> Option<String> {
-        static FIRST: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(true);
-        if !FIRST.swap(false, std::sync::atomic::Ordering::SeqCst)
+        if !OPENING_UNREAD.swap(false, std::sync::atomic::Ordering::SeqCst)
             && !plenty_shell::widget::took_new_intent(self.0)
         {
             return None;
@@ -532,6 +531,11 @@ impl crate::AppPhone for Android<'static> {
         })
     }
 }
+
+/// Whether this screen's opening intent is still to be read. Set again each time Android makes the screen afresh
+/// (a `plentyconnect://join` link or Android's app-settings button opens it anew in the same process, through
+/// `PlentyOpen`, and that new screen's intent isn't a new intent to the old one).
+static OPENING_UNREAD: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(true);
 
 // The name android-activity's NativeActivity looks for (reviewed: it only starts the app).
 #[allow(unsafe_code)]
@@ -544,6 +548,7 @@ fn android_main(app: slint::android::AndroidApp) {
     let Ok(phone) = ShellPhone::kept(&app2) else {
         return;
     };
+    OPENING_UNREAD.store(true, std::sync::atomic::Ordering::SeqCst);
     channels(phone);
     // the check comes every hour, and does nothing until its hour has come (Settings › Price checks)
     let _ = plenty_shell::background::schedule(
