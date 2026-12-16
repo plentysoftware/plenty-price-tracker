@@ -339,6 +339,13 @@ pub fn show_thing(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
     win.set_th_own_at(v.own_at.unwrap_or(0.0));
     win.set_th_facts(v.facts.into());
     win.set_th_chart_spoken(v.chart_spoken.into());
+    let c = plenty_ui::chart::colour(dark, 0);
+    win.set_th_one_colour(slint::Color::from_rgb_u8(
+        (c >> 16) as u8,
+        (c >> 8) as u8,
+        c as u8,
+    ));
+    win.set_th_one_price(v.one_price.into());
     win.set_th_shops(model(
         v.shops
             .into_iter()
@@ -1459,6 +1466,13 @@ pub fn wire(win: &TrackerWindow, st: &St, phone: &Rc<dyn AppPhone>) {
                 }
             }
             _ => crate::othersync::folder_password(&win, st, phone, &text),
+        }
+    });
+    on!(on_pw_cancelled, |win, st, phone| {
+        st.s.locked = None;
+        // Password for backups' switch was turned on to ask: with no password it goes back off
+        if std::mem::take(&mut st.s.pw_for) == "backup" {
+            more::show_settings(&win, st, phone);
         }
     });
     on!(on_undo, |win, st, phone| {

@@ -356,27 +356,122 @@ fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
                 "application/*",
                 Box::new(|got| {
                     later(move |win, st, phone| {
-                        let Some(bytes) = got else { return };
-                        // a locked backup: its password first
-                        if data::is_locked(&bytes) {
-                            st.s.locked = Some(bytes);
-                            st.s.pw_for = "restore".into();
-                            win.set_pw_title(w("plenty_protect_open_title").into());
-                            win.set_pw_text(
-                                fill("plenty_protect_open_body", &[&w("app_home_name")]).into(),
-                            );
-                            win.set_pw_label(w("plenty_protect_password").into());
-                            win.set_pw_value(SharedString::new());
-                            win.set_dialog(6);
-                            return;
+                        if let Some(bytes) = got {
+                            bring_in(win, st, phone, bytes);
                         }
-                        restore_bytes(win, st, phone, bytes);
                     });
                 }),
             );
         }
+        // Transfer between devices: everything to a file where the person chooses
+        "move_save" => {
+            let (name, bytes) = data::export(&lock(&st.k), phone);
+            let shown = name.clone();
+            phone.save_file(
+                &name,
+                "application/json",
+                bytes,
+                Box::new(move |ok| {
+                    later(move |win, _st, _phone| {
+                        if ok {
+                            say(win, &fill("plenty_move_saved", &[&shown]), false);
+                        }
+                    })
+                }),
+            );
+        }
+        "move_nearby" => send_nearby(win, st, phone),
+        "move_scan" => crate::othersync::scan_to_move(phone),
+        "whats_stored" => {
+            let body = data::whats_stored(&lock(&st.k), phone);
+            ask(
+                win,
+                st,
+                Asking::None,
+                &w("plenty_whats_stored"),
+                &body,
+                &w("ok"),
+                "",
+                "",
+                false,
+            );
+        }
         _ => phone.log(&format!("settings: {id} not here yet")),
     }
+}
+
+/// A file picked in Your data or Backups, or what a device nearby sent: a locked backup asks for its password first.
+fn bring_in(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, bytes: Vec<u8>) {
+    if data::is_locked(&bytes) {
+        st.s.locked = Some(bytes);
+        st.s.pw_for = "restore".into();
+        win.set_pw_title(w("plenty_protect_open_title").into());
+        win.set_pw_text(fill("plenty_protect_open_body", &[&w("app_home_name")]).into());
+        win.set_pw_label(w("plenty_protect_password").into());
+        win.set_pw_value(SharedString::new());
+        win.set_dialog(6);
+        return;
+    }
+    restore_bytes(win, st, phone, bytes);
+}
+
+/// Send to a device nearby: everything offered once over the Wi-Fi, its code shown for the other device to scan
+/// (Plenty Core's `lan`, as Plenty Files does). The code closes itself once it's been fetched.
+fn send_nearby(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
+    let Some((host, package)) = phone.nearby() else {
+        say(win, &w("plenty_move_no_wifi"), false);
+        return;
+    };
+    let (_, bytes) = data::export(&lock(&st.k), phone);
+    let app = w("app_home_name");
+    match pricetracker_logic::plenty_backup::lan::send(&host, &package, &app, bytes) {
+        Ok((offer, sender)) => {
+            win.set_qr_title(w("plenty_move_nearby").into());
+            if let Some((wd, ht, px)) = plenty_ui::qr::rgba(&offer.link(), 6) {
+                let buf =
+                    slint::SharedPixelBuffer::<slint::Rgba8Pixel>::clone_from_slice(&px, wd, ht);
+                win.set_qr_code(slint::Image::from_rgba8(buf));
+            }
+            win.set_qr_hint(fill("plenty_move_nearby_hint", &[&app]).into());
+            // only Close: nothing to share
+            win.set_qr_share(SharedString::new());
+            win.set_dialog(12);
+            std::thread::spawn(move || {
+                let sent = sender.join().unwrap_or(false);
+                later(move |win, _st, _phone| {
+                    if win.get_dialog() == 12
+                        && win.get_qr_title().as_str() == w("plenty_move_nearby")
+                    {
+                        win.set_dialog(0);
+                    }
+                    if sent {
+                        say(win, &w("plenty_move_nearby_done"), false);
+                    }
+                });
+            });
+        }
+        Err(_) => say(win, &w("plenty_move_no_wifi"), false),
+    }
+}
+
+/// Scan another device's code: what it offers, fetched over the Wi-Fi and brought in as a file would be.
+pub(crate) fn move_code(win: &TrackerWindow, code: &str) {
+    let Some(offer) = pricetracker_logic::plenty_backup::lan::Offer::parse(code.trim()) else {
+        say(win, &w("plenty_move_failed"), false);
+        return;
+    };
+    say(win, &w("plenty_move_receiving"), false);
+    std::thread::spawn(move || {
+        let mut got = Vec::new();
+        let ok = pricetracker_logic::plenty_backup::lan::receive(&offer, &mut got).is_ok();
+        later(move |win, st, phone| {
+            if ok && !got.is_empty() {
+                bring_in(win, st, phone, got);
+            } else {
+                say(win, &w("plenty_move_failed"), false);
+            }
+        });
+    });
 }
 
 /// A file picked in Your data or Backups, restored: a settings file, or a Price Tracker file (or backup).

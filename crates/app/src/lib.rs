@@ -168,6 +168,10 @@ pub trait AppPhone: Phone {
     fn camera_allowed(&self) -> bool {
         false
     }
+    /// This phone on the Wi-Fi, for Send to a device nearby: its address and the app's package; None off the Wi-Fi.
+    fn nearby(&self) -> Option<(String, String)> {
+        None
+    }
     /// Scans a QR code with the camera: its text, or None.
     fn scan_code(&self, _prompt: &str, then: Box<dyn FnOnce(Option<String>) + Send>) {
         then(None);

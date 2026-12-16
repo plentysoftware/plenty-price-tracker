@@ -35,9 +35,19 @@ struct Here {
     unpairing: Option<String>,
     /// A sync started from a page is running.
     running: bool,
-    /// Scan a code once the camera is allowed: when it was asked (ms), and whether it's a join code (else another
-    /// device's pairing code).
-    scan_after_camera: Option<(i64, bool)>,
+    /// Scan a code once the camera is allowed: when it was asked (ms), and what the code is for.
+    scan_after_camera: Option<(i64, Scan)>,
+}
+
+/// What a scanned code is for.
+#[derive(Clone, Copy)]
+enum Scan {
+    /// A Plenty Connect join code.
+    Join,
+    /// Another device's pairing code.
+    Pair,
+    /// Another device's Transfer between devices code (Send to a device nearby).
+    Move,
 }
 
 thread_local! {
@@ -285,7 +295,7 @@ pub(crate) fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id:
         "pair" => open(win, st, phone, "pair"),
         "phone_sync_now" | "folder_sync_now" => sync_now(win, st, phone),
         "pair_show" => pair_show(phone),
-        "pair_scan" => with_camera(phone, false),
+        "pair_scan" => with_camera(phone, Scan::Pair),
         // Backups has a Choose folder too: this one is the folder page's
         "choose_folder" if on_folder_page(st) => {
             phone.pick_folder(Box::new(move |tree| {
@@ -333,48 +343,51 @@ pub(crate) fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id:
 
 /// Plenty Connect's Scan a code: the camera (asked for first, if need be), then the join dialog with the code in it.
 pub(crate) fn scan_to_join(phone: &dyn AppPhone) {
-    with_camera(phone, true);
+    with_camera(phone, Scan::Join);
 }
 
-fn with_camera(phone: &dyn AppPhone, join: bool) {
+/// Transfer between devices › Scan another device's code.
+pub(crate) fn scan_to_move(phone: &dyn AppPhone) {
+    with_camera(phone, Scan::Move);
+}
+
+fn with_camera(phone: &dyn AppPhone, what: Scan) {
     if phone.camera_allowed() {
-        scan(phone, join);
+        scan(phone, what);
     } else {
-        here(|h| h.scan_after_camera = Some((now_ms(), join)));
+        here(|h| h.scan_after_camera = Some((now_ms(), what)));
         phone.ask("camera");
     }
 }
 
 /// The camera was allowed after a scan asked for it (checked each second): the scan opens.
 pub(crate) fn camera_check(phone: &dyn AppPhone) {
-    let Some((at, join)) = here(|h| h.scan_after_camera) else {
+    let Some((at, what)) = here(|h| h.scan_after_camera) else {
         return;
     };
     if phone.camera_allowed() {
         here(|h| h.scan_after_camera = None);
-        scan(phone, join);
+        scan(phone, what);
     } else if now_ms() - at > 60_000 {
         // not allowed: nothing opens later by surprise
         here(|h| h.scan_after_camera = None);
     }
 }
 
-fn scan(phone: &dyn AppPhone, join: bool) {
-    let prompt = w(if join {
-        "plenty_connect_scan"
-    } else {
-        "plenty_sync_scan_prompt"
+fn scan(phone: &dyn AppPhone, what: Scan) {
+    let prompt = w(match what {
+        Scan::Join => "plenty_connect_scan",
+        Scan::Pair => "plenty_sync_scan_prompt",
+        Scan::Move => "plenty_move_scan",
     });
     phone.scan_code(
         &prompt,
         Box::new(move |code| {
             let Some(code) = code else { return };
-            later(move |win, _st, phone| {
-                if join {
-                    crate::more::open_join_with(win, code.trim());
-                } else {
-                    pair_scan(win, phone, code);
-                }
+            later(move |win, _st, phone| match what {
+                Scan::Join => crate::more::open_join_with(win, code.trim()),
+                Scan::Pair => pair_scan(win, phone, code),
+                Scan::Move => crate::more::move_code(win, &code),
             });
         }),
     );

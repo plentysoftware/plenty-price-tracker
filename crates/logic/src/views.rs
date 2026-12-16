@@ -566,6 +566,9 @@ pub struct ThingView {
     pub facts: String,
     /// What a screen reader hears for the chart.
     pub chart_spoken: String,
+    /// Only one price so far ("One price so far: $499 at The Good Guys on 27 October…"), shown with a dot in place
+    /// of a chart that would be one flat line; "" once there are two.
+    pub one_price: String,
     /// The shops, cheapest first.
     pub shops: Vec<ShopRow>,
     /// It's being watched (alerts and I bought it show).
@@ -649,7 +652,7 @@ pub fn thing(f: &Fmt, t: &Thing, range: i64) -> ThingView {
             lines.push(if l.manual {
                 w("pt_typed_by_you")
             } else {
-                capital(&f.checked(l.notes.checked))
+                time_together(&capital(&f.checked(l.notes.checked)))
             });
             if l.notes.guess && !bad {
                 lines.push(w("pt_guess"));
@@ -682,6 +685,11 @@ pub fn thing(f: &Fmt, t: &Thing, range: i64) -> ThingView {
     if let Some(b) = t.alerts.below {
         facts.push(fill("pt_dashed", &[&f.price(b, &cur)]));
     }
+    let one_price = one_price(f, t);
+    if !one_price.is_empty() {
+        // the dot's words say it all: no lowest, highest or dashed line without a chart
+        facts.clear();
+    }
     ThingView {
         name: t.name.clone(),
         pill,
@@ -695,9 +703,49 @@ pub fn thing(f: &Fmt, t: &Thing, range: i64) -> ThingView {
         own_at,
         facts: facts.join(" · "),
         chart_spoken,
+        one_price,
         shops,
         watching: t.watching(),
     }
+}
+
+/// The words beside the dot when a thing has had only one price at any shop, or "".
+fn one_price(f: &Fmt, t: &Thing) -> String {
+    let mut points = t
+        .links
+        .iter()
+        .flat_map(|l| l.history.iter().map(move |p| (l, p)));
+    match (points.next(), points.next()) {
+        (Some((l, p)), None) => fill(
+            "pt_one_price",
+            &[&f.price(p.price, &l.currency), &l.shop, &f.date(p.at)],
+        ),
+        _ => String::new(),
+    }
+}
+
+/// "Checked today, 6:33 pm" with the time kept on one line: a narrow row wrapped it, leaving "pm" on a line alone.
+fn time_together(s: &str) -> String {
+    let chars: Vec<char> = s.chars().collect();
+    chars
+        .iter()
+        .enumerate()
+        .map(|(i, &c)| {
+            let digit_before = i
+                .checked_sub(1)
+                .and_then(|j| chars.get(j))
+                .is_some_and(char::is_ascii_digit);
+            let am_pm_after = matches!(
+                (chars.get(i + 1), chars.get(i + 2)),
+                (Some('a' | 'p'), Some('m'))
+            );
+            if c == ' ' && digit_before && am_pm_after {
+                '\u{a0}'
+            } else {
+                c
+            }
+        })
+        .collect()
 }
 
 fn capital(s: &str) -> String {
@@ -853,6 +901,33 @@ mod tests {
             v.lines[0].path.starts_with("M 66.67 10.00"),
             "{}",
             v.lines[0].path
+        );
+        assert_eq!(v.one_price, "");
+        assert_eq!(v.facts, "Lowest $1,299 · Highest $1,500");
+    }
+
+    #[test]
+    fn one_price_and_a_time_on_one_line() {
+        let now = 1_797_458_400_000;
+        let f = fmt(now);
+        let mut t = thing_with(&[(now - 10 * pricetracker::DAY, 49_900)]);
+        if let Some(l) = t.links.first_mut() {
+            l.shop = "The Good Guys".into();
+        }
+        let v = thing(&f, &t, 30);
+        assert_eq!(
+            v.one_price,
+            "One price so far: $499 at The Good Guys on 7 December. The chart starts once it changes."
+        );
+        assert_eq!(v.facts, "");
+        assert_eq!(
+            time_together("Checked today, 6:33 pm"),
+            "Checked today, 6:33\u{a0}pm"
+        );
+        assert_eq!(time_together("Checked 3 December"), "Checked 3 December");
+        assert_eq!(
+            time_together("Checked today, 18:33"),
+            "Checked today, 18:33"
         );
     }
 }
