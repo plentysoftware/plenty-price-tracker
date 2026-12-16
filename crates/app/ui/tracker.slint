@@ -570,7 +570,8 @@ export component TrackerWindow inherits PlentyWindow {
                         for a[i] in root.fm-alerts: SwitchRow { label: a.label; line: a.line; on: a.on; toggled(on) => { root.form-alert(i, on); } }
                     }
                 }
-                Rectangle { height: 24px; }
+                // takes the spare room, so a short form (Edit) doesn't stretch its fields tall
+                Rectangle { min-height: 24px; vertical-stretch: 1; }
             }
         }
         // one pinned Save (Standard §6.4)
