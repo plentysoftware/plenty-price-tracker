@@ -1,9 +1,9 @@
 # screens-rust-sideways: success
 
-- commit: f170190c0b5d52c0a8a10c0947432dc272e2402a
+- commit: 1d15f668b199156905eb7bb33ed01f4fbf430fea
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49867150654
-- time: 2026-12-16T18:18:21Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49871978148
+- time: 2026-12-16T18:43:24Z
 
 ## Errors
 ```
@@ -23,15 +23,15 @@ Daemon will be stopped at the end of the build
 > Task :app:processDebugNavigationResources
 > Task :shell:generateDebugResources
 > Task :shell:packageDebugResources
-> Task :shell:javaPreCompileDebug
+> Task :app:javaPreCompileDebug
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :shell:generateDebugAssets UP-TO-DATE
-> Task :app:javaPreCompileDebug
+> Task :shell:javaPreCompileDebug
 > Task :shell:parseDebugLocalResources
 > Task :app:parseDebugLocalResources
 > Task :shell:mergeDebugAssets
-> Task :shell:generateDebugRFile
 > Task :app:generateDebugRFile
+> Task :shell:generateDebugRFile
 > Task :app:mergeDebugAssets
 > Task :shell:compileDebugKotlin NO-SOURCE
 
@@ -51,8 +51,8 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :app:checkDebugDuplicateClasses
 > Task :shell:writeDebugAarMetadata
 > Task :shell:bundleLibRuntimeToDirDebug
-> Task :app:checkDebugAarMetadata
 > Task :app:mapDebugSourceSetPaths
+> Task :app:checkDebugAarMetadata
 > Task :app:compileDebugNavigationResources
 > Task :app:createDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksDebug
@@ -80,28 +80,28 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 > Task :app:mergeLibDexDebug
 > Task :app:mergeDebugJniLibFolders
 > Task :shell:mergeDebugJniLibFolders
-> Task :app:mergeExtDexDebug
 > Task :shell:mergeDebugNativeLibs NO-SOURCE
 > Task :shell:copyDebugJniLibsProjectOnly
+> Task :app:mergeExtDexDebug
 > Task :app:processDebugResources
 > Task :app:validateSigningDebug
 > Task :app:dexBuilderDebug
 > Task :app:mergeProjectDexDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:writeDebugSigningConfigVersions
-> Task :app:mergeDebugNativeLibs
-> Task :shell:checkDebugAarMetadata
 > Task :shell:stripDebugDebugSymbols NO-SOURCE
+> Task :shell:checkDebugAarMetadata
 > Task :shell:copyDebugJniLibsProjectAndLocalJars
-
-> Task :app:stripDebugDebugSymbols
-Unable to strip the following libraries, packaging them as they are: libplenty_price_tracker.so. Run with --info option to learn more.
-
+> Task :app:mergeDebugNativeLibs
 > Task :shell:extractDebugAnnotations
 > Task :shell:extractDeepLinksForAarDebug
 > Task :shell:mergeDebugGeneratedProguardFiles
 > Task :shell:mergeDebugConsumerProguardFiles
 > Task :shell:prepareDebugArtProfile
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libplenty_price_tracker.so. Run with --info option to learn more.
+
 > Task :shell:prepareLintJarForPublish
 > Task :shell:mergeDebugJavaResource
 > Task :shell:syncDebugLibJars
@@ -109,12 +109,12 @@ Unable to strip the following libraries, packaging them as they are: libplenty_p
 > Task :shell:assembleDebug
 
 > Task :app:packageDebug
-There are no .so files available to package in the APK for armeabi-v7a.
 There are no .so files available to package in the APK for arm64-v8a.
+There are no .so files available to package in the APK for armeabi-v7a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797444396471.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797445761666.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/android/build/reports/problems/problems-report.html
 
@@ -127,7 +127,7 @@ For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/comman
 BUILD SUCCESSFUL in 1m 16s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-tools/screens_seed.sh: line 36: unexpected EOF while looking for matching `''
-21 screenshots, 0 problems: out/report.md
-tools/screens_seed.sh: line 36: unexpected EOF while looking for matching `''
+sample things: 0
+screenshots allowed: 0
+36 screenshots, 0 problems: out/report.md
 ```
