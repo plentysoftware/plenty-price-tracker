@@ -192,7 +192,6 @@ pub struct Ui {
     pub(crate) nav: Nav,
     pub(crate) shared: Shared,
     pub(crate) s: screens::Screens,
-    pub(crate) m: more::More,
 }
 
 impl Ui {
@@ -302,7 +301,6 @@ pub fn run(win: &TrackerWindow, phone: Rc<dyn AppPhone>) {
         nav: Nav::default(),
         shared,
         s: screens::Screens::default(),
-        m: more::More::default(),
     }));
     words(win);
     win.set_tabs(tabs());

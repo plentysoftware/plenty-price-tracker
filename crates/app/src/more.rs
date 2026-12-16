@@ -13,10 +13,6 @@ use crate::kept::lock;
 use crate::screens::{ask, Asking};
 use crate::{later, model, say, strings, AppPhone, BinItem, St, TrackerWindow, Ui, APP_ICON};
 
-/// Settings' own state.
-#[derive(Default)]
-pub struct More {}
-
 fn ctx(st: &Ui, phone: &dyn AppPhone) -> Ctx {
     let now = phone.now();
     let today = jiff::Timestamp::from_millisecond(now)
