@@ -31,7 +31,7 @@ None.
 - `009.png` tablet: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 4 minutes ago: opened another app or Android's own screen
+  - Back up now, 3 minutes ago: opened another app or Android's own screen
 - `010.png` tablet: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `011.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
@@ -44,7 +44,7 @@ None.
   - At about, 7:00 am: opened a list of 14 choices
 - `015.png` tablet: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 4:21 pm: did nothing on screen
+  - Last full check, Checked today, 4:45 pm: did nothing on screen
 - `016.png` tablet: Settings › Shops
   - Shops: opened Shops
 - `017.png` tablet: Settings › Notifications
@@ -160,7 +160,7 @@ None.
 - `069.png` tablet: Settings › About
   - About: opened About
   - App version, 0.21.0: did nothing on screen
-  - Core version, 0.28.0: did nothing on screen
+  - Core version, 0.29.0: did nothing on screen
   - Made by, Plenty Software: opened another app or Android's own screen
   - Privacy: opened another app or Android's own screen
   - What's new: did nothing on screen
