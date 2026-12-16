@@ -1,0 +1,148 @@
+# Screens check: org.plentysoftware.pricetracker.debug
+
+## Problems
+
+None.
+
+## dark
+
+- `001.png` dark: first open 1
+- `002.png` dark: main screen
+- `003.png` dark: Settings
+- `004.png` dark: Settings › Plenty Connect
+  - Plenty Connect: opened Plenty Connect
+- `005.png` dark: Settings › Plenty Connect › Paste a join link (over the page)
+  - Paste a join link: opened a dialog
+- `006.png` dark: Settings › Other ways to sync (over the page)
+  - Other ways to sync: changed the page
+- `007.png` dark: Settings › Your data
+  - Your data: opened Your data
+  - Choose what to export: opened another app or Android's own screen
+  - Choose what to import: opened another app or Android's own screen
+- `008.png` dark: Settings › Your data › Transfer between devices
+  - Transfer between devices: opened Move your data
+  - Save to a folder: did nothing on screen
+  - Share: opened another app or Android's own screen
+  - Send to a device nearby: did nothing on screen
+  - From a file: opened another app or Android's own screen
+  - Scan another device's code: did nothing on screen
+  - Save prices as a spreadsheet: opened another app or Android's own screen
+  - What's stored: did nothing on screen
+- `009.png` dark: Settings › Backups
+  - Backups: opened Backups
+  - Backup folder, Not chosen: opened another app or Android's own screen
+  - Back up now, 3 minutes ago: opened another app or Android's own screen
+- `010.png` dark: Settings › Recycle bin
+  - Recycle bin: opened Recycle bin
+- `011.png` dark: Settings › Recycle bin › Use the recycle bin (switched)
+  - Use the recycle bin: switched on, then back
+- `012.png` dark: Settings › Price checks
+  - Price checks: opened Price checks
+- `013.png` dark: Settings › Price checks › Check prices, Every 24 hours (over the page)
+  - Check prices, Every 24 hours: opened a dialog
+- `014.png` dark: Settings › Price checks › At about, 7:00 am (a list of 9)
+  - At about, 7:00 am: opened a list of 9 choices
+- `015.png` dark: Settings › Price checks › Only on Wi-Fi (switched)
+  - Only on Wi-Fi: switched on, then back
+  - Last full check, Checked today, 3:29 pm: did nothing on screen
+- `016.png` dark: Settings › Shops
+  - Shops: opened Shops
+- `017.png` dark: Settings › Notifications
+  - Notifications: opened Notifications
+- `018.png` dark: Settings › Notifications › It goes on sale (switched)
+  - It goes on sale: switched on, then back
+- `019.png` dark: Settings › Notifications › Any price changes (switched)
+  - Any price changes: switched on, then back
+- `020.png` dark: Settings › Notifications › It's the lowest yet (switched)
+  - It's the lowest yet: switched on, then back
+- `021.png` dark: Settings › Notifications › It's back in stock (switched)
+  - It's back in stock: switched on, then back
+- `022.png` dark: Settings › Notifications › All in one notification (switched)
+  - All in one notification: switched on, then back
+- `023.png` dark: Settings › Notifications › Quiet time (switched)
+  - Quiet time: switched on, then back
+- `024.png` dark: Settings › Notifications › From, 9:00 pm (a list of 9)
+  - From, 9:00 pm: opened a list of 9 choices
+- `025.png` dark: Settings › Notifications › Until, 7:00 am (a list of 9)
+  - Until, 7:00 am: opened a list of 9 choices
+- `026.png` dark: Settings › Notifications › When a price can't be read (switched)
+  - When a price can't be read: switched on, then back
+  - Notification settings: opened another app or Android's own screen
+- `027.png` dark: Settings › Permissions
+  - Permissions: opened Permissions
+  - Notifications, Allowed: did nothing on screen
+  - App permissions: opened another app or Android's own screen
+- `028.png` dark: Settings › Make it yours
+  - Make it yours: opened Make it yours
+  - Add the Watching widget: opened another app or Android's own screen
+- `029.png` dark: Settings › Make it yours › Widget style, Match the app (over the page)
+  - Widget style, Match the app: opened a dialog
+- `030.png` dark: Settings › Make it yours › Theme, Follow phone (over the page)
+  - Theme, Follow phone: opened a dialog
+- `031.png` dark: Settings › Make it yours › App colour (a list of 10)
+  - App colour: opened a list of 10 choices
+- `032.png` dark: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `033.png` dark: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `034.png` dark: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+- `035.png` dark: Settings › Make it yours › Corners, Round (over the page)
+  - Corners, Round: opened a dialog
+- `036.png` dark: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+- `037.png` dark: Settings › Make it yours › Names under the tabs, Always (over the page)
+  - Names under the tabs, Always: opened a dialog
+- `038.png` dark: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `039.png` dark: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `040.png` dark: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
+- `041.png` dark: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched on, then back
+- `042.png` dark: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `043.png` dark: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `044.png` dark: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `045.png` dark: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `046.png` dark: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `047.png` dark: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `048.png` dark: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `049.png` dark: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `050.png` dark: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `051.png` dark: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `052.png` dark: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: did nothing on screen
+- `053.png` dark: Settings › Language and region
+  - Language and region: opened Language and region
+- `054.png` dark: Settings › Language and region › Language, English (over the page)
+  - Language, English: opened a dialog
+- `055.png` dark: Settings › Language and region › Region, As the phone: United States (a list of 9)
+  - Region, As the phone: United States: opened a list of 9 choices
+- `056.png` dark: Settings › Language and region › Format
+  - Format: opened Format
+- `057.png` dark: Settings › Language and region › Format › Units, Region default: Imperial (over the page)
+  - Units, Region default: Imperial: opened a dialog
+- `058.png` dark: Settings › Language and region › Format › Temperature, Region default: Fahrenheit (°F) (over the page)
+  - Temperature, Region default: Fahrenheit (°F): opened a dialog
+- `059.png` dark: Settings › Language and region › Format › Currency, Region default: USD (a list of 9)
+  - Currency, Region default: USD: opened a list of 9 choices
+- `060.png` dark: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `061.png` dark: Settings › Language and region › Format › Date format, Region default: 12/16/2026 (a list of 9)
+  - Date format, Region default: 12/16/2026: opened a list of 9 choices
+- `062.png` dark: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `063.png` dark: Settings › Language and region › Format › First day of the week, Region default: Sunday (over the page)
+  - First day of the week, Region default: Sunday: opened a dialog
