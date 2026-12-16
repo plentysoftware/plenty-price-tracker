@@ -47,7 +47,7 @@ None.
   - At about, 7:00 am: opened a list of 9 choices
 - `016.png` normal: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 4:22 pm: did nothing on screen
+  - Last full check, Checked today, 4:46 pm: did nothing on screen
 - `017.png` normal: Settings › Shops
   - Shops: opened Shops
 - `018.png` normal: Settings › Notifications
