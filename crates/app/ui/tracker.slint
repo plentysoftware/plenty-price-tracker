@@ -2,9 +2,9 @@
 // the third tab, Declan's call), a thing's own page with its price history, the add and change form, first open,
 // Settings and the bin, the dialogs and the message.
 
-import { PlentyTheme, PlentyWindow, SettingsSectionData, SettingsPage, SettingsList, FirstOpen, RecycleBin, BinItem, Dialog, Choice, Message, BottomBar, Tab, Button, IconButton, Chip, TopBar, Card, MainAction, TextBox, Row, SectionTitle, SwitchRow, ColourPicker, LockScreen, QrCode } from "@plenty/plenty.slint";
+import { PlentyTheme, PlentyWindow, SettingsSectionData, SettingsRowData, SettingsPage, SettingsList, FirstOpen, RecycleBin, BinItem, Dialog, Choice, Message, BottomBar, Tab, Button, IconButton, Chip, TopBar, Card, MainAction, TextBox, Row, SectionTitle, SwitchRow, ColourPicker, LockScreen, QrCode } from "@plenty/plenty.slint";
 import { ScrollView } from "std-widgets.slint";
-export { PlentyTheme, SettingsSectionData, BinItem, Tab }
+export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, Tab }
 
 // tone: 0 grey, 1 green, 2 amber, 3 red; arrow: 0 none, 1 down, 2 up
 export struct CardData { id: string, name: string, sub: string, status: string, tone: int, arrow: int, price: string, picture: image, has-picture: bool }
