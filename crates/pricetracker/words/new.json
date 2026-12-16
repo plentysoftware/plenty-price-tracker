@@ -1,4 +1,20 @@
 {
   "about": "The rewrite's new words, never replacing one of 0.1.0's.",
-  "words": {}
+  "words": {
+    "pt_moved_to_bin": "Moved to the bin",
+    "pt_removed_shop": "Removed %1$s",
+    "pt_widget_add": "Add the Watching widget",
+    "pt_widget_add_info": "Your things being watched, with their best prices, on your home screen.",
+    "pt_widget_title": "Watching",
+    "pt_widget_empty": "Nothing to watch yet",
+    "pt_s_pictures": "Product pictures",
+    "pt_s_pictures_info": "Each thing's picture comes from the shop's page, straight to your phone. Off: no picture is fetched.",
+    "pt_s_shop_on_info": "Check this shop: on, its page is read at each check. Off, its prices stay as they are until you type one.",
+    "pt_sync_full": "There's no room left for you on your Plenty Connect server. Ask whoever runs it to give you more room.",
+    "pt_sync_too_big": "It's too big for your Plenty Connect server to keep.",
+    "pt_down_label": "Down",
+    "pt_up_label": "Up",
+    "pt_bin_kind": "Thing",
+    "pt_read_with_me_title": "%1$s's page"
+  }
 }

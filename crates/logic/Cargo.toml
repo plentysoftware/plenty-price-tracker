@@ -1,0 +1,22 @@
+[package]
+name = "pricetracker-logic"
+description = "Plenty Price Tracker's app logic without screens: what's kept in Plenty Core's store, the takeover of 0.1.0, reading a shop's page (a plain request, then Android's browser out of sight), the checks and their notifications, the changes people make (with the bin and Undo), Plenty Connect's round (ids per person), Your data, the settings copy, what each screen shows, the Settings pages and the widget, all testable on a computer through the Phone and Net traits"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pricetracker = { path = "../pricetracker" }
+jiff = { version = "0.2", default-features = false, features = ["std", "tzdb-bundle-always"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+plenty-store = { path = "../../plenty-core/crates/plenty-store" }
+plenty-model = { path = "../../plenty-core/crates/plenty-model" }
+plenty-ui = { path = "../../plenty-core/crates/plenty-ui" }
+plenty-web = { path = "../../plenty-core/crates/plenty-web" }
+plenty-backup = { path = "../../plenty-core/crates/plenty-backup" }
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints]
+workspace = true
