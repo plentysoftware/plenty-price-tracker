@@ -9,8 +9,8 @@
 #                                      phone) real shops' pages shared from the browser (seed_walk.py)
 # PLENTY_SCREEN_VARIANT: the screen being checked (normal, dark...); first open's picture and the walk are the normal
 # phone's only.
-set -u
-pkg="${1:?the app's package}"
+set -eu
+pkg="${1:?the package of the app}"
 step="${2:?before or walk}"
 here="$(cd "$(dirname "$0")" && pwd)"
 case "$step" in
@@ -28,8 +28,8 @@ case "$step" in
     adb shell "run-as $pkg sh -c 'rm -rf files/rust files/rust.spare'"
     python3 "$here/seed_things.py" | adb exec-in "run-as $pkg sh -c 'mkdir -p files && cat > files/things.json'"
     echo "sample things: $?"
-    # the made-up person already answered "Allow screenshots in this app?" with Allow, so the pictures aren't black
-    # (until it's answered the app hides itself from screenshots)
+    # the made-up person already answered "Allow screenshots in this app?" with Allow, so the pictures are not black
+    # (until then the app hides itself from screenshots)
     printf '%s\n' "<?xml version='1.0' encoding='utf-8' standalone='yes' ?>" '<map>' \
       '    <boolean name="plenty_screenshots_asked" value="true" />' \
       '    <boolean name="plenty_secure_screen" value="false" />' '</map>' |
