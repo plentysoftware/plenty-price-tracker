@@ -244,6 +244,7 @@ export component TrackerWindow inherits PlentyWindow {
     in property <bool> ask-danger;
     callback asked(int);
     in property <string> link-title;
+    in property <string> link-main;
     in-out property <string> link-text;
     in property <string> link-hint;
     in property <string> link-problem;
@@ -637,7 +638,7 @@ export component TrackerWindow inherits PlentyWindow {
     }
     if root.dialog == 5: Dialog {
         title: root.link-title;
-        main-label: root.w-use;
+        main-label: root.link-main;
         cancel-label: root.w-cancel;
         TextBox { label: root.link-hint; text <=> root.link-text; problem: root.link-problem; }
         main => { root.link-done(root.link-text); }

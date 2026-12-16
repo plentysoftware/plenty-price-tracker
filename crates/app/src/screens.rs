@@ -1010,7 +1010,9 @@ fn check_all(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
 /// A link shared from the browser (or a thing sent from another phone), and a notification or the widget tapped.
 pub fn arrived(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
     if let Some(id) = phone.opened_at() {
-        if id == "settings" {
+        if let Some(link) = id.strip_prefix(crate::JOIN_PLACE) {
+            more::open_join_with(win, link);
+        } else if id == "settings" {
             more::open_settings(win, st, phone);
         } else if !id.is_empty() && lock(&st.k).thing(&id, phone.now()).is_some() {
             open_thing(win, st, phone, &id);

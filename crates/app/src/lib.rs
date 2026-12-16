@@ -153,11 +153,15 @@ pub trait AppPhone: Phone {
     fn shared_in(&self) -> Option<String> {
         None
     }
-    /// A thing a notification or the widget opened, once.
+    /// A thing a notification or the widget opened, or a Plenty Connect join link ([`JOIN_PLACE`], then the
+    /// link), once.
     fn opened_at(&self) -> Option<String> {
         None
     }
 }
+
+/// Where a `plentyconnect://join` link opens the app: this, then the link.
+pub const JOIN_PLACE: &str = "join_link:";
 
 thread_local! {
     /// The window, for answers that come back later on the screen's thread.

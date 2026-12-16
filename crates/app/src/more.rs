@@ -350,9 +350,15 @@ fn leave(win: &TrackerWindow, _st: &mut Ui, phone: &dyn AppPhone, all: bool) {
 
 /// The join link dialog.
 pub fn open_join(win: &TrackerWindow) {
+    open_join_with(win, "");
+}
+
+/// The join link dialog with a link already in it (a `plentyconnect://join` link opened the app): one tap on Join.
+pub fn open_join_with(win: &TrackerWindow, link: &str) {
     win.set_link_title(w("plenty_core_join_connect").into());
+    win.set_link_main(w("plenty_connect_join").into());
     win.set_link_hint(w("plenty_connect_paste").into());
-    win.set_link_text(SharedString::new());
+    win.set_link_text(link.into());
     win.set_link_problem(SharedString::new());
     win.set_dialog(5);
 }
