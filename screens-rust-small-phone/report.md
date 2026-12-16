@@ -46,7 +46,7 @@ None.
   - Password for backups: switched on, then back
 - `016.png` small-phone: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
-  - Back up now, 5 minutes ago: opened another app or Android's own screen
+  - Back up now, 6 minutes ago: opened another app or Android's own screen
 - `017.png` small-phone: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `018.png` small-phone: Settings › Recycle bin › Use the recycle bin (switched)
@@ -77,10 +77,10 @@ None.
   - 3 months: switched on, then back
 - `031.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
   - All: switched on, then back
-- `032.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 9:13 pm (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 9:13 pm: opened a dialog
-- `033.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 9:13 pm (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 9:13 pm: opened a dialog
+- `032.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 9:34 pm (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 9:34 pm: opened a dialog
+- `033.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 9:34 pm (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 9:34 pm: opened a dialog
 - `034.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
   - Add a shop: opened Edit
 - `035.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
