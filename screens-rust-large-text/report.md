@@ -44,7 +44,7 @@ None.
   - At about, 7:00 am: opened a list of 9 choices
 - `015.png` large-text: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 4:21 pm: did nothing on screen
+  - Last full check, Checked today, 4:45 pm: did nothing on screen
 - `016.png` large-text: Settings › Shops
   - Shops: opened Shops
 - `017.png` large-text: Settings › Notifications
@@ -85,11 +85,10 @@ None.
   - Accent: opened a list of 10 choices
 - `033.png` large-text: Settings › Make it yours › Same colours in every Plenty app (switched)
   - Same colours in every Plenty app: switched on, then back
-- `034.png` large-text: Settings › Make it yours › Style, Plenty (over the page)
-  - Style, Plenty: opened a dialog
-- `035.png` large-text: Settings › Make it yours › Corners, Round (over the page)
+  - Style, Plenty: did nothing on screen
+- `034.png` large-text: Settings › Make it yours › Corners, Round (over the page)
   - Corners, Round: opened a dialog
-- `036.png` large-text: Settings › Make it yours › Spacing, Normal (over the page)
+- `035.png` large-text: Settings › Make it yours › Spacing, Normal (over the page)
   - Spacing, Normal: opened a dialog
-- `037.png` large-text: Settings › Make it yours › Names under the tabs, Always (over the page)
+- `036.png` large-text: Settings › Make it yours › Names under the tabs, Always (over the page)
   - Names under the tabs, Always: opened a dialog
