@@ -6,30 +6,29 @@ None.
 
 ## normal
 
-- `001.png` normal: first open 1
-- `002.png` normal: main screen
-- `003.png` normal: Settings
-- `004.png` normal: Settings › Plenty Connect
+- `001.png` normal: main screen
+- `002.png` normal: Settings
+- `003.png` normal: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
   - Scan the QR code: opened another app or Android's own screen
-- `005.png` normal: Settings › Plenty Connect › Paste a join link (over the page)
+- `004.png` normal: Settings › Plenty Connect › Paste a join link (over the page)
   - Paste a join link: opened a dialog
-- `006.png` normal: Settings › Other ways to sync
+- `005.png` normal: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `007.png` normal: Settings › Other ways to sync › Sync with another device, Off
+- `006.png` normal: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `008.png` normal: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `007.png` normal: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `009.png` normal: Settings › Other ways to sync › Sync through a folder, Off
+- `008.png` normal: Settings › Other ways to sync › Sync through a folder, Off
   - Sync through a folder, Off: opened Sync through a folder
   - Choose folder, None: opened another app or Android's own screen
-- `010.png` normal: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+- `009.png` normal: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
   - Lock the sync files, With the backup password: opened a dialog
-- `011.png` normal: Settings › Your data
+- `010.png` normal: Settings › Your data
   - Your data: opened Your data
   - Choose what to export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `012.png` normal: Settings › Your data › Transfer between devices
+- `011.png` normal: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: did nothing on screen
   - Share: opened another app or Android's own screen
@@ -38,25 +37,58 @@ None.
   - Scan another device's code: did nothing on screen
   - Save prices as a spreadsheet: opened another app or Android's own screen
   - What's stored: did nothing on screen
-- `013.png` normal: Settings › Backups
+- `012.png` normal: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-- `014.png` normal: Settings › Backups › Password for backups (switched)
+- `013.png` normal: Settings › Backups › Password for backups (switched)
   - Password for backups: switched on, then back
-- `015.png` normal: Settings › Backups › Cancel (over the page)
+- `014.png` normal: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
-  - Back up now, 5 minutes ago: opened another app or Android's own screen
-- `016.png` normal: Settings › Recycle bin
+  - Back up now, Never: opened another app or Android's own screen
+- `015.png` normal: Settings › Recycle bin
   - Recycle bin: opened Archive
-- `017.png` normal: Settings › Recycle bin › Watching
-  - Watching: opened Watching
-- `018.png` normal: Settings › Recycle bin › Watching › Add something to watch
-  - Add something to watch: opened Add something to watch
-- `019.png` normal: Settings › Recycle bin › Watching › Watching (switched)
-  - Watching: switched (no change shown), then back
-- `020.png` normal: Settings › Recycle bin › Watching › Archive
-  - Archive: opened Archive
-- `021.png` normal: Settings › Recycle bin › Watching › Settings
-  - Settings: opened Settings
+- `016.png` normal: Settings › Recycle bin › All (switched)
+  - All: switched (no change shown), then back
+- `017.png` normal: Settings › Recycle bin › Bought (switched)
+  - Bought: switched on, then back
+- `018.png` normal: Settings › Recycle bin › Stopped (switched)
+  - Stopped: switched on, then back
+- `019.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499
+  - Vacuum. . The Good Guys · 27 October.  Last price AUD $499: opened Vacuum
+- `020.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Edit
+  - Edit: opened Edit
+- `021.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › More (over the page)
+  - More: opened a dialog
+- `022.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › 30 days (switched)
+  - 30 days: switched (no change shown), then back
+- `023.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › 3 months (switched)
+  - 3 months: switched on, then back
+- `024.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › All (switched)
+  - All: switched on, then back
+- `025.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › The Good Guys. AUD $499. Checked today, 6:33 pm (over the page)
+  - The Good Guys. AUD $499. Checked today, 6:33 pm: opened a dialog
+- `026.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Add a shop
+  - Add a shop: opened Edit
+- `027.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Watch again (over the page)
+  - Watch again: changed the page
+- `028.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › The Good Guys. AUD $499. The page is gone. Checked today, 6:41 pm (over the page)
+  - The Good Guys. AUD $499. The page is gone. Checked today, 6:41 pm: opened a dialog
+- `029.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › It drops to my price (switched)
+  - It drops to my price: switched on, then back
+- `030.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Cancel (over the page)
+  - Cancel: changed the page
+- `031.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › It goes on sale (switched)
+  - It goes on sale: switched on, then back
+- `032.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Any price changes (switched)
+  - Any price changes: switched on, then back
+- `033.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › It's the lowest yet (switched)
+  - It's the lowest yet: switched on, then back
+- `034.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › It's back in stock (switched)
+  - It's back in stock: switched on, then back
+- `035.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › I bought it (over the page)
+  - I bought it: opened a dialog
+- `036.png` normal: Settings › Recycle bin › Vacuum. . The Good Guys · 27 October.  Last price AUD $499 › Stop watching
+  - Stop watching: opened Archive
+  - (came back to Watching, not Vacuum)
   - (came back to , not Archive)
   - (came back to , not Settings)
