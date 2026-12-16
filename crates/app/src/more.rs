@@ -4,7 +4,7 @@
 
 use std::rc::Rc;
 
-use plenty_ui::settings::{ids, Page, Row, Section, Value};
+use plenty_ui::settings::{ids, Page, Row, Value};
 use plenty_ui::shared::{Ctx, Nav, Tapped};
 use pricetracker_logic::{data, fill, pages, w, ACCENT, BAR};
 use slint::{ComponentHandle, SharedString};
@@ -59,7 +59,7 @@ fn page(st: &Ui, phone: &dyn AppPhone) -> Page {
 }
 
 /// [`ctx`] while what's kept is already locked.
-fn ctx_with(st: &Ui, phone: &dyn AppPhone, k: &pricetracker_logic::keep::Kept) -> Ctx {
+fn ctx_with(_st: &Ui, phone: &dyn AppPhone, k: &pricetracker_logic::keep::Kept) -> Ctx {
     let now = phone.now();
     let today = jiff::Timestamp::from_millisecond(now)
         .map(|t| {
@@ -449,7 +449,7 @@ fn backups_page(k: &pricetracker_logic::keep::Kept, phone: &dyn AppPhone) -> Pag
         last: k.state.last_backup,
         now: phone.now(),
         problem: None,
-        keep: data::KEEP_BACKUPS as i64,
+        keep: data::KEEP_BACKUPS,
     });
     for s in &mut p.sections {
         s.rows.retain(|r| matches!(r, Row::Action { .. }));
@@ -467,7 +467,7 @@ fn permissions_page(phone: &dyn AppPhone) -> Page {
             why: w("pt_perm_notifications"),
             allowed: phone.notifications_allowed(),
         }],
-        Vec::<Section>::new(),
+        Vec::<Row>::new(),
     )
 }
 
