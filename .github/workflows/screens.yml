@@ -103,7 +103,7 @@ jobs:
           script: |
             adb install -r screens.apk
             for p in POST_NOTIFICATIONS; do adb shell pm grant org.plentysoftware.pricetracker.debug android.permission.$p || true; done
-            PLENTY_SCREEN_VARIANT=${{ matrix.variant }} bash tools/screens_seed.sh org.plentysoftware.pricetracker.debug before 2>&1 | tee -a build.log
+            bash -c 'set -o pipefail; PLENTY_SCREEN_VARIANT=${{ matrix.variant }} bash tools/screens_seed.sh org.plentysoftware.pricetracker.debug before 2>&1 | tee -a build.log'
             bash -c 'set -o pipefail; PLENTY_SCREEN_VARIANTS=${{ matrix.variant }} python3 plenty-core/tools/screens.py org.plentysoftware.pricetracker.debug out 2>&1 | tee -a build.log'
             PLENTY_SCREEN_VARIANT=${{ matrix.variant }} bash tools/screens_seed.sh org.plentysoftware.pricetracker.debug walk 2>&1 | tee -a build.log
       - name: Save the screenshots and report
