@@ -1052,6 +1052,7 @@ version = "0.21.0"
 dependencies = [
  "jiff",
  "plenty-backup",
+ "plenty-crypto",
  "plenty-model",
  "plenty-store",
  "plenty-sync",

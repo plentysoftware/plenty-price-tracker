@@ -32,7 +32,8 @@ each line on the Pixel in part B.
 - [x] Backups: one a day, newest 7 (answer 20); 0.1.0's folder carries over when Every day was on
 - [x] Privacy and security: Product pictures (new, answer 27)
 - [x] `sort` kept, not shown in Settings
-- [ ] Other ways to sync (Sync with another device, a folder): not wired yet in the Rust app (part B or a follow-up)
+- [x] Other ways to sync: Sync with another device (show or scan a QR code, the paired devices, pairings from the sister apps, Sync now, Unpair) and Sync through a folder (choose it, locked with the backup password, its own or none, Sync now, Stop), 0.1.0's ids and shapes (`crates/logic/src/devices.rs`), 0.1.0's pairings and folder taken over (`plenty_connect_othersync`), a round at each whole 15 minutes and after each sync
+- [x] Backups: Password for backups (0.1.0's `PlentyBackupLock`, carried over from the Keystore): every backup locked with it; a locked file asks for its password on Restore
 
 ## Checks and notifications
 
@@ -46,8 +47,12 @@ each line on the Pixel in part B.
 
 - [x] The takeover of `things.json` (with each link's notes, rev, dirty), `pictures/`, `deleted_things.txt`, the bin, `tracker_prefs`, `Prefs`, `tracker_checks`, `tracker_backup`, `tracker_sync`; 0.1.0's WorkManager jobs cancelled
 - [x] Plenty Connect: `pricetracker`, `<person>.t-<id>` and `<person>.settings`, private, the newer wins with both histories kept, Kotlin phones and Rust phones together
+- [x] Plenty Connect's page as 0.1.0's: What this app sends (things, settings; 0.1.0's `send_*` taken over), Scan a code (the camera, asked when first needed), the same household as another Plenty app here (welcome back)
+- [x] A change goes to Plenty Connect and the other devices shortly (0.1.0's `soon()`), not only at the hourly check
+- [x] The family door (other Plenty apps ask whether it's joined, to sync, for a join code, its pairings)
 - [x] WebView cookies: the same folder as 0.1.0's
 - [x] Household check on GitHub (household.yml): joined and every screen gone through, no problems (run 49843730410)
+- [x] Screens with made-up sample things (tools/screens_seed.sh: first open's picture, then 0.1.0's file taken over, then a thing's page and adding one)
 
 ## New in 0.21.0 (decisions made for Declan)
 

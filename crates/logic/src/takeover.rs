@@ -131,6 +131,14 @@ pub fn run(k: &mut Kept, phone: &dyn Phone) -> Result<Report, Problem> {
     if let Some(p) = prefs(&app, MAIN_PREFS) {
         k.state.shared = p;
     }
+    // What this app sends to Plenty Connect (0.1.0's `send_things`, `send_settings`, on unless turned off)
+    if let Some(p) = prefs(&app, "plenty_connect") {
+        for kind in ["things", "settings"] {
+            if p.get(&format!("send_{kind}")).and_then(Value::as_bool) == Some(false) {
+                k.state.set_sends(kind, false);
+            }
+        }
+    }
     let o = Old {
         checks: prefs(&app, "tracker_checks").unwrap_or_default(),
         backup: prefs(&app, "tracker_backup").unwrap_or_default(),
@@ -204,6 +212,11 @@ mod tests {
             "<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n    <long name=\"last\" value=\"1765260120000\" />\n</map>\n",
         )
         .unwrap();
+        fs::write(
+            app.path().join("shared_prefs/plenty_connect.xml"),
+            "<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n    <boolean name=\"send_settings\" value=\"false\" />\n</map>\n",
+        )
+        .unwrap();
         let dir = tempfile::tempdir().unwrap();
         let mut k = Kept::open(dir.path()).unwrap();
         let mut phone = FakePhone::new(dir.path(), 1_765_300_000_000);
@@ -219,6 +232,9 @@ mod tests {
         assert!(!k.state.prefs.on("quiet"));
         assert_eq!(k.state.last_check, 1_765_260_120_000);
         assert!(k.state.welcomed);
+        // What this app sends: the settings were turned off
+        assert!(k.state.sends("things"));
+        assert!(!k.state.sends("settings"));
         // the one already on Plenty Connect isn't waiting; the dirty one and the delete are
         let waiting: Vec<String> = k
             .store

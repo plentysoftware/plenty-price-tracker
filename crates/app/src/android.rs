@@ -226,7 +226,9 @@ fn sync(p: &ShellPhone) {
     let phone = Android(p);
     let k = kept::kept(&phone);
     let mut g = lock(&k);
-    let r = connect::round(&mut g, &phone, &ClientServer(&c), true, true);
+    // What this app sends (Settings › Plenty Connect)
+    let (things, settings) = (g.state.sends("things"), g.state.sends("settings"));
+    let r = connect::round(&mut g, &phone, &ClientServer(&c), things, settings);
     match r {
         Ok(()) => {
             g.state.sync_last = phone.now();
@@ -253,12 +255,16 @@ fn backup(p: &ShellPhone) {
     if !due {
         return;
     }
+    // locked with the backup password when there is one (Settings › Backups)
+    let password = plenty_shell::secret::backup_password(p);
     let mut g = lock(&k);
-    let _ = pricetracker_logic::data::daily_backup(&mut g, &phone);
+    let _ = pricetracker_logic::data::daily_backup(&mut g, &phone, password.as_deref());
     if !tree.is_empty() {
         let (name, bytes) = pricetracker_logic::data::backup(&g, &phone);
         drop(g);
-        let _ = backup_to_tree(p, &tree, &name, &bytes);
+        if let Ok(bytes) = pricetracker_logic::data::locked(password.as_deref(), bytes) {
+            let _ = backup_to_tree(p, &tree, &name, &bytes);
+        }
     }
 }
 
@@ -660,6 +666,12 @@ impl crate::AppPhone for Android<'static> {
     fn has_backup_password(&self) -> bool {
         plenty_shell::secret::has_backup_password(self.0)
     }
+    fn backup_password(&self) -> Option<String> {
+        plenty_shell::secret::backup_password(self.0)
+    }
+    fn set_backup_password(&self, password: Option<&str>) -> Result<(), String> {
+        plenty_shell::secret::set_backup_password(self.0, password)
+    }
     fn sync_keep(&self) -> Option<Arc<plenty_sync::phone::keep::Keep>> {
         sync_keep(self.0)
     }
@@ -747,6 +759,24 @@ impl crate::AppPhone for Android<'static> {
     }
     fn app_label(&self, package: &str) -> Option<String> {
         plenty_shell::family::app_label(self.0, package)
+    }
+    fn joined_here(
+        &self,
+        then: Box<dyn FnOnce(Option<(String, plenty_sync::family::Status)>) + Send>,
+    ) {
+        let p: &'static ShellPhone = self.0;
+        std::thread::spawn(move || then(plenty_shell::family::joined_here(p)));
+    }
+    fn code_from(
+        &self,
+        package: &str,
+        then: Box<dyn FnOnce(Result<plenty_sync::link::JoinLink, String>) + Send>,
+    ) {
+        let (p, package): (&'static ShellPhone, String) = (self.0, package.to_string());
+        std::thread::spawn(move || {
+            let answer = plenty_shell::family::ask(p, &package, "code", None, None);
+            then(plenty_sync::family::code_from(answer.as_ref()));
+        });
     }
     fn read_link(&self, url: &str, then: Box<dyn FnOnce(Result<Reading, Problem>) + Send>) {
         let (phone, url) = (*self, url.to_string());

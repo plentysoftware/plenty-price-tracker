@@ -59,6 +59,9 @@ pub struct State {
     pub shops_off: Vec<String>,
     /// 0.1.0's own background work has been cancelled.
     pub old_jobs_gone: bool,
+    /// What this app doesn't send to Plenty Connect (Settings › Plenty Connect › What this app sends): `things`,
+    /// `settings` (0.1.0's kinds).
+    pub sends_off: Vec<String>,
     /// The phone's region ("AU"), set by the app as it starts (not kept).
     pub country: String,
 }
@@ -131,6 +134,16 @@ impl State {
                 })
                 .unwrap_or_default(),
             old_jobs_gone: b("oldJobsGone", false),
+            sends_off: v
+                .get("sendsOff")
+                .and_then(Value::as_array)
+                .map(|a| {
+                    a.iter()
+                        .filter_map(Value::as_str)
+                        .map(str::to_string)
+                        .collect()
+                })
+                .unwrap_or_default(),
             country: String::new(),
         }
     }
@@ -154,7 +167,21 @@ impl State {
             "picturesOn": self.pictures_on,
             "shopsOff": self.shops_off,
             "oldJobsGone": self.old_jobs_gone,
+            "sendsOff": self.sends_off,
         })
+    }
+
+    /// Whether this app sends a kind (`things`, `settings`) to Plenty Connect.
+    pub fn sends(&self, kind: &str) -> bool {
+        !self.sends_off.iter().any(|k| k == kind)
+    }
+
+    /// Turns sending a kind to Plenty Connect on or off.
+    pub fn set_sends(&mut self, kind: &str, on: bool) {
+        self.sends_off.retain(|k| k != kind);
+        if !on {
+            self.sends_off.push(kind.to_string());
+        }
     }
 
     /// Whether a shop's site is checked.
