@@ -534,7 +534,7 @@ export component TrackerWindow inherits PlentyWindow {
             VerticalLayout {
                 padding: 16px;
                 spacing: 10px;
-                TextBox { label: root.fm-name-label; hint: root.fm-name-hint; text <=> root.fm-name; }
+                TextBox { max-height: PlentyTheme.touch + 96px; label: root.fm-name-label; hint: root.fm-name-hint; text <=> root.fm-name; }
                 SectionTitle { text: root.fm-where; }
                 if root.fm-links.length == 0: Text { text: root.fm-no-links; color: PlentyTheme.quiet; font-size: 1rem; wrap: word-wrap; }
                 for l[i] in root.fm-links: HorizontalLayout {
@@ -555,7 +555,7 @@ export component TrackerWindow inherits PlentyWindow {
                         clicked => { root.form-remove(i); }
                     }
                 }
-                TextBox { label: root.fm-link-label; hint: "https://"; text <=> root.fm-link; problem: root.fm-link-problem; input-type: InputType.text; }
+                TextBox { max-height: PlentyTheme.touch + 96px; label: root.fm-link-label; hint: "https://"; text <=> root.fm-link; problem: root.fm-link-problem; input-type: InputType.text; }
                 HorizontalLayout {
                     spacing: 10px;
                     Button { label: root.w-paste; clicked => { root.form-paste(); } }
