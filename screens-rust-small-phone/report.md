@@ -11,15 +11,25 @@ None.
 - `003.png` small-phone: Settings
 - `004.png` small-phone: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
+  - Scan the QR code: opened another app or Android's own screen
 - `005.png` small-phone: Settings › Plenty Connect › Paste a join link (over the page)
   - Paste a join link: opened a dialog
-- `006.png` small-phone: Settings › Other ways to sync (over the page)
-  - Other ways to sync: changed the page
-- `007.png` small-phone: Settings › Your data
+- `006.png` small-phone: Settings › Other ways to sync
+  - Other ways to sync: opened Other ways to sync
+- `007.png` small-phone: Settings › Other ways to sync › Sync with another device, Off
+  - Sync with another device, Off: opened Sync with another device
+- `008.png` small-phone: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+  - Pair a device: opened Pair a device
+- `009.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off
+  - Sync through a folder, Off: opened Sync through a folder
+  - Choose folder, None: opened another app or Android's own screen
+- `010.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+  - Lock the sync files, With the backup password: opened a dialog
+- `011.png` small-phone: Settings › Your data
   - Your data: opened Your data
   - Choose what to export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `008.png` small-phone: Settings › Your data › Transfer between devices
+- `012.png` small-phone: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: did nothing on screen
   - Share: opened another app or Android's own screen
@@ -28,121 +38,43 @@ None.
   - Scan another device's code: did nothing on screen
   - Save prices as a spreadsheet: opened another app or Android's own screen
   - What's stored: did nothing on screen
-- `009.png` small-phone: Settings › Backups
+- `013.png` small-phone: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-  - Back up now, 4 minutes ago: opened another app or Android's own screen
-- `010.png` small-phone: Settings › Recycle bin
-  - Recycle bin: opened Recycle bin
-- `011.png` small-phone: Settings › Recycle bin › Use the recycle bin (switched)
-  - Use the recycle bin: switched on, then back
-- `012.png` small-phone: Settings › Price checks
-  - Price checks: opened Price checks
-- `013.png` small-phone: Settings › Price checks › Check prices, Every 24 hours (over the page)
-  - Check prices, Every 24 hours: opened a dialog
-- `014.png` small-phone: Settings › Price checks › At about, 7:00 am (a list of 9)
-  - At about, 7:00 am: opened a list of 9 choices
-- `015.png` small-phone: Settings › Price checks › Only on Wi-Fi (switched)
-  - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 4:45 pm: did nothing on screen
-- `016.png` small-phone: Settings › Shops
-  - Shops: opened Shops
-- `017.png` small-phone: Settings › Notifications
-  - Notifications: opened Notifications
-- `018.png` small-phone: Settings › Notifications › It goes on sale (switched)
+- `014.png` small-phone: Settings › Backups › Password for backups (switched)
+  - Password for backups: switched on, then back
+- `015.png` small-phone: Settings › Backups › Cancel (over the page)
+  - Cancel: changed the page
+  - Back up now, 5 minutes ago: opened another app or Android's own screen
+  - Recycle bin: did nothing on screen
+- `016.png` small-phone: Settings › Watching
+  - Watching: opened Watching
+- `017.png` small-phone: Settings › Watching › Add something to watch
+  - Add something to watch: opened Add something to watch
+- `018.png` small-phone: Settings › Watching › Add something to watch › Paste a link (over the page)
+  - Paste a link: changed the page
+- `019.png` small-phone: Settings › Watching › Add something to watch › Add link (over the page)
+  - Add link: changed the page
+- `020.png` small-phone: Settings › Watching › Add something to watch › It drops to my price (switched)
+  - It drops to my price: switched on, then back
+- `021.png` small-phone: Settings › Watching › Add something to watch › Cancel (over the page)
+  - Cancel: changed the page
+- `022.png` small-phone: Settings › Watching › Add something to watch › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `019.png` small-phone: Settings › Notifications › Any price changes (switched)
+- `023.png` small-phone: Settings › Watching › Add something to watch › Start watching (over the page)
+  - Start watching: changed the page
+- `024.png` small-phone: Settings › Watching › Add something to watch › Any price changes (switched)
   - Any price changes: switched on, then back
-- `020.png` small-phone: Settings › Notifications › It's the lowest yet (switched)
+- `025.png` small-phone: Settings › Watching › Add something to watch › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `021.png` small-phone: Settings › Notifications › It's back in stock (switched)
+- `026.png` small-phone: Settings › Watching › Add something to watch › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `022.png` small-phone: Settings › Notifications › All in one notification (switched)
-  - All in one notification: switched on, then back
-- `023.png` small-phone: Settings › Notifications › Quiet time (switched)
-  - Quiet time: switched on, then back
-- `024.png` small-phone: Settings › Notifications › From, 9:00 pm (a list of 9)
-  - From, 9:00 pm: opened a list of 9 choices
-- `025.png` small-phone: Settings › Notifications › Until, 7:00 am (a list of 9)
-  - Until, 7:00 am: opened a list of 9 choices
-- `026.png` small-phone: Settings › Notifications › When a price can't be read (switched)
-  - When a price can't be read: switched on, then back
-  - Notification settings: opened another app or Android's own screen
-- `027.png` small-phone: Settings › Permissions
-  - Permissions: opened Permissions
-  - Notifications, Allowed: did nothing on screen
-  - App permissions: opened another app or Android's own screen
-- `028.png` small-phone: Settings › Make it yours
-  - Make it yours: opened Make it yours
-  - Add the Watching widget: opened another app or Android's own screen
-- `029.png` small-phone: Settings › Make it yours › Widget style, Match the app (over the page)
-  - Widget style, Match the app: opened a dialog
-- `030.png` small-phone: Settings › Make it yours › Theme, Follow phone (over the page)
-  - Theme, Follow phone: opened a dialog
-- `031.png` small-phone: Settings › Make it yours › App colour (a list of 10)
-  - App colour: opened a list of 10 choices
-- `032.png` small-phone: Settings › Make it yours › Accent (a list of 10)
-  - Accent: opened a list of 10 choices
-- `033.png` small-phone: Settings › Make it yours › Same colours in every Plenty app (switched)
-  - Same colours in every Plenty app: switched on, then back
-- `034.png` small-phone: Settings › Make it yours › Style, Plenty (over the page)
-  - Style, Plenty: opened a dialog
-- `035.png` small-phone: Settings › Make it yours › Corners, Round (over the page)
-  - Corners, Round: opened a dialog
-- `036.png` small-phone: Settings › Make it yours › Spacing, Normal (over the page)
-  - Spacing, Normal: opened a dialog
-- `037.png` small-phone: Settings › Make it yours › Names under the tabs, Always (over the page)
-  - Names under the tabs, Always: opened a dialog
-- `038.png` small-phone: Settings › Accessibility
-  - Accessibility: opened Accessibility
-- `039.png` small-phone: Settings › Accessibility › Text size, Normal (over the page)
-  - Text size, Normal: opened a dialog
-- `040.png` small-phone: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
-  - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
-- `041.png` small-phone: Settings › Accessibility › Bold text (switched)
-  - Bold text: switched on, then back
-- `042.png` small-phone: Settings › Accessibility › High contrast (switched)
-  - High contrast: switched on, then back
-- `043.png` small-phone: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
-  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
-- `044.png` small-phone: Settings › Accessibility › Easier reading spacing (switched)
-  - Easier reading spacing: switched on, then back
-- `045.png` small-phone: Settings › Accessibility › Show ticks on switches (switched)
-  - Show ticks on switches: switched on, then back
-- `046.png` small-phone: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
-  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
-- `047.png` small-phone: Settings › Accessibility › Bigger buttons (switched)
-  - Bigger buttons: switched on, then back
-- `048.png` small-phone: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
-  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
-- `049.png` small-phone: Settings › Accessibility › No swiping (switched)
-  - No swiping: switched on, then back
-- `050.png` small-phone: Settings › Accessibility › Less motion (switched)
-  - Less motion: switched on, then back
-- `051.png` small-phone: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
-  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
-- `052.png` small-phone: Settings › Accessibility › Messages stay longer (switched)
-  - Messages stay longer: switched on, then back
-  - Phone's accessibility settings: did nothing on screen
-- `053.png` small-phone: Settings › Language and region
-  - Language and region: opened Language and region
-- `054.png` small-phone: Settings › Language and region › Language, English (over the page)
-  - Language, English: opened a dialog
-- `055.png` small-phone: Settings › Language and region › Region, As the phone: United States (a list of 9)
-  - Region, As the phone: United States: opened a list of 9 choices
-- `056.png` small-phone: Settings › Language and region › Format
-  - Format: opened Format
-- `057.png` small-phone: Settings › Language and region › Format › Units, Region default: Imperial (over the page)
-  - Units, Region default: Imperial: opened a dialog
-- `058.png` small-phone: Settings › Language and region › Format › Temperature, Region default: Fahrenheit (°F) (over the page)
-  - Temperature, Region default: Fahrenheit (°F): opened a dialog
-- `059.png` small-phone: Settings › Language and region › Format › Currency, Region default: USD (a list of 9)
-  - Currency, Region default: USD: opened a list of 9 choices
-- `060.png` small-phone: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
-  - Thousands marks, $1,234.00: opened a dialog
-- `061.png` small-phone: Settings › Language and region › Format › Date format, Region default: 12/16/2026 (a list of 9)
-  - Date format, Region default: 12/16/2026: opened a list of 9 choices
-- `062.png` small-phone: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
-  - Time format, Region default: 12-hour: opened a dialog
-- `063.png` small-phone: Settings › Language and region › Format › First day of the week, Region default: Sunday (over the page)
-  - First day of the week, Region default: Sunday: opened a dialog
+- `027.png` small-phone: Settings › Watching › Watching (switched)
+  - Watching: switched (no change shown), then back
+- `028.png` small-phone: Settings › Watching › Archive
+  - Archive: opened Archive
+- `029.png` small-phone: Settings › Watching › Archive › Watching
+  - Watching: opened Watching
+  - (came back to , not Archive)
+  - (came back to , not Watching)
+  - (came back to , not Settings)
