@@ -86,6 +86,12 @@ if tap("Laptop"):
     shot("thing-top")
     for i in range(3):
         scroll(); shot(f"thing-scroll-{i + 1}")
+# 1b. Archive with Bought, then Stopped, picked (the Screens check doesn't reach them from Settings)
+start()
+if tap("Archive"):
+    for chip in ("Bought", "Stopped"):
+        if tap(chip):
+            shot(f"archive-{chip.lower()}")
 # 2. adding one
 start()
 if tap("Add something to watch"):

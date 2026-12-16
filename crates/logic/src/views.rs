@@ -652,7 +652,7 @@ pub fn thing(f: &Fmt, t: &Thing, range: i64) -> ThingView {
             lines.push(if l.manual {
                 w("pt_typed_by_you")
             } else {
-                time_together(&capital(&f.checked(l.notes.checked)))
+                capital(&f.checked(l.notes.checked))
             });
             if l.notes.guess && !bad {
                 lines.push(w("pt_guess"));
@@ -666,7 +666,7 @@ pub fn thing(f: &Fmt, t: &Thing, range: i64) -> ThingView {
             ShopRow {
                 id: l.id.clone(),
                 shop: l.shop.clone(),
-                lines: lines.join("\n"),
+                lines: time_together(&lines.join("\n")),
                 price: p,
                 spoken,
             }
@@ -724,7 +724,8 @@ fn one_price(f: &Fmt, t: &Thing) -> String {
     }
 }
 
-/// "Checked today, 6:33 pm" with the time kept on one line: a narrow row wrapped it, leaving "pm" on a line alone.
+/// "Checked today, 6:33 pm" with the time kept on one line, and "AUD $1,449" with its amount: a narrow row wrapped
+/// them, leaving "pm" (or the price) on a line alone.
 fn time_together(s: &str) -> String {
     let chars: Vec<char> = s.chars().collect();
     chars
@@ -739,7 +740,12 @@ fn time_together(s: &str) -> String {
                 (chars.get(i + 1), chars.get(i + 2)),
                 (Some('a' | 'p'), Some('m'))
             );
-            if c == ' ' && digit_before && am_pm_after {
+            let code_before = i
+                .checked_sub(1)
+                .and_then(|j| chars.get(j))
+                .is_some_and(char::is_ascii_uppercase);
+            let dollar_after = chars.get(i + 1) == Some(&'$');
+            if c == ' ' && ((digit_before && am_pm_after) || (code_before && dollar_after)) {
                 '\u{a0}'
             } else {
                 c
@@ -925,6 +931,10 @@ mod tests {
             "Checked today, 6:33\u{a0}pm"
         );
         assert_eq!(time_together("Checked 3 December"), "Checked 3 December");
+        assert_eq!(
+            time_together("On sale, was AUD $1,449"),
+            "On sale, was AUD\u{a0}$1,449"
+        );
         assert_eq!(
             time_together("Checked today, 18:33"),
             "Checked today, 18:33"
