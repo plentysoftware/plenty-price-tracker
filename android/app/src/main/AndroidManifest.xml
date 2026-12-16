@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <!-- the shops' pages you add, your own Plenty Connect server, and your other device on the Wi-Fi -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Sync with another device: finding your paired device on the Wi-Fi -->
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <!-- price changes -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- App lock with a fingerprint -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission android:name="android.permission.USE_FINGERPRINT" tools:node="remove" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" tools:node="remove" />
+    <!-- the camera is only plenty-shell's QR scanner (pairing, joining), asked when first needed -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher"
+        android:allowBackup="false" android:extractNativeLibs="false" android:supportsRtl="true"
+        android:appCategory="productivity">
+        <!-- Android's browser sends nothing about its own use to Google (0.1.0's) -->
+        <meta-data android:name="android.webkit.WebView.MetricsOptOut" android:value="true" />
+        <meta-data android:name="android.webkit.WebView.EnableSafeBrowsing" android:value="false" />
+        <!-- the Rust library plenty-shell loads when the app isn't open (the hourly check, the widget, sync) -->
+        <meta-data android:name="org.plentysoftware.rust_lib" android:value="plenty_price_tracker" />
+        <!-- plenty-shell's PlentyActivity: Android's NativeActivity, which also takes a notification's or the widget's
+             tap while the app is already open -->
+        <activity android:name="org.plentysoftware.shell.PlentyActivity" android:exported="true" android:label="@string/app_home_name"
+            android:launchMode="singleTask" android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|keyboard|density|fontScale|uiMode">
+            <meta-data android:name="android.app.lib_name" android:value="plenty_price_tracker" />
+        </activity>
+        <!-- 0.1.0's main activity's name, kept so home-screen icons keep working; a shop's page shared from the
+             browser comes in here -->
+        <activity-alias android:name="org.plentysoftware.pricetracker.MainActivity" android:exported="true"
+            android:label="@string/app_home_name" android:targetActivity="org.plentysoftware.shell.PlentyActivity">
+            <meta-data android:name="android.app.lib_name" android:value="plenty_price_tracker" />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter android:label="@string/pt_share_label">
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity-alias>
+        <!-- Plenty Connect: the server's QR code holds a plentyconnect://join link -->
+        <activity android:name="org.plentysoftware.connect.ConnectJoinActivity" android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay" android:excludeFromRecents="true" android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="plentyconnect" android:host="join" />
+            </intent-filter>
+        </activity>
+        <!-- Android's app-settings button: 0.1.0's name (`.SettingsEntry`); PlentyOpen opens Price Tracker at Settings -->
+        <activity android:name="org.plentysoftware.pricetracker.SettingsEntry" android:exported="true"
+            android:label="@string/settings" android:theme="@android:style/Theme.NoDisplay"
+            android:excludeFromRecents="true" android:noHistory="true">
+            <meta-data android:name="org.plentysoftware.open_place" android:value="settings" />
+            <intent-filter>
+                <action android:name="android.intent.action.APPLICATION_PREFERENCES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <!-- the Watching widget: plenty-shell's PlentyWidget -->
+        <receiver android:name="org.plentysoftware.pricetracker.WatchingWidget" android:exported="true" android:label="@string/pt_widget_description">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/pt_widget_info" />
+        </receiver>
+    </application>
+</manifest>
