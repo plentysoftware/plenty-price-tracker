@@ -25,6 +25,7 @@
 
 ## Runs (rust)
 
+- **e73cdec (17 Dec, part B fix): Build 49903561796 green** (6cb4cae's Build 49900918714 green too); Screens 49903561789 and Household 49903561632 were still running when the phone check ended. The Edit fields re-checked on its APK: 317 px tall, not 500.
 - **c1e547a: all green (17 Dec), the screenshot fixes.** Build 49893160703, Screens 49893160688, Household 49893160692 (see Seeded screenshots below).
 - **1d15f66: all green (17 Dec).** Build 49871977904 (three debug APKs), Screens 49871978148 (six screen kinds), Household 49871977850. On the way: dee6d52's Build failed on Android clippy (a complex callback type, now `JoinedHere`); 33af5eb's on `cargo fmt`; the Plenty Software row in Settings now opens plentysoftware.org (33af5eb).
 - **Screens' pictures were black until 1d15f66.** tools/screens_seed.sh had a stray `'` (in `${1:?…}`) since 97840ab, so nothing was seeded and the step didn't notice; and the app hides itself from screenshots until "Allow screenshots?" is answered. Now the seed fails the check if it breaks, and the made-up person has answered Allow (`shared_prefs/Prefs.xml`, taken over at start). ci-results `screens-rust` at 1d15f66 shows the made-up things.
@@ -44,13 +45,33 @@ Fixed on the laptop (17 Dec), all green at **c1e547a**: Build 49893160703 (after
 
 Next steps: part B on the Pixel.
 
-## Part B (the Pixel): checklist
+## Part B (the Pixel): done on the debug build (17 Dec, Pixel 9a)
 
-- [ ] An update over 0.1.0 keeps everything (things, pictures, the bin, settings, cookies, pairings, the backup password)
-- [ ] Every screen in docs/REWRITE.md, Settings' pages, the widget
-- [ ] Pair with a phone on 0.1.0 and with a Rust one; a folder; Scan a code; What this app sends
-- [ ] Overnight: the check at about 7 am, and its notifications
-- [ ] Fix, green build, screenshots (made-up data), STATUS, REWRITE, the release note, the card, the log
+Used only the `.debug` build (6cb4cae's APK first, then e73cdec's), beside Declan's own app, which wasn't opened. Read the screen as text.
+
+**Checked, working:** first open (Start fresh), Add (name, link typed, a shop read by the page's words, Start watching, the notification question), a thing's page (price, history with "One price so far", shops, Tell me when), Edit and "Save your changes?" (Don't save kept the old name; a new thing with a link asks too), Remove this shop with Undo (Undo brought it back), Delete (the bin explained, Moved to the bin; bring it back from Settings > Recycle bin), Read the price with me (Core's `webpage` screen, then Use the price), Check prices now by hand (a shop that's gone says "The page is gone", "Needs a look" in Shops), a shared shop link into the running app ("What's this link for?", Something new, form filled), Stop watching to Archive, Watching and Archive, the widget (`WatchingWidget` is registered; not added to the home screen). Settings: Price checks (the choice dialog, Cancel), Shops (Check this shop switch toggles), Notifications, Your data's What's stored, Backups (Password for backups: the dialog, Cancel puts the switch back off), Privacy and security, Plenty Connect (a made-up "not a link" is refused: "That isn't a Plenty Connect join link"), Other ways to sync (Pair a device > Show a code draws the code). No notification of its own was posted; the pid's logcat had no errors.
+
+**Fixed:** Edit (and any short Add form) stretched the name and link fields to 400 to 500 px tall (the free room was shared out among them). Capped the two fields' height (6cb4cae a spacer, not enough; e73cdec the cap), re-checked on the next build's APK (Build 49903561796).
+
+**Not checked, and why:**
+- The update over 0.1.0: it would mean touching Declan's real Price Tracker. For Declan.
+- Pairing with a phone on 0.1.0 and with a Rust one, Scan a code (camera), Scan the QR code: need a second phone or the camera. For Declan.
+- Overnight: the check at about 7 am and its notifications.
+- Your data's export, import, transfer, spreadsheet, Backups' folder and Restore, Sync through a folder: they open Android's file picker or share sheet, which the phone rules forbid.
+- Help, Send feedback, About links, Plenty Software, Read the privacy policy: they open the browser.
+- Send to someone (share sheet).
+- Screenshots: they're black on the phone until "Allow screenshots?" is answered in Privacy and security (Hide from screenshots is on at first), so looks weren't judged, only the text tree.
+
+**To look at (not fixed, couldn't tell):**
+- JB Hi-Fi's `apple-airpods-4` page read "$79" on the first read ("Read from the page's words, so check it's right"), then "The page is gone" on the next check. The real price is higher, and the laptop's plain request got 429, so the $79 may come from a block or not-found page. Worth a look at how a page that is gone or blocked can still give a price.
+- Archive's card label reads "Test AirPods. . JB Hi-Fi" (an empty part), and Watching said "0 things · not checked yet" right after a restore from the bin.
+- Settings > Shops rows read only the shop's name to TalkBack for the switch, not "Check this shop".
+- uiautomator's plain `dump` served a stale tree after a dialog opened; `dump --windows` was right.
+
+- [ ] An update over 0.1.0 keeps everything (things, pictures, the bin, settings, cookies, pairings, the backup password): Declan
+- [ ] Pair with a phone on 0.1.0 and with a Rust one; a folder; Scan a code; What this app sends: Declan
+- [ ] Overnight: the check at about 7 am, and its notifications: Declan
+- [ ] Release note, REWRITE and new screenshots: after the above
 
 ## Decisions made for Declan
 
