@@ -94,6 +94,8 @@ pub enum Choosing {
     Shared(Vec<Option<String>>, String),
     /// Where it was bought: each shop and its price (the last is Somewhere else).
     Bought(Vec<(String, Option<i64>)>),
+    /// Other ways to sync: what it's for, and each option's value.
+    Sync(String, Vec<String>),
 }
 
 /// What the amount is for.
@@ -124,6 +126,8 @@ pub enum Asking {
     Told,
     /// A question from Settings (leaving Plenty Connect).
     Settings(String),
+    /// A question from Other ways to sync (pairing, unpairing, the folder).
+    Sync(String),
 }
 
 fn tone(t: Tone) -> i32 {
@@ -608,11 +612,13 @@ fn asked(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, answer: i32) {
         }
         (Asking::UsePrice(_, link), 0) => type_price(win, st, phone, &link),
         (Asking::Settings(id), 1) => more::asked(win, st, phone, &id),
+        (Asking::Sync(id), 1) => crate::othersync::confirmed(win, st, phone, &id),
+        (Asking::Sync(id), _) => crate::othersync::cancelled(&id),
         _ => {}
     }
 }
 
-fn choose(
+pub(crate) fn choose(
     win: &TrackerWindow,
     st: &mut Ui,
     what: Choosing,
@@ -634,6 +640,10 @@ fn chose(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, i: i32) {
     let pick = usize::try_from(i).ok();
     match what {
         Choosing::Settings => more::chose(win, st, phone, pick),
+        Choosing::Sync(what, values) => {
+            let v = pick.and_then(|p| values.get(p)).map(String::as_str);
+            crate::othersync::chose(win, st, phone, &what, v);
+        }
         Choosing::Sort => {
             if let Some(s) = pick.and_then(|p| pricetracker::settings::SORTS.get(p)) {
                 let changed = lock(&st.k)
@@ -1009,6 +1019,7 @@ fn check_all(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
 
 /// A link shared from the browser (or a thing sent from another phone), and a notification or the widget tapped.
 pub fn arrived(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
+    crate::othersync::camera_check(phone);
     if let Some(id) = phone.opened_at() {
         if let Some(link) = id.strip_prefix(crate::JOIN_PLACE) {
             more::open_join_with(win, link);
@@ -1362,6 +1373,13 @@ pub fn wire(win: &TrackerWindow, st: &St, phone: &Rc<dyn AppPhone>) {
             drop(k);
             phone.share_text(&text);
         }
+    });
+    on!(on_qr_closed, |win, st, phone| {
+        let _ = (win, st, phone);
+        crate::othersync::code_closed();
+    });
+    on!(on_pw_done, |win, st, phone, text: SharedString| {
+        crate::othersync::folder_password(&win, st, phone, &text);
     });
     on!(on_undo, |win, st, phone| {
         undo(&win, st, phone);

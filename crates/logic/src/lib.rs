@@ -12,6 +12,8 @@
 //! - [`act`]: the changes people make: add and change, the bin with Undo, remove a shop with Undo, typed prices,
 //!   Read the price with me, I bought it, Stop watching, Watch again, the alerts.
 //! - [`connect`]: one round with Plenty Connect (0.1.0's `TrackerSync`: ids per person, the newer wins).
+//! - [`devices`]: Other ways to sync (another device, a folder) through Plenty Core's runner (0.1.0's
+//!   `TrackerPhoneSync`: the same ids and shapes).
 //! - [`data`]: Your data (the app's file, Restore, the spreadsheet), backups, the settings file and copy.
 //! - [`views`]: what each screen shows, in words.
 //! - [`pages`]: Price Tracker's own Settings pages.
@@ -29,6 +31,7 @@
 pub mod act;
 pub mod connect;
 pub mod data;
+pub mod devices;
 pub mod keep;
 pub mod pages;
 pub mod phone;
