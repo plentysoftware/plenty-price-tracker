@@ -526,7 +526,10 @@ impl crate::AppPhone for Android<'static> {
         {
             return None;
         }
-        plenty_shell::widget::opened_at(self.0, &[])
+        plenty_shell::widget::opened_at(self.0, &[]).or_else(|| {
+            plenty_shell::widget::opened_link(self.0, "plentyconnect")
+                .map(|l| format!("{}{l}", crate::JOIN_PLACE))
+        })
     }
 }
 
