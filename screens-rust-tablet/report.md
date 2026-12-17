@@ -58,7 +58,7 @@
   - At about, 7:00 am: opened a list of 14 choices
 - `022.png` tablet: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 6:18 am: did nothing on screen
+  - Last full check, Checked today, 6:45 am: did nothing on screen
 - `023.png` tablet: Settings › Shops
   - Shops: opened Shops
 - `024.png` tablet: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
@@ -115,10 +115,10 @@
   - 3 months: switched on, then back
 - `049.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
   - All: switched on, then back
-- `050.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 6:28 am (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 6:28 am: opened a dialog
-- `051.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 6:28 am (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 6:28 am: opened a dialog
+- `050.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 6:56 am (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 6:56 am: opened a dialog
+- `051.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 6:56 am (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 6:56 am: opened a dialog
 - `052.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
   - Add a shop: opened Edit
 - `053.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
