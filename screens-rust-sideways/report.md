@@ -72,10 +72,10 @@
   - 3 months: switched on, then back
 - `029.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
   - All: switched on, then back
-- `030.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 6:53 am (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 6:53 am: opened a dialog
-- `031.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 6:53 am (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 6:53 am: opened a dialog
+- `030.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 7:56 am (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 7:56 am: opened a dialog
+- `031.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 7:56 am (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 7:56 am: opened a dialog
 - `032.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
   - Add a shop: opened Edit
 - `033.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
