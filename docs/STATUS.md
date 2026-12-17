@@ -2,7 +2,13 @@
 
 ## Version
 
-0.1.0 (beta, Kotlin) released 9 December 2026 from its own F-Droid repo. **0.21.0, the Rust rewrite, is being released (17 Dec 2026, Declan: "release Price Tracker")** from `rust` to `main`, into the Plenty Apps F-Droid repo (`plenty-fdroid`); its own repo (pricetracker.plentysoftware.org) gets only a Moved notice. Release note: `.github/release-note.md`. Outline: inbox `4-Apps/Price-Tracker/20261217 Plenty Price Tracker Rust outline 1.0.0.md`. The full inventory is docs/REWRITE.md.
+**0.21.0 (beta), the Rust rewrite, released 17 December 2026** (Declan: "release Price Tracker"): main 159a197, tag v0.21.0, https://github.com/plentysoftware/plenty-price-tracker/releases/tag/v0.21.0 (Release run 49959887899; Build 49956739037, Screens 49956739069, Household 49956739018 green on 159a197 on `rust`). Three APKs (arm64 103, armv7 101, x86_64 102), each signed with the Plenty app key (SHA-256 1a5e1a45…d83b, checked with apksigner). It includes c74bf84: backups now carry the recycle bin. 0.1.0 (Kotlin) was released 9 December 2026.
+
+**Moved into the Plenty Apps F-Droid repo** (`plenty-fdroid`, apps.plentysoftware.org/repo, fingerprint DA44D658…469E2A87; Declan, 16 Dec): listed in `apps.txt` and `tools/apps.py` (plenty-fdroid 7946d79), release.yml's `tell-fdroid` job starts its build and the website's. On plentysoftware.org it's one of the Plenty Apps, under Everything else (/apps/price-tracker/); the old /price-tracker/ page sends people there. README, description and topics now match the family (from plenty-fdroid's make_readmes.py and github_settings.py).
+
+**Its old F-Droid repo** (pricetracker.plentysoftware.org, own key 59d36e24…) now shows only a Moved notice (name, description, listing and page point to the Plenty Apps repo) and keeps 0.1.0; nothing new is published there (`fdroid-repo.yml`, by hand, lists only 0.1.x). **Delete it about 17 January 2027:** turn off Pages and remove `fdroid-repo.yml`, `tools/fdroid-repo/`, the FDROID_KEYSTORE secrets and the `pricetracker` DNS record.
+
+Outline: inbox `4-Apps/Price-Tracker/20261217 Plenty Price Tracker Rust outline 1.0.0.md`. The full inventory is docs/REWRITE.md.
 
 ## Parity with 0.1.0 (17 Dec 2026)
 
@@ -75,7 +81,7 @@ Used only the `.debug` build (6cb4cae's APK first, then e73cdec's), beside Decla
 - [ ] An update over 0.1.0 keeps everything (things, pictures, the bin, settings, cookies, pairings, the backup password): Declan
 - [ ] Pair with a phone on 0.1.0 and with a Rust one; a folder; Scan a code; What this app sends: Declan
 - [ ] Overnight: the check at about 7 am, and its notifications: Declan
-- [ ] Release note, REWRITE and new screenshots: after the above
+- [x] Release note and new screenshots (17 Dec, 0.21.0 released; the checks above are still for Declan after updating)
 
 ## Decisions made for Declan
 
