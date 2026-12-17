@@ -1,15 +1,19 @@
-# screens-rust-dark: success
+# screens-rust-dark: cancelled
 
-- commit: 1e9ff79acbae331b6a637f3a2000b8ad62064e67
+- commit: d9b391cf300027c9f7e106bcea77ddc23aa045d0
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49907973949
-- time: 2026-12-16T21:38:14Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49949999737
+- time: 2026-12-17T01:26:56Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+   Compiling slint v1.20.0 (/home/runner/work/_temp/slint/api/rs/slint)
+    Finished `release` profile [optimized] target(s) in 1m 00s
+     Copying libraries to /home/runner/work/plenty-price-tracker/plenty-price-tracker/crates/app/jniLibs
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
 Daemon will be stopped at the end of the build 
 > Task :app:preBuild UP-TO-DATE
 > Task :app:preDebugBuild UP-TO-DATE
@@ -22,15 +26,15 @@ Daemon will be stopped at the end of the build
 > Task :app:processDebugNavigationResources
 > Task :shell:generateDebugResources
 > Task :shell:packageDebugResources
-> Task :shell:javaPreCompileDebug
 > Task :app:javaPreCompileDebug
 > Task :app:generateDebugAssets UP-TO-DATE
+> Task :shell:javaPreCompileDebug
 > Task :shell:generateDebugAssets UP-TO-DATE
 > Task :shell:parseDebugLocalResources
 > Task :app:parseDebugLocalResources
 > Task :shell:mergeDebugAssets
-> Task :app:generateDebugRFile
 > Task :shell:generateDebugRFile
+> Task :app:generateDebugRFile
 > Task :app:mergeDebugAssets
 > Task :shell:compileDebugKotlin NO-SOURCE
 
@@ -49,8 +53,8 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :app:desugarDebugFileDependencies
 > Task :app:checkDebugDuplicateClasses
 > Task :shell:writeDebugAarMetadata
-> Task :app:mapDebugSourceSetPaths
 > Task :shell:bundleLibRuntimeToDirDebug
+> Task :app:mapDebugSourceSetPaths
 > Task :app:checkDebugAarMetadata
 > Task :app:compileDebugNavigationResources
 > Task :app:createDebugCompatibleScreenManifests
@@ -72,26 +76,30 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 /home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/debug/AndroidManifest.xml Warning:
 	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
 
+> Task :app:mergeLibDexDebug
 > Task :app:processDebugManifest
 > Task :shell:mapDebugSourceSetPaths
-> Task :app:processDebugManifestForPackage
 > Task :shell:compileDebugLibraryResources
-> Task :app:mergeLibDexDebug
 > Task :app:mergeDebugJniLibFolders
 > Task :shell:mergeDebugJniLibFolders
 > Task :shell:mergeDebugNativeLibs NO-SOURCE
 > Task :shell:copyDebugJniLibsProjectOnly
+> Task :app:processDebugManifestForPackage
 > Task :app:mergeExtDexDebug
+> Task :app:mergeDebugNativeLibs
 > Task :app:processDebugResources
 > Task :app:validateSigningDebug
 > Task :app:dexBuilderDebug
-> Task :app:mergeProjectDexDebug
 > Task :app:writeDebugAppMetadata
+> Task :app:mergeProjectDexDebug
 > Task :app:writeDebugSigningConfigVersions
-> Task :shell:checkDebugAarMetadata
 > Task :shell:stripDebugDebugSymbols NO-SOURCE
+> Task :shell:checkDebugAarMetadata
 > Task :shell:copyDebugJniLibsProjectAndLocalJars
-> Task :app:mergeDebugNativeLibs
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libplenty_price_tracker.so. Run with --info option to learn more.
+
 > Task :shell:extractDebugAnnotations
 > Task :shell:extractDeepLinksForAarDebug
 > Task :shell:mergeDebugGeneratedProguardFiles
@@ -100,20 +108,16 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 > Task :shell:prepareLintJarForPublish
 > Task :shell:mergeDebugJavaResource
 > Task :shell:syncDebugLibJars
-
-> Task :app:stripDebugDebugSymbols
-Unable to strip the following libraries, packaging them as they are: libplenty_price_tracker.so. Run with --info option to learn more.
-
 > Task :shell:bundleDebugAar
 > Task :shell:assembleDebug
 
 > Task :app:packageDebug
-There are no .so files available to package in the APK for armeabi-v7a.
 There are no .so files available to package in the APK for arm64-v8a.
+There are no .so files available to package in the APK for armeabi-v7a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797456240895.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797470645071.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/android/build/reports/problems/problems-report.html
 
@@ -123,11 +127,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 13s
+BUILD SUCCESSFUL in 52s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-screenshots allowed: 0
-sample things: 0
-screenshots allowed: 0
-42 screenshots, 0 problems: out/report.md
 ```
