@@ -1,9 +1,9 @@
-# household-rust: success
+# household-rust: failure
 
-- commit: 79fa248cd3c9206c08e24f1cee0fb522a09498f3
+- commit: 404906f9c8be3a9827c9f296d877b848f7801892
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50021419082
-- time: 2026-12-17T09:49:34Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50075070900
+- time: 2026-12-17T14:30:51Z
 
 ## Errors
 ```
@@ -29,46 +29,41 @@ Daemon will be stopped at the end of the build
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :shell:generateDebugAssets UP-TO-DATE
 > Task :app:javaPreCompileDebug
-> Task :shell:parseDebugLocalResources
 > Task :shell:mergeDebugAssets
+> Task :shell:parseDebugLocalResources
 > Task :app:parseDebugLocalResources
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
 > Task :shell:generateDebugRFile
 > Task :app:generateDebugRFile
-> Task :app:mergeDebugAssets
+> Task :app:generateDebugGlobalSynthetics
 > Task :shell:compileDebugKotlin NO-SOURCE
 
 > Task :shell:compileDebugJavaWithJavac
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 
-> Task :app:compressDebugAssets
+> Task :shell:compressDebugJavaRes NO-SOURCE
 > Task :shell:bundleLibCompileToJarDebug
-> Task :app:generateDebugGlobalSynthetics
 > Task :app:compileDebugKotlin NO-SOURCE
+> Task :app:checkDebugDuplicateClasses
 > Task :app:compileDebugJavaWithJavac
 > Task :app:compressDebugJavaRes NO-SOURCE
-> Task :shell:compressDebugJavaRes NO-SOURCE
-> Task :app:mergeDebugJavaResource
 > Task :app:desugarDebugFileDependencies
+> Task :app:mergeDebugJavaResource
 > Task :app:mapDebugSourceSetPaths
 > Task :shell:writeDebugAarMetadata
 > Task :app:compileDebugNavigationResources
-> Task :app:checkDebugDuplicateClasses
 > Task :shell:bundleLibRuntimeToDirDebug
 > Task :app:checkDebugAarMetadata
-> Task :app:mergeLibDexDebug
 > Task :app:createDebugCompatibleScreenManifests
 > Task :app:extractDeepLinksDebug
 > Task :shell:extractDeepLinksDebug
-> Task :shell:mapDebugSourceSetPaths
-> Task :shell:compileDebugLibraryResources
-> Task :app:mergeDebugJniLibFolders
 
 > Task :shell:processDebugManifest
 /home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:95:9-96:96 Warning:
 	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:95 to replace other declarations but no other declaration present
 
-> Task :shell:mergeDebugJniLibFolders
 > Task :app:mergeDebugResources
 
 > Task :app:processDebugMainManifest
@@ -81,17 +76,22 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
 
 > Task :app:processDebugManifest
-> Task :shell:mergeDebugNativeLibs NO-SOURCE
+> Task :shell:mapDebugSourceSetPaths
 > Task :app:processDebugManifestForPackage
+> Task :shell:compileDebugLibraryResources
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeLibDexDebug
+> Task :shell:mergeDebugJniLibFolders
+> Task :shell:mergeDebugNativeLibs NO-SOURCE
 > Task :shell:copyDebugJniLibsProjectOnly
-> Task :app:mergeDebugNativeLibs
 > Task :app:processDebugResources
-> Task :app:validateSigningDebug
 > Task :app:mergeExtDexDebug
+> Task :app:validateSigningDebug
 > Task :app:dexBuilderDebug
 > Task :app:mergeProjectDexDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:writeDebugSigningConfigVersions
+> Task :app:mergeDebugNativeLibs
 > Task :shell:checkDebugAarMetadata
 > Task :shell:stripDebugDebugSymbols NO-SOURCE
 > Task :shell:copyDebugJniLibsProjectAndLocalJars
@@ -116,7 +116,7 @@ There are no .so files available to package in the APK for arm64-v8a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797500053224.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797517674618.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/android/build/reports/problems/problems-report.html
 
@@ -129,5 +129,5 @@ For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/comman
 BUILD SUCCESSFUL in 37s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-37 screenshots, 0 problems: out/report.md
+10 screenshots, 1 problems: out/report.md
 ```
