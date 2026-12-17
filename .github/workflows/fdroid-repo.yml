@@ -38,8 +38,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p apks
-          # The last 5 releases, betas included (every 0.x release is a beta), one APK each.
-          for tag in $(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --limit 5 --json tagName --jq '.[].tagName'); do
+          # Only the releases from before the move (0.1.x): from 0.21.0 Price Tracker is published in the Plenty Apps
+          # repo, and nothing new goes out here (answer R6). This repo is to be deleted about 17 January 2027.
+          for tag in $(gh release list --repo "$GITHUB_REPOSITORY" --exclude-drafts --limit 20 --json tagName --jq '.[].tagName | select(test("^v0\\.1\\."))'); do
             name=$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" --json assets \
               --jq '[.assets[].name | select(endswith(".apk"))] | .[0] // empty')
             if [ -z "$name" ]; then echo "No APK in $tag, skipping"; continue; fi
