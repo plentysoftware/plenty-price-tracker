@@ -331,6 +331,29 @@ impl Kept {
         Ok(())
     }
 
+    /// Whether a thing is waiting in the bin.
+    pub fn in_bin(&self, id: &str) -> bool {
+        self.store
+            .get(COLLECTION, &local_id(id))
+            .ok()
+            .flatten()
+            .is_some_and(|s| s.deleted)
+    }
+
+    /// Puts a thing from a backup straight into the bin, binned at `at`: not one that's here already (watching,
+    /// archived or in the bin). Returns whether it went in.
+    pub fn into_bin(&mut self, t: &Thing, at: i64, now: i64) -> Result<bool, Problem> {
+        let id = local_id(&t.id);
+        if self.store.get(COLLECTION, &id)?.is_some() {
+            return Ok(false);
+        }
+        self.keep_notes(&t.links);
+        self.store.put(COLLECTION, &id, t.data(), now)?;
+        self.store.delete(COLLECTION, &id, at)?;
+        self.save_state()?;
+        Ok(true)
+    }
+
     /// Back from the bin.
     pub fn bring_back(&mut self, id: &str, now: i64) -> Result<(), Problem> {
         let lid = local_id(id);

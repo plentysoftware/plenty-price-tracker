@@ -85,6 +85,7 @@ Used only the `.debug` build (6cb4cae's APK first, then e73cdec's), beside Decla
 4. The daily check is an hourly job that waits for the hour; 0.1.0's `price-checks` work is cancelled at takeover.
 5. Shops that turn plain requests away are read in Core's shell `webpage`; Read the price with me uses its web screen.
 6. Other ways to sync sends things and settings whatever What this app sends says, as 0.1.0 did; pictures stay on each phone.
+- 17 Dec, Declan ("all yes"): **every app's backup carries the bin.** The backup file (the app's own file) gains a top-level `bin` list (each binned thing with when it was binned), which 0.1.0 passes over; Restore puts each back in the bin with its time (not a thing that's here already, nor one 30 days old), and no longer revives a thing waiting in this phone's bin. Also: Screens pictures keep showing the app already set up for first open; the privacy round's design calls are accepted as in Plenty Core's STATUS.
 
 ## Known limits
 
