@@ -53,7 +53,7 @@ None.
   - Password for backups: switched on, then back
 - `020.png` normal: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
-  - Back up now, 6 minutes ago: opened another app or Android's own screen
+  - Back up now, 8 minutes ago: opened another app or Android's own screen
 - `021.png` normal: Settings › Watching
   - Watching: opened Watching
 - `022.png` normal: Settings › Watching › Add something to watch
