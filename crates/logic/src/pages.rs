@@ -76,6 +76,7 @@ pub fn app() -> App {
             false,
         )],
         bottom_bar: true,
+        export: Default::default(),
     }
 }
 
