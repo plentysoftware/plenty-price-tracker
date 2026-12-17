@@ -1,3 +1,0 @@
-EditText: Apple AirPods Pro 3
-EditText: Link
-TextView: Price Tracker

@@ -1,2 +1,0 @@
-EditText: Search
-TextView: Price Tracker
