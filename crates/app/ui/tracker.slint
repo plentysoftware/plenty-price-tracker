@@ -36,14 +36,15 @@ component Tone inherits Rectangle {
 component ThingCard inherits Rectangle {
     in property <CardData> data;
     callback clicked;
-    min-height: 72px;
+    // as tall as its words need (at large text a wrapped name or line ran over the next card)
+    min-height: max(72px, card-lay.min-height);
     border-radius: PlentyTheme.card-corner;
     background: PlentyTheme.card;
     accessible-role: button;
     // only the parts that have words (the Rust side's Card::spoken; the Pixel check read "Test AirPods. . JB Hi-Fi")
     accessible-label: data.spoken != "" ? data.spoken : data.name;
     accessible-action-default => { root.clicked(); }
-    HorizontalLayout {
+    card-lay := HorizontalLayout {
         padding: 14px;
         spacing: 12px;
         if data.has-picture: Rectangle {
