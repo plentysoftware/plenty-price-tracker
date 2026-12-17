@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Builds Price Tracker's own F-Droid repository from release APKs, ready to publish on GitHub Pages.
-# Run by .github/workflows/fdroid-repo.yml after each release; it can be run by hand too.
+# Run by hand from .github/workflows/fdroid-repo.yml. Since 0.21.0 (17 Dec 2026) it only carries the Moved notice
+# and 0.1.0: Price Tracker is in the Plenty Apps repo now.
 #
 # Needs (environment):
 #   FDROID_KEYSTORE      the repo's signing keystore (PKCS12), base64
@@ -27,15 +28,20 @@ cp "$ROOT/docs/icon-512.png" icon.png
 cp "$ROOT/tools/fdroid-repo/app.yml" "metadata/$APP_ID.yml"
 # Store listing: the same text, screenshots and changelogs as the main F-Droid recipe.
 cp -r "$ROOT/fastlane/metadata/android/en-US" "metadata/$APP_ID/en-US"
+# Moved (17 Dec 2026): the listing says where Price Tracker lives now.
+MOVED="Price Tracker has moved to the Plenty Apps repo. Add https://apps.plentysoftware.org/repo (fingerprint DA44D65827E471D60B6237021C0DF362D208F990466E1C71A360FDCD469E2A87) in F-Droid and it updates from there, keeping everything; then remove this repo. This repo gets no new versions and will be removed in January 2027."
+printf '%s' "Moved: get Price Tracker from the Plenty Apps repo" > "metadata/$APP_ID/en-US/short_description.txt"
+{ printf '%s\n\n' "$MOVED"; cat "$ROOT/fastlane/metadata/android/en-US/full_description.txt" 2>/dev/null || true; } > "metadata/$APP_ID/en-US/full_description.txt"
 
 printf '%s' "$FDROID_KEYSTORE" | base64 -d > keystore.p12
 umask 077
 cat > config.yml <<EOF
 repo_url: $REPO_URL
-repo_name: Price Tracker
+repo_name: Price Tracker (moved to Plenty Apps)
 repo_description: >-
-  Price Tracker's own F-Droid repository, straight from its GitHub releases: the same APKs, signed
-  with the same key. Price Tracker watches a price at every shop and tells you when it moves.
+  MOVED: Price Tracker is now in the Plenty Apps repo, https://apps.plentysoftware.org/repo?fingerprint=DA44D65827E471D60B6237021C0DF362D208F990466E1C71A360FDCD469E2A87 .
+  Add that repo in F-Droid and Price Tracker updates from there, keeping everything (same app, same key);
+  then remove this one. This repo gets no new versions and will be removed in January 2027.
 repo_icon: icon.png
 archive_older: 0
 keystore: keystore.p12
