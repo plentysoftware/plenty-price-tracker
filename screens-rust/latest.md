@@ -1,9 +1,9 @@
 # screens-rust: cancelled
 
-- commit: de14617baf781ef19c8eea66bffb97f0ef5164e7
+- commit: c74bf842828e8da99c8833936a95c609a5b3c03d
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49950660348
-- time: 2026-12-17T01:37:21Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49952178419
+- time: 2026-12-17T02:08:51Z
 
 ## Errors
 ```
@@ -27,11 +27,11 @@ Daemon will be stopped at the end of the build
 > Task :app:generateDebugAssets UP-TO-DATE
 > Task :shell:generateDebugAssets UP-TO-DATE
 > Task :shell:javaPreCompileDebug
+> Task :app:parseDebugLocalResources
 > Task :shell:parseDebugLocalResources
 > Task :shell:mergeDebugAssets
-> Task :app:parseDebugLocalResources
-> Task :shell:generateDebugRFile
 > Task :app:generateDebugRFile
+> Task :shell:generateDebugRFile
 > Task :app:mergeDebugAssets
 > Task :shell:compileDebugKotlin NO-SOURCE
 
@@ -47,10 +47,10 @@ Note: Recompile with -Xlint:deprecation for details.
 > Task :app:compressDebugJavaRes NO-SOURCE
 > Task :shell:compressDebugJavaRes NO-SOURCE
 > Task :app:mergeDebugJavaResource
-> Task :app:checkDebugDuplicateClasses
 > Task :app:desugarDebugFileDependencies
-> Task :shell:writeDebugAarMetadata
+> Task :app:checkDebugDuplicateClasses
 > Task :shell:bundleLibRuntimeToDirDebug
+> Task :shell:writeDebugAarMetadata
 > Task :app:mapDebugSourceSetPaths
 > Task :app:checkDebugAarMetadata
 > Task :app:compileDebugNavigationResources
@@ -73,24 +73,24 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 /home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/debug/AndroidManifest.xml Warning:
 	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
 
-> Task :app:processDebugManifest
-> Task :shell:mapDebugSourceSetPaths
-> Task :app:processDebugManifestForPackage
-> Task :shell:compileDebugLibraryResources
 > Task :app:mergeLibDexDebug
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :shell:mapDebugSourceSetPaths
+> Task :shell:compileDebugLibraryResources
 > Task :app:mergeDebugJniLibFolders
+> Task :app:mergeExtDexDebug
 > Task :shell:mergeDebugJniLibFolders
 > Task :shell:mergeDebugNativeLibs NO-SOURCE
 > Task :shell:copyDebugJniLibsProjectOnly
-> Task :app:mergeExtDexDebug
 > Task :app:processDebugResources
 > Task :app:validateSigningDebug
 > Task :app:dexBuilderDebug
 > Task :app:mergeProjectDexDebug
 > Task :app:writeDebugAppMetadata
 > Task :app:writeDebugSigningConfigVersions
-> Task :shell:checkDebugAarMetadata
 > Task :shell:stripDebugDebugSymbols NO-SOURCE
+> Task :shell:checkDebugAarMetadata
 > Task :shell:copyDebugJniLibsProjectAndLocalJars
 > Task :app:mergeDebugNativeLibs
 > Task :shell:extractDebugAnnotations
@@ -100,21 +100,21 @@ The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml 
 > Task :shell:prepareDebugArtProfile
 > Task :shell:prepareLintJarForPublish
 > Task :shell:mergeDebugJavaResource
-> Task :shell:syncDebugLibJars
 
 > Task :app:stripDebugDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libplenty_price_tracker.so. Run with --info option to learn more.
 
+> Task :shell:syncDebugLibJars
 > Task :shell:bundleDebugAar
 > Task :shell:assembleDebug
 
 > Task :app:packageDebug
-There are no .so files available to package in the APK for arm64-v8a.
 There are no .so files available to package in the APK for armeabi-v7a.
+There are no .so files available to package in the APK for arm64-v8a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797471000160.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797471647563.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/android/build/reports/problems/problems-report.html
 
@@ -124,7 +124,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 1m 32s
+BUILD SUCCESSFUL in 52s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 screenshots allowed: 0
