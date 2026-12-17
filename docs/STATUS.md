@@ -2,7 +2,7 @@
 
 ## Version
 
-0.1.0 (beta, Kotlin) released 9 December 2026 on `main`. **0.21.0, the Rust rewrite, is on `rust`**: part A done on the laptop, parity with 0.1.0 built and green at 1d15f66, the screenshot fixes green at c1e547a (17 Dec), part B (the Pixel) next. Outline: inbox `4-Apps/Price-Tracker/20261217 Plenty Price Tracker Rust outline 1.0.0.md`. The full inventory is docs/REWRITE.md.
+0.1.0 (beta, Kotlin) released 9 December 2026 from its own F-Droid repo. **0.21.0, the Rust rewrite, is being released (17 Dec 2026, Declan: "release Price Tracker")** from `rust` to `main`, into the Plenty Apps F-Droid repo (`plenty-fdroid`); its own repo (pricetracker.plentysoftware.org) gets only a Moved notice. Release note: `.github/release-note.md`. Outline: inbox `4-Apps/Price-Tracker/20261217 Plenty Price Tracker Rust outline 1.0.0.md`. The full inventory is docs/REWRITE.md.
 
 ## Parity with 0.1.0 (17 Dec 2026)
 
