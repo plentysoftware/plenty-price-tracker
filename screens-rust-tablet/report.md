@@ -58,7 +58,7 @@ None.
   - At about, 7:00 am: opened a list of 14 choices
 - `022.png` tablet: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 9:36 am: did nothing on screen
+  - Last full check, Checked today, 2:45 pm: did nothing on screen
 - `023.png` tablet: Settings › Shops
   - Shops: opened Shops
 - `024.png` tablet: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
@@ -115,10 +115,10 @@ None.
   - 3 months: switched on, then back
 - `049.png` tablet: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › All (switched)
   - All: switched on, then back
-- `050.png` tablet: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › The Good Guys. AUD $399. The page is gone. On sale, was AUD $449. Checked today, 9:50 am (over the page)
-  - The Good Guys. AUD $399. The page is gone. On sale, was AUD $449. Checked today, 9:50 am: opened a dialog
-- `051.png` tablet: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › JB Hi-Fi. AUD $429. The page is gone. Checked today, 9:50 am (over the page)
-  - JB Hi-Fi. AUD $429. The page is gone. Checked today, 9:50 am: opened a dialog
+- `050.png` tablet: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › The Good Guys. AUD $399. The page is gone. On sale, was AUD $449. Checked today, 2:59 pm (over the page)
+  - The Good Guys. AUD $399. The page is gone. On sale, was AUD $449. Checked today, 2:59 pm: opened a dialog
+- `051.png` tablet: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › JB Hi-Fi. AUD $429. The page is gone. Checked today, 2:59 pm (over the page)
+  - JB Hi-Fi. AUD $429. The page is gone. Checked today, 2:59 pm: opened a dialog
 - `052.png` tablet: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › Add a shop
   - Add a shop: opened Edit
 - `053.png` tablet: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › It drops to my price (switched)
@@ -147,12 +147,12 @@ None.
   - 3 months: switched on, then back
 - `065.png` tablet: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › All (switched)
   - All: switched on, then back
-- `066.png` tablet: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › JB Hi-Fi. AUD $1,299. The page is gone. On sale, was AUD $1,449. Checked today, 9:50 am (over the page)
-  - JB Hi-Fi. AUD $1,299. The page is gone. On sale, was AUD $1,449. Checked today, 9:50 am: opened a dialog
-- `067.png` tablet: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Harvey Norman. AUD $1,349. The page is gone. Checked today, 9:50 am (over the page)
-  - Harvey Norman. AUD $1,349. The page is gone. Checked today, 9:50 am: opened a dialog
-- `068.png` tablet: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › The Good Guys. AUD $1,399. The page is gone. On sale, was AUD $1,499. Checked today, 9:50 am (over the page)
-  - The Good Guys. AUD $1,399. The page is gone. On sale, was AUD $1,499. Checked today, 9:50 am: opened a dialog
+- `066.png` tablet: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › JB Hi-Fi. AUD $1,299. The page is gone. On sale, was AUD $1,449. Checked today, 2:59 pm (over the page)
+  - JB Hi-Fi. AUD $1,299. The page is gone. On sale, was AUD $1,449. Checked today, 2:59 pm: opened a dialog
+- `067.png` tablet: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Harvey Norman. AUD $1,349. The page is gone. Checked today, 2:59 pm (over the page)
+  - Harvey Norman. AUD $1,349. The page is gone. Checked today, 2:59 pm: opened a dialog
+- `068.png` tablet: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › The Good Guys. AUD $1,399. The page is gone. On sale, was AUD $1,499. Checked today, 2:59 pm (over the page)
+  - The Good Guys. AUD $1,399. The page is gone. On sale, was AUD $1,499. Checked today, 2:59 pm: opened a dialog
 - `069.png` tablet: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Add a shop
   - Add a shop: opened Edit
 - `070.png` tablet: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It drops to my price. AUD $1,250 (switched)
@@ -185,10 +185,10 @@ None.
   - 3 months: switched on, then back
 - `084.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
   - All: switched on, then back
-- `085.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 9:50 am (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 9:50 am: opened a dialog
-- `086.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 9:50 am (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 9:50 am: opened a dialog
+- `085.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 2:59 pm (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 2:59 pm: opened a dialog
+- `086.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 2:59 pm (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 2:59 pm: opened a dialog
 - `087.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
   - Add a shop: opened Edit
 - `088.png` tablet: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
@@ -217,10 +217,10 @@ None.
   - 3 months: switched on, then back
 - `100.png` tablet: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › All (switched)
   - All: switched on, then back
-- `101.png` tablet: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › The Good Guys. AUD $899. The page is gone. Checked today, 9:50 am (over the page)
-  - The Good Guys. AUD $899. The page is gone. Checked today, 9:50 am: opened a dialog
-- `102.png` tablet: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Harvey Norman. AUD $949. The page is gone. Checked today, 9:50 am (over the page)
-  - Harvey Norman. AUD $949. The page is gone. Checked today, 9:50 am: opened a dialog
+- `101.png` tablet: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › The Good Guys. AUD $899. The page is gone. Checked today, 2:59 pm (over the page)
+  - The Good Guys. AUD $899. The page is gone. Checked today, 2:59 pm: opened a dialog
+- `102.png` tablet: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Harvey Norman. AUD $949. The page is gone. Checked today, 2:59 pm (over the page)
+  - Harvey Norman. AUD $949. The page is gone. Checked today, 2:59 pm: opened a dialog
 - `103.png` tablet: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Add a shop
   - Add a shop: opened Edit
 - `104.png` tablet: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It drops to my price. AUD $800 (switched)
@@ -249,8 +249,8 @@ None.
   - Edit: opened Edit
 - `116.png` tablet: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › More (over the page)
   - More: opened a dialog
-- `117.png` tablet: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › JB Hi-Fi. The page is gone. Checked today, 9:50 am (over the page)
-  - JB Hi-Fi. The page is gone. Checked today, 9:50 am: opened a dialog
+- `117.png` tablet: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › JB Hi-Fi. The page is gone. Checked today, 2:59 pm (over the page)
+  - JB Hi-Fi. The page is gone. Checked today, 2:59 pm: opened a dialog
 - `118.png` tablet: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › Add a shop
   - Add a shop: opened Edit
 - `119.png` tablet: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › It drops to my price (switched)
