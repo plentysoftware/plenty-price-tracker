@@ -38,6 +38,7 @@ fn ctx(st: &Ui, phone: &dyn AppPhone) -> Ctx {
         your_data: pages::your_data(),
         lock: (l.on, l.after_ms),
         online,
+        privacy: Default::default(),
     }
 }
 
@@ -79,6 +80,7 @@ fn ctx_with(_st: &Ui, phone: &dyn AppPhone, k: &pricetracker_logic::keep::Kept) 
         your_data: pages::your_data(),
         lock: (l.on, l.after_ms),
         online: pages::online(k),
+        privacy: Default::default(),
     }
 }
 
@@ -231,6 +233,7 @@ fn tapped(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, s: usize, r: u
                 crate::open_colour(win, &title, key, &palette, chosen);
             }
         }
+        Tapped::Open(url) => phone.open_link(&url),
         Tapped::Nothing => {}
     }
 }
