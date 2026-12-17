@@ -1,27 +1,121 @@
 # screens-large-text: success
 
-- commit: bd41a0d5cdeb3338b2924e963517002b80964418
+- commit: 159a197666187e1f475073b2070059487f6893fa
 - ref: main
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49176168978
-- time: 2026-12-14T03:02:53Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49959887177
+- time: 2026-12-17T02:49:18Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-> Task :app:compileFossDebugJavaWithJavac
-> Task :app:compressFossDebugJavaRes
-> Task :app:mergeFossDebugJavaResource
-> Task :app:dexBuilderFossDebug
-> Task :app:mergeProjectDexFossDebug
-> Task :app:mergeLibDexFossDebug
-> Task :app:packageFossDebug
-> Task :app:createFossDebugApkListingFileRedirect
-> Task :app:assembleFossDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1797203520547.json
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :shell:preBuild UP-TO-DATE
+> Task :shell:preDebugBuild UP-TO-DATE
+> Task :shell:processDebugNavigationResources
+> Task :app:processDebugNavigationResources
+> Task :shell:generateDebugResources
+> Task :shell:packageDebugResources
+> Task :app:javaPreCompileDebug
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :shell:generateDebugAssets UP-TO-DATE
+> Task :shell:javaPreCompileDebug
+> Task :shell:mergeDebugAssets
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :shell:parseDebugLocalResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugGlobalSynthetics
+> Task :app:generateDebugRFile
+> Task :shell:generateDebugRFile
+> Task :app:checkDebugDuplicateClasses
+> Task :shell:compileDebugKotlin NO-SOURCE
 
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/build/reports/problems/problems-report.html
+> Task :shell:compileDebugJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :shell:compressDebugJavaRes NO-SOURCE
+> Task :app:desugarDebugFileDependencies
+> Task :shell:bundleLibCompileToJarDebug
+> Task :app:compileDebugKotlin NO-SOURCE
+> Task :app:compileDebugJavaWithJavac
+> Task :app:compressDebugJavaRes NO-SOURCE
+> Task :shell:writeDebugAarMetadata
+> Task :shell:bundleLibRuntimeToDirDebug
+> Task :app:mergeDebugJavaResource
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:compileDebugNavigationResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :shell:extractDeepLinksDebug
+> Task :app:mergeDebugResources
+> Task :shell:mapDebugSourceSetPaths
+> Task :shell:compileDebugLibraryResources
+
+> Task :shell:processDebugManifest
+/home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:88:9-89:96 Warning:
+	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:88 to replace other declarations but no other declaration present
+
+> Task :app:mergeDebugJniLibFolders
+
+> Task :app:processDebugMainManifest
+/home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/main/AndroidManifest.xml:20:37-70 Warning:
+	android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
+The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
+/home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/debug/AndroidManifest.xml Warning:
+	uses-permission#android.permission.USE_FINGERPRINT was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
+/home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/debug/AndroidManifest.xml Warning:
+	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
+
+> Task :app:mergeLibDexDebug
+> Task :app:mergeExtDexDebug
+> Task :app:processDebugManifest
+> Task :shell:mergeDebugJniLibFolders
+> Task :shell:mergeDebugNativeLibs NO-SOURCE
+> Task :app:processDebugManifestForPackage
+> Task :shell:copyDebugJniLibsProjectOnly
+> Task :app:processDebugResources
+> Task :app:validateSigningDebug
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :shell:checkDebugAarMetadata
+> Task :shell:stripDebugDebugSymbols NO-SOURCE
+> Task :shell:copyDebugJniLibsProjectAndLocalJars
+> Task :app:mergeDebugNativeLibs
+> Task :shell:extractDebugAnnotations
+> Task :shell:extractDeepLinksForAarDebug
+> Task :shell:mergeDebugGeneratedProguardFiles
+> Task :shell:mergeDebugConsumerProguardFiles
+> Task :shell:prepareDebugArtProfile
+> Task :shell:prepareLintJarForPublish
+> Task :shell:mergeDebugJavaResource
+> Task :shell:syncDebugLibJars
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libplenty_price_tracker.so. Run with --info option to learn more.
+
+> Task :shell:bundleDebugAar
+> Task :shell:assembleDebug
+
+> Task :app:packageDebug
+There are no .so files available to package in the APK for armeabi-v7a.
+There are no .so files available to package in the APK for arm64-v8a.
+
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797474885999.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/android/build/reports/problems/problems-report.html
 
 Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
 
@@ -29,105 +123,11 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 2m 20s
-62 actionable tasks: 62 executed
+BUILD SUCCESSFUL in 53s
+63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-Screen: large-text, 1080x2400, text 1.5x
-
-## light
-
-- test data from tools/screens_seed.sh: added
-- light: main screen: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-- light: main screen: opened Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday
-- light: tab Watching, tab 1 of 3: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-- light: tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60
-- Settings > Plenty Connect: opened a new screen
-- Settings > Plenty Connect > Scan the QR code: opened a dialog
-- Settings > Plenty Connect > About Scan the QR code: opened a dialog
-- Settings > Plenty Connect > Paste a join link: opened a dialog
-- Settings > Other ways to sync: opened a new screen
-- Settings > Other ways to sync > Sync with your other phone, Off: opened a new screen
-- Settings > Other ways to sync > About Sync with your other phone: opened a dialog
-- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
-- Settings > Other ways to sync > About Sync through a folder: opened a dialog
-- Settings > Your data: opened a new screen
-- Settings > Your data > Choose what to export: opened a dialog
-- Settings > Your data > About Choose what to export: opened a dialog
-- Settings > Your data > Choose what to import: opened another app (com.google.android.documentsui)
-- Settings > Your data > About Choose what to import: opened a dialog
-- Settings > Your data > Move to a new phone: opened a new screen
-- Settings > Your data > About Move to a new phone: opened a dialog
-- Settings > Your data > Save prices as a spreadsheet: opened another app (com.google.android.documentsui)
-- Settings > Your data > About Save prices as a spreadsheet: opened a dialog
-- Settings > Your data > What's stored: opened a dialog
-- Settings > Your data > About What's stored: opened a dialog
-- Settings > Backups: opened a new screen
-- Settings > Backups > Back up now, Never: opened another app (com.google.android.documentsui)
-- Settings > Backups > About Back up now: opened a dialog
-- Settings > Backups > Every day: opened another app (com.google.android.documentsui)
-- Settings > Backups > About Every day: opened a dialog
-- Settings > Backups > Backup folder, Pick one: opened another app (com.google.android.documentsui)
-- Settings > Backups > About Backup folder: opened a dialog
-- Settings > Backups > Password for backups: opened a dialog
-- Settings > Backups > About Password for backups: opened a dialog
-- Settings > Backups > Restore a backup: opened another app (com.google.android.documentsui)
-- Settings > Backups > About Restore a backup: opened a dialog
-- Settings > Recycle bin: opened a new screen
-- Settings > Price checks: opened a new screen
-- Settings > Price checks > Check prices, Every 24 hours: opened a dialog
-- Settings > Price checks > About Check prices: opened a dialog
-- Settings > Price checks > At about, 7:00 am: opened a dialog
-- Settings > Price checks > About At about: opened a dialog
-- Settings > Price checks > Only on Wi-Fi: changed something on the page
-- Settings > Price checks > About Only on Wi-Fi: opened a dialog
-- Settings > Shops: opened a new screen
-- Settings > Shops > About Harvey Norman: opened a dialog
-- Settings > Shops > About JB Hi-Fi: opened a dialog
-- Settings > Shops > About The Good Guys: opened a dialog
-- Settings > Notifications: opened a new screen
-- Settings > Notifications > It goes on sale: changed something on the page
-- Settings > Notifications > About It goes on sale: opened a dialog
-- Settings > Notifications > Any price changes: changed something on the page
-- Settings > Notifications > About Any price changes: opened a dialog
-- Settings > Notifications > It's the lowest yet: changed something on the page
-- Settings > Notifications > About It's the lowest yet: opened a dialog
-- Settings > Notifications > It's back in stock: changed something on the page
-- Settings > Notifications > About It's back in stock: opened a dialog
-- Settings > Notifications > All in one notification: changed something on the page
-- Settings > Notifications > About All in one notification: opened a dialog
-- Settings > Notifications > Quiet time: changed something on the page
-- Settings > Notifications > About Quiet time: opened a dialog
-- Settings > Notifications > From, 9:00 pm: opened a dialog
-- Settings > Notifications > Until, 7:00 am: opened a dialog
-- Settings > Notifications > When a price can't be read: changed something on the page
-- Settings > Notifications > About When a price can't be read: opened a dialog
-- Settings > Notifications > Notification settings: opened another app (com.android.settings)
-- Settings > Notifications > About Notification settings: opened a dialog
-- Settings > Watching, tab 1 of 3: opened a new screen
-- Settings > Watching, tab 1 of 3 > Check prices now: changed something on the page
-- Settings > Watching, tab 1 of 3 > Sort: opened a dialog
-- Settings > Watching, tab 1 of 3 > Dropped: changed something on the page
-- Settings > Watching, tab 1 of 3 > On sale: changed something on the page
-- Settings > Watching, tab 1 of 3 > Went up: opened a new screen
-
-## dark (true black)
-
-- test data from tools/screens_seed.sh: added
-- dark (true black): main screen: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-- dark (true black): main screen: opened Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday
-- dark (true black): tab Watching, tab 1 of 3: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-- dark (true black): tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60
-- Settings > Plenty Connect: opened a new screen
-- Settings > Other ways to sync: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Backups: opened a new screen
-- Settings > Recycle bin: opened a new screen
-- Settings > Price checks: opened a new screen
-- Settings > Shops: opened a new screen
-- Settings > Notifications: opened a new screen
-- Settings > Watching, tab 1 of 3: opened a new screen
-
-## The icon on the home screen
-
-0 problems
+screenshots allowed: 0
+sample things: 0
+screenshots allowed: 0
+36 screenshots, 0 problems: out/report.md
 ```
