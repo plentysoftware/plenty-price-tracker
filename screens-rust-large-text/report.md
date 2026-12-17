@@ -49,10 +49,10 @@
   - 3 months: switched on, then back
 - `022.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
   - All: switched on, then back
-- `023.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 6:50 am (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 6:50 am: opened a dialog
-- `024.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 6:50 am (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 6:50 am: opened a dialog
+- `023.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 7:54 am (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 7:54 am: opened a dialog
+- `024.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 7:54 am (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 7:54 am: opened a dialog
 - `025.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
   - Add a shop: opened Edit
 - `026.png` large-text: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
@@ -81,10 +81,10 @@
   - Start watching: changed the page
 - `038.png` large-text: Settings › Watching › Add something to watch › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `039.png` large-text: Settings › Watching › Add something to watch › Cancel (over the page)
+- `039.png` large-text: Settings › Watching › Add something to watch › It goes on sale (switched)
+  - It goes on sale: switched (no change shown), then back
+- `040.png` large-text: Settings › Watching › Add something to watch › Cancel (over the page)
   - Cancel: changed the page
-- `040.png` large-text: Settings › Watching › Add something to watch › It goes on sale (switched)
-  - It goes on sale: switched on, then back
 - `041.png` large-text: Settings › Watching › Add something to watch › Any price changes (switched)
   - Any price changes: switched on, then back
 - `042.png` large-text: Settings › Watching › Add something to watch › It's the lowest yet (switched)
