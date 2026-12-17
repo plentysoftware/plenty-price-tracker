@@ -53,7 +53,7 @@
 - `019.png` normal: Settings › Watching › Sort (over the page)
   - Sort: opened a dialog
 - `020.png` normal: Settings › Watching › All (switched)
-  - All: switched (no change shown), then back
+  - All: switched on, then back
 - `021.png` normal: Settings › Watching › Dropped (switched)
   - Dropped: switched on, then back
 - `022.png` normal: Settings › Watching › On sale (switched)
@@ -72,10 +72,10 @@
   - 3 months: switched on, then back
 - `029.png` normal: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
   - All: switched on, then back
-- `030.png` normal: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 6:53 am (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 6:53 am: opened a dialog
-- `031.png` normal: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 6:53 am (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 6:53 am: opened a dialog
+- `030.png` normal: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 7:58 am (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 7:58 am: opened a dialog
+- `031.png` normal: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 7:58 am (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 7:58 am: opened a dialog
 - `032.png` normal: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
   - Add a shop: opened Edit
 - `033.png` normal: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
