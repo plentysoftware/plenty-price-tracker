@@ -1,5 +1,10 @@
 # Plenty Price Tracker: status
 
+## Alignment round (18 Dec, on `rust`, goes out with 0.22.0)
+
+- Watching at large text: a thing's card is as tall as its words need (its fixed 72 px let the name and lines run over the next card). 404906f: Build 50075070555, Screens 50075070830 green; Household 50075070900 green on its re-run (the first try came up black after first open, an emulator start problem: adb couldn't reach its daemon).
+- Still open from the findings: Other ways to sync sends everything whatever "What this app sends" says (decision 6; a bigger change, for 0.22.0's own work).
+
 ## Version
 - **On Plenty Core 0.31.1 (17 Dec):** the `plenty-core` submodule is at the released `v0.31.1` (488bed2; a text box opens the keyboard only on a tap), not this app's own Core branch; 0.30.0's changes are in (Help's Plenty Software row answered with `Tapped::Open`, privacy and export at their defaults, Slint's private keyboard patch after the download); the Screens check uses the submodule's own `tools/screens.py` (it carries on after a form's Save) instead of the `screens-tool` branch's. Gradle gets 4 GB on GitHub on the command line (with `-p android` it never read the repo's `gradle.properties`, so packaging ran on the 512 MB default and sometimes ran out). Price Tracker keeps its own bin in its own file (not Plenty Core's store), so `binfile` doesn't fit. `rust` e4d959d: Build 50003514072 and Household 50003514174 green; Screens 50003514254 **red on all six**: the walk goes further (61 pictures on the phone, was 42) but Stop watching rightly moves the thing out of Watching and the new walker reports it can't open it again (a limit of Core's screens.py: Stop watching should be a tap it never makes; for Core). `main` stays 0.21.0 as released.
 
