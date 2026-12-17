@@ -1,166 +1,104 @@
-# Screen check: org.plentysoftware.pricetracker.debug
+# Screens check: org.plentysoftware.pricetracker.debug
 
 ## Problems
 
-- Nothing happened after tapping **Settings > Your data > Check prices now**
-Screen: sideways, 2400x1080, text 1x
-
-
-## light
-
-
-![light: first open 1](shots/001-light-first-open-1.png)  
-light: first open 1
-
-![light: first open 2](shots/002-light-first-open-2.png)  
-light: first open 2
-
-![light: first open 3](shots/003-light-first-open-3.png)  
-light: first open 3
-
-![light: first open 4](shots/004-light-first-open-4.png)  
-light: first open 4
-
-- test data from tools/screens_seed.sh: added
-
-![light: main screen](shots/005-light-main-screen.png)  
-light: main screen
-
-![light: tab All](shots/006-light-tab-all.png)  
-light: tab All
-
-![light: top bar Check prices now](shots/007-light-top-bar-check-prices-now.png)  
-light: top bar Check prices now
-
-![light: top bar Sort](shots/008-light-top-bar-sort.png)  
-light: top bar Sort
-
-![light: settings](shots/009-light-settings.png)  
-light: settings
-
-![Settings > Plenty Connect](shots/010-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen
-
-![Settings > Plenty Connect > Scan the QR code](shots/011-settings-plenty-connect-scan-the-qr-code.png)  
-Settings > Plenty Connect > Scan the QR code
-
-- Settings > Plenty Connect > Scan the QR code: opened a dialog
-
-![Settings > Plenty Connect > About Scan the QR code](shots/012-settings-plenty-connect-about-scan-the-qr-code.png)  
-Settings > Plenty Connect > About Scan the QR code
-
-- Settings > Plenty Connect > About Scan the QR code: opened a dialog
-
-![Settings > Plenty Connect > Paste a join link](shots/013-settings-plenty-connect-paste-a-join-link.png)  
-Settings > Plenty Connect > Paste a join link
-
-- Settings > Plenty Connect > Paste a join link: opened a dialog
-
-![Settings > Other ways to sync](shots/014-settings-other-ways-to-sync.png)  
-Settings > Other ways to sync
-
-- Settings > Other ways to sync: opened a new screen
-
-![Settings > Other ways to sync > Sync with your other phone, Off](shots/015-settings-other-ways-to-sync-sync-with-your-other-phone-off.png)  
-Settings > Other ways to sync > Sync with your other phone, Off
-
-- Settings > Other ways to sync > Sync with your other phone, Off: opened a new screen
-
-![Settings > Other ways to sync > About Sync with your other phone](shots/016-settings-other-ways-to-sync-about-sync-with-your-other-phone.png)  
-Settings > Other ways to sync > About Sync with your other phone
-
-- Settings > Other ways to sync > About Sync with your other phone: opened a dialog
-
-![Settings > Other ways to sync > Sync through a folder, Off](shots/017-settings-other-ways-to-sync-sync-through-a-folder-off.png)  
-Settings > Other ways to sync > Sync through a folder, Off
-
-- Settings > Other ways to sync > Sync through a folder, Off: opened a new screen
-
-![Settings > Other ways to sync > About Sync through a folder](shots/018-settings-other-ways-to-sync-about-sync-through-a-folder.png)  
-Settings > Other ways to sync > About Sync through a folder
-
-- Settings > Other ways to sync > About Sync through a folder: opened a dialog
-
-![Settings > Your data](shots/019-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen
-
-- Settings > Your data > Check prices now: **nothing happened**
-
-![Settings > Your data > Sort](shots/020-settings-your-data-sort.png)  
-Settings > Your data > Sort
-
-- Settings > Your data > Sort: opened a dialog
-
-- Settings > Your data > Bought: changed something on the page
-
-![Settings > Your data > Bought (changed)](shots/021-settings-your-data-bought-changed.png)  
-Settings > Your data > Bought (changed)
-
-- Settings > Your data > Stopped: changed something on the page
-
-![Settings > Your data > Stopped (changed)](shots/022-settings-your-data-stopped-changed.png)  
-Settings > Your data > Stopped (changed)
-
-![Settings > Your data > Watching, tab 1 of 3](shots/023-settings-your-data-watching-tab-1-of-3.png)  
-Settings > Your data > Watching, tab 1 of 3
-
-- Settings > Your data > Watching, tab 1 of 3: opened a new screen
-
-
-## dark (true black)
-
-
-![dark (true black): first open 1](shots/024-dark-true-black-first-open-1.png)  
-dark (true black): first open 1
-
-![dark (true black): first open 2](shots/025-dark-true-black-first-open-2.png)  
-dark (true black): first open 2
-
-![dark (true black): first open 3](shots/026-dark-true-black-first-open-3.png)  
-dark (true black): first open 3
-
-![dark (true black): first open 4](shots/027-dark-true-black-first-open-4.png)  
-dark (true black): first open 4
-
-- test data from tools/screens_seed.sh: added
-
-![dark (true black): main screen](shots/028-dark-true-black-main-screen.png)  
-dark (true black): main screen
-
-![dark (true black): tab All](shots/029-dark-true-black-tab-all.png)  
-dark (true black): tab All
-
-![dark (true black): top bar Check prices now](shots/030-dark-true-black-top-bar-check-prices-now.png)  
-dark (true black): top bar Check prices now
-
-![dark (true black): top bar Sort](shots/031-dark-true-black-top-bar-sort.png)  
-dark (true black): top bar Sort
-
-![dark (true black): settings](shots/032-dark-true-black-settings.png)  
-dark (true black): settings
-
-![Settings > Plenty Connect](shots/033-settings-plenty-connect.png)  
-Settings > Plenty Connect
-
-- Settings > Plenty Connect: opened a new screen
-
-![Settings > Other ways to sync](shots/034-settings-other-ways-to-sync.png)  
-Settings > Other ways to sync
-
-- Settings > Other ways to sync: opened a new screen
-
-![Settings > Your data](shots/035-settings-your-data.png)  
-Settings > Your data
-
-- Settings > Your data: opened a new screen
-
-
-## The icon on the home screen
-
-
-![app drawer](shots/036-app-drawer.png)  
-app drawer
+None.
+
+## sideways
+
+- `001.png` sideways: main screen
+- `002.png` sideways: Settings
+- `003.png` sideways: Settings › Plenty Connect
+  - Plenty Connect: opened Plenty Connect
+  - Scan the QR code: opened another app or Android's own screen
+- `004.png` sideways: Settings › Plenty Connect › Paste a join link (over the page)
+  - Paste a join link: opened a dialog
+- `005.png` sideways: Settings › Other ways to sync
+  - Other ways to sync: opened Other ways to sync
+- `006.png` sideways: Settings › Other ways to sync › Sync with another device, Off
+  - Sync with another device, Off: opened Sync with another device
+- `007.png` sideways: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+  - Pair a device: opened Pair a device
+- `008.png` sideways: Settings › Other ways to sync › Sync through a folder, Off
+  - Sync through a folder, Off: opened Sync through a folder
+  - Choose folder, None: opened another app or Android's own screen
+- `009.png` sideways: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+  - Lock the sync files, With the backup password: opened a dialog
+- `010.png` sideways: Settings › Your data
+  - Your data: opened Your data
+  - Choose what to export: opened another app or Android's own screen
+  - Choose what to import: opened another app or Android's own screen
+- `011.png` sideways: Settings › Your data › Transfer between devices
+  - Transfer between devices: opened Move your data
+  - Save to a folder: opened another app or Android's own screen
+  - Share: opened another app or Android's own screen
+- `012.png` sideways: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+  - Send to a device nearby: opened a dialog
+  - From a file: opened another app or Android's own screen
+  - Scan another device's code: opened another app or Android's own screen
+  - Save prices as a spreadsheet: opened another app or Android's own screen
+- `013.png` sideways: Settings › Your data › What's stored (over the page)
+  - What's stored: opened a dialog
+- `014.png` sideways: Settings › Backups
+  - Backups: opened Backups
+  - Backup folder, Not chosen: opened another app or Android's own screen
+- `015.png` sideways: Settings › Backups › Password for backups (switched)
+  - Password for backups: switched on, then back
+- `016.png` sideways: Settings › Backups › Cancel (over the page)
+  - Cancel: changed the page
+  - Back up now, 5 minutes ago: opened another app or Android's own screen
+- `017.png` sideways: Settings › Recycle bin
+  - Recycle bin: opened Recycle bin
+- `018.png` sideways: Settings › Recycle bin › Use the recycle bin (switched)
+  - Use the recycle bin: switched on, then back
+- `019.png` sideways: Settings › Watching
+  - Watching: opened Watching
+- `020.png` sideways: Settings › Watching › Check prices now (over the page)
+  - Check prices now: changed the page
+- `021.png` sideways: Settings › Watching › Sort (over the page)
+  - Sort: opened a dialog
+- `022.png` sideways: Settings › Watching › All (switched)
+  - All: switched on, then back
+- `023.png` sideways: Settings › Watching › Dropped (switched)
+  - Dropped: switched on, then back
+- `024.png` sideways: Settings › Watching › On sale (switched)
+  - On sale: switched on, then back
+- `025.png` sideways: Settings › Watching › Went up (switched)
+  - Went up: switched on, then back
+- `026.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday
+  - Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday: opened Coffee machine
+- `027.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Edit
+  - Edit: opened Edit
+- `028.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › More (over the page)
+  - More: opened a dialog
+- `029.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 30 days (switched)
+  - 30 days: switched (no change shown), then back
+- `030.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 3 months (switched)
+  - 3 months: switched on, then back
+- `031.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
+  - All: switched on, then back
+- `032.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 2:45 am (over the page)
+  - Harvey Norman. AUD $649. The page is gone. Checked today, 2:45 am: opened a dialog
+- `033.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 2:45 am (over the page)
+  - The Good Guys. AUD $699. The page is gone. Checked today, 2:45 am: opened a dialog
+- `034.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
+  - Add a shop: opened Edit
+- `035.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
+  - It drops to my price: switched on, then back
+- `036.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Cancel (over the page)
+  - Cancel: changed the page
+- `037.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It goes on sale (switched)
+  - It goes on sale: switched on, then back
+- `038.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Any price changes (switched)
+  - Any price changes: switched on, then back
+- `039.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's the lowest yet (switched)
+  - It's the lowest yet: switched on, then back
+- `040.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's back in stock (switched)
+  - It's back in stock: switched on, then back
+- `041.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › I bought it (over the page)
+  - I bought it: opened a dialog
+- `042.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Stop watching
+  - Stop watching: opened Watching
+  - (came back to , not Coffee machine)
+  - (came back to , not Watching)
+  - (came back to , not Settings)
