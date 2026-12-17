@@ -25,21 +25,38 @@ pub fn stamp(phone: &dyn Phone) -> String {
         .unwrap_or_else(|_| "0000-00-00-0000".into())
 }
 
-/// The app's own file: everything being watched and the archive, with every price.
+/// How long a thing waits in the bin.
+const BIN_MS: i64 = 30 * 86_400_000;
+
+/// The app's own file: everything being watched and the archive, with every price, and the bin as `bin`
+/// (`{"at": when it was binned, "thing": …}` each), which 0.1.0 passes over.
 pub fn export(k: &Kept, phone: &dyn Phone) -> (String, Vec<u8>) {
-    let v = file::file_json(&k.things(phone.now()));
+    let now = phone.now();
+    let mut v = file::file_json(&k.things(now));
+    let bin: Vec<Value> = k
+        .binned(now)
+        .iter()
+        .map(|(t, at)| json!({"at": at, "thing": t.data()}))
+        .collect();
+    if let (Value::Object(o), false) = (&mut v, bin.is_empty()) {
+        o.insert("bin".into(), Value::Array(bin));
+    }
     let text = serde_json::to_string_pretty(&v).unwrap_or_default();
     (file::file_name(&stamp(phone), "json"), text.into_bytes())
 }
 
 /// Restore: adds what's in a Price Tracker file; a thing already here gets the file's price history; nothing is
-/// written over. Returns what to say.
+/// written over, and a thing waiting in this phone's bin stays there. The file's bin goes back in the bin with the
+/// time each was binned (not a thing that's here already, nor one that has waited 30 days). Returns what to say.
 pub fn restore(k: &mut Kept, phone: &dyn Phone, bytes: &[u8]) -> Result<String, String> {
     let now = phone.now();
     let text = String::from_utf8_lossy(bytes);
     let things = file::parse(&text, now).ok_or_else(|| w("pt_not_backup"))?;
     let mut added = 0;
     for t in things {
+        if k.in_bin(&t.id) {
+            continue;
+        }
         match file::restore(&t, k.thing(&t.id, now).as_ref()) {
             Restore::Add(x) => {
                 k.put(&x, now).map_err(|p| p.0)?;
@@ -50,6 +67,21 @@ pub fn restore(k: &mut Kept, phone: &dyn Phone, bytes: &[u8]) -> Result<String, 
             }
             Restore::Skip => {}
         }
+    }
+    let bin = serde_json::from_str::<Value>(text.trim_start_matches('\u{feff}'))
+        .ok()
+        .and_then(|v| v.get("bin").and_then(Value::as_array).cloned())
+        .unwrap_or_default();
+    for b in bin.iter().take(file::MAX_THINGS) {
+        let at = b.get("at").and_then(Value::as_i64).unwrap_or(0);
+        let Some(data) = b.get("thing").filter(|t| t.is_object()) else {
+            continue;
+        };
+        let t = pricetracker::model::Thing::from_json(data, now);
+        if at <= 0 || now - at >= BIN_MS || matches!(file::restore(&t, None), Restore::Skip) {
+            continue;
+        }
+        k.into_bin(&t, at, now).map_err(|p| p.0)?;
     }
     Ok(file::added_words(added))
 }
@@ -287,6 +319,53 @@ mod tests {
         assert!(csv_name.ends_with(".csv"));
         let text = String::from_utf8(csv_bytes).unwrap();
         assert!(text.starts_with("Thing,Shop,Date,Price,Currency,Link\r\n'=Kettle,Big W,2026-12-17 09:00,79.95,,https://www.bigw.com.au/k\r\n"), "{text}");
+    }
+
+    #[test]
+    fn the_bin_goes_in_the_backup_and_comes_back_to_the_bin() {
+        let dir = tempfile::tempdir().unwrap();
+        let mut k = Kept::open(dir.path()).unwrap();
+        let now = 1_797_458_400_000;
+        let phone = FakePhone::new(dir.path(), now);
+        let make = |name: &str| {
+            let mut t = Thing::new(1, Alerts::default());
+            t.name = name.into();
+            t.links.push(Link::new("https://www.bigw.com.au/k"));
+            t
+        };
+        let kept = make("Kettle");
+        let gone = make("Toaster");
+        let old = make("Fan");
+        for t in [&kept, &gone, &old] {
+            k.put(t, 1).unwrap();
+        }
+        // a backup made while the toaster was still watched
+        let (_, before) = export(&k, &phone);
+        k.bin(&gone.id, now - 1000).unwrap();
+        // one that has waited 30 days doesn't come back
+        k.bin(&old.id, now - BIN_MS).unwrap();
+        let (_, bytes) = export(&k, &phone);
+        let other = tempfile::tempdir().unwrap();
+        let mut k2 = Kept::open(other.path()).unwrap();
+        assert_eq!(restore(&mut k2, &phone, &bytes).unwrap(), "Added 1 thing");
+        let things = k2.things(now);
+        assert_eq!(things.len(), 1, "the live one is live");
+        assert_eq!(things[0].id, kept.id);
+        let bin = k2.binned(now);
+        assert_eq!(bin.len(), 1, "the binned one is back in the bin");
+        assert_eq!(bin[0].0.id, gone.id);
+        assert_eq!(bin[0].1, now - 1000, "with the same time");
+        // again: nothing new
+        assert_eq!(restore(&mut k2, &phone, &bytes).unwrap(), "Added 0 things");
+        assert_eq!(k2.binned(now).len(), 1);
+        // a backup holding it live doesn't bring it back while it waits in the bin
+        restore(&mut k2, &phone, &before).unwrap();
+        assert_eq!(k2.things(now).len(), 2, "the kettle and the fan");
+        assert!(k2.in_bin(&gone.id));
+        assert!(k2.thing(&gone.id, now).is_none());
+        // and it comes back from the bin
+        k2.bring_back(&gone.id, now).unwrap();
+        assert_eq!(k2.things(now).len(), 3);
     }
 
     #[test]
