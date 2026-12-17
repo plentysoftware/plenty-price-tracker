@@ -1,133 +1,133 @@
 # screens-tablet: success
 
-- commit: bd41a0d5cdeb3338b2924e963517002b80964418
+- commit: 159a197666187e1f475073b2070059487f6893fa
 - ref: main
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49176168978
-- time: 2026-12-14T05:01:52Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/49959887177
+- time: 2026-12-17T02:53:15Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-- Settings > Price checks > At about, 7:00 am: opened a dialog
-- Settings > Price checks > About At about: opened a dialog
-- Settings > Price checks > Only on Wi-Fi: changed something on the page
-- Settings > Price checks > About Only on Wi-Fi: opened a dialog
-- Settings > Shops: opened a new screen
-- Settings > Shops > About Harvey Norman: opened a dialog
-- Settings > Shops > About JB Hi-Fi: opened a dialog
-- Settings > Shops > About The Good Guys: opened a dialog
-- Settings > Notifications: opened a new screen
-- Settings > Notifications > It goes on sale: changed something on the page
-- Settings > Notifications > About It goes on sale: opened a dialog
-- Settings > Notifications > Any price changes: changed something on the page
-- Settings > Notifications > About Any price changes: opened a dialog
-- Settings > Notifications > It's the lowest yet: changed something on the page
-- Settings > Notifications > About It's the lowest yet: opened a dialog
-- Settings > Notifications > It's back in stock: changed something on the page
-- Settings > Notifications > About It's back in stock: opened a dialog
-- Settings > Notifications > All in one notification: changed something on the page
-- Settings > Notifications > About All in one notification: opened a dialog
-- Settings > Notifications > Quiet time: changed something on the page
-- Settings > Notifications > About Quiet time: opened a dialog
-- Settings > Notifications > From, 9:00 pm: opened a dialog
-- Settings > Notifications > Until, 7:00 am: opened a dialog
-- Settings > Notifications > When a price can't be read: changed something on the page
-- Settings > Notifications > About When a price can't be read: opened a dialog
-- Settings > Notifications > Notification settings: **nothing happened**
-- Settings > Notifications > About Notification settings: **nothing happened**
-- Settings > Permissions: opened a new screen
-- Settings > Permissions > Notifications, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Notifications: opened a dialog
-- Settings > Permissions > Camera, Allowed: opened another app (com.android.settings)
-- Settings > Permissions > About Camera: opened a dialog
-- Settings > Permissions > App permissions: opened another app (com.android.settings)
-- Settings > Permissions > About App permissions: opened a dialog
-- Settings > Make it yours: opened a new screen
-- Settings > Make it yours > Light or dark, Follow phone: opened a dialog
-- Settings > Make it yours > About Light or dark: opened a dialog
-- Settings > Make it yours > Style, Plenty: opened a dialog
-- Settings > Make it yours > About Style: opened a dialog
-- Settings > Make it yours > True black in dark mode: changed something on the page
-- Settings > Make it yours > About True black in dark mode: opened a dialog
-- Settings > Make it yours > Use the Plenty Apps colours: changed something on the page
-- Settings > Make it yours > About Use the Plenty Apps colours: opened a dialog
-- Settings > Make it yours > Accent colour, Yellow #FFC93C: opened a dialog
-- Settings > Make it yours > About Accent colour: opened a dialog
-- Settings > Make it yours > Theme colour, Teal #0A6661: opened a dialog
-- Settings > Make it yours > About Theme colour: opened a dialog
-- Settings > Make it yours > Corners, Round: opened a dialog
-- Settings > Make it yours > About Corners: opened a dialog
-- Settings > Make it yours > Spacing, Normal: opened another app (com.android.chrome)
-- Settings > Make it yours > About Spacing: **nothing happened**
-- Settings > Make it yours > Names under the tabs, Always: **nothing happened**
-- Settings > Make it yours > About Names under the tabs: opened a dialog
-- Settings > Accessibility: opened a new screen
-- Settings > Accessibility > Bold text: changed something on the page
-- Settings > Accessibility > About Bold text: opened a dialog
-- Settings > Accessibility > High contrast: changed something on the page
-- Settings > Accessibility > About High contrast: opened a dialog
-- Settings > Accessibility > Easier reading spacing: changed something on the page
-- Settings > Accessibility > About Easier reading spacing: opened a dialog
-- Settings > Accessibility > Show ticks on switches: changed something on the page
-- Settings > Accessibility > About Show ticks on switches: opened a dialog
-- Settings > Accessibility > Bigger buttons: changed something on the page
-- Settings > Accessibility > About Bigger buttons: opened a dialog
-- Settings > Accessibility > No swiping: changed something on the page
-- Settings > Accessibility > About No swiping: opened a dialog
-- Settings > Accessibility > Less motion: changed something on the page
-- Settings > Accessibility > About Less motion: opened a dialog
-- Settings > Accessibility > Messages stay longer: changed something on the page
-- Settings > Accessibility > About Messages stay longer: opened a dialog
-- Settings > Accessibility > Phone's accessibility settings: opened another app (com.android.settings)
-- Settings > Language and region: opened a new screen
-- Settings > Language and region > Language, English: opened a dialog
-- Settings > Language and region > About Language: opened a dialog
-- Settings > Language and region > Region, As the phone: United States: opened a dialog
-- Settings > Language and region > About Region: opened a dialog
-- Settings > Language and region > Format: opened a new screen
-- Settings > Format: opened a new screen
-- Settings > Format > Units, Region default: Imperial: opened a dialog
-- Settings > Format > About Units: opened a dialog
-- Settings > Format > Temperature, Region default: Fahrenheit (°F): opened a dialog
-- Settings > Format > About Temperature: opened a dialog
-- Settings > Format > Currency, Region default: US Dollar (USD): opened a dialog
-- Settings > Format > About Currency: opened a dialog
-- Settings > Format > Date format, Region default: 12/14/2026: opened a dialog
-- Settings > Format > About Date format: opened a dialog
-- Settings > Format > Time format, Region default: 12-hour: opened a dialog
-- Settings > Format > About Time format: opened a dialog
-- Settings > Format > First day of the week, Region default: Sunday: opened a dialog
-- Settings > Format > About First day of the week: opened a dialog
-- Settings > Watching, tab 1 of 3: opened a new screen
-- Settings > Watching, tab 1 of 3 > Check prices now: changed something on the page
-- Settings > Watching, tab 1 of 3 > Sort: opened a dialog
-- Settings > Watching, tab 1 of 3 > Dropped: opened a new screen
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :shell:preBuild UP-TO-DATE
+> Task :shell:preDebugBuild UP-TO-DATE
+> Task :shell:processDebugNavigationResources
+> Task :app:processDebugNavigationResources
+> Task :shell:generateDebugResources
+> Task :shell:packageDebugResources
+> Task :app:javaPreCompileDebug
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :shell:generateDebugAssets UP-TO-DATE
+> Task :shell:javaPreCompileDebug
+> Task :shell:mergeDebugAssets
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :shell:parseDebugLocalResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugGlobalSynthetics
+> Task :app:generateDebugRFile
+> Task :shell:generateDebugRFile
+> Task :app:checkDebugDuplicateClasses
+> Task :shell:compileDebugKotlin NO-SOURCE
 
-## dark (true black)
+> Task :shell:compileDebugJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
 
-- test data from tools/screens_seed.sh: added
-- dark (true black): main screen: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-- dark (true black): main screen: opened Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. ▼ AUD $50 yesterday
-- dark (true black): tab Watching, tab 1 of 3: opened Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-- dark (true black): tab Archive, tab 2 of 3: opened Air fryer. Harvey Norman · 11/19/2026. Paid $139, saved $60
-- Settings > Plenty Connect: opened a new screen
-- Settings > Other ways to sync: opened a new screen
-- Settings > Your data: opened a new screen
-- Settings > Backups: opened a new screen
-- Settings > Recycle bin: opened a new screen
-- Settings > Price checks: opened a new screen
-- Settings > Shops: opened a new screen
-- Settings > Notifications: opened a new screen
-- Settings > Permissions: opened a new screen
-- Settings > Make it yours: opened a new screen
-- Settings > Accessibility: opened a new screen
-- Settings > Language and region: opened a new screen
-- Settings > Format: opened a new screen
-- Settings > Watching, tab 1 of 3: opened a new screen
+> Task :shell:compressDebugJavaRes NO-SOURCE
+> Task :app:desugarDebugFileDependencies
+> Task :shell:bundleLibCompileToJarDebug
+> Task :app:compileDebugKotlin NO-SOURCE
+> Task :app:compileDebugJavaWithJavac
+> Task :app:compressDebugJavaRes NO-SOURCE
+> Task :shell:writeDebugAarMetadata
+> Task :shell:bundleLibRuntimeToDirDebug
+> Task :app:mergeDebugJavaResource
+> Task :app:checkDebugAarMetadata
+> Task :app:mapDebugSourceSetPaths
+> Task :app:compileDebugNavigationResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :shell:extractDeepLinksDebug
+> Task :app:mergeDebugResources
+> Task :shell:mapDebugSourceSetPaths
+> Task :shell:compileDebugLibraryResources
 
-## The icon on the home screen
+> Task :shell:processDebugManifest
+/home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:88:9-89:96 Warning:
+	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:88 to replace other declarations but no other declaration present
 
-4 problems
+> Task :app:mergeDebugJniLibFolders
+
+> Task :app:processDebugMainManifest
+/home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/main/AndroidManifest.xml:20:37-70 Warning:
+	android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
+The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
+/home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/debug/AndroidManifest.xml Warning:
+	uses-permission#android.permission.USE_FINGERPRINT was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
+/home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/debug/AndroidManifest.xml Warning:
+	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
+
+> Task :app:mergeLibDexDebug
+> Task :app:mergeExtDexDebug
+> Task :app:processDebugManifest
+> Task :shell:mergeDebugJniLibFolders
+> Task :shell:mergeDebugNativeLibs NO-SOURCE
+> Task :app:processDebugManifestForPackage
+> Task :shell:copyDebugJniLibsProjectOnly
+> Task :app:processDebugResources
+> Task :app:validateSigningDebug
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :shell:checkDebugAarMetadata
+> Task :shell:stripDebugDebugSymbols NO-SOURCE
+> Task :shell:copyDebugJniLibsProjectAndLocalJars
+> Task :app:mergeDebugNativeLibs
+> Task :shell:extractDebugAnnotations
+> Task :shell:extractDeepLinksForAarDebug
+> Task :shell:mergeDebugGeneratedProguardFiles
+> Task :shell:mergeDebugConsumerProguardFiles
+> Task :shell:prepareDebugArtProfile
+> Task :shell:prepareLintJarForPublish
+> Task :shell:mergeDebugJavaResource
+> Task :shell:syncDebugLibJars
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libplenty_price_tracker.so. Run with --info option to learn more.
+
+> Task :shell:bundleDebugAar
+> Task :shell:assembleDebug
+
+> Task :app:packageDebug
+There are no .so files available to package in the APK for armeabi-v7a.
+There are no .so files available to package in the APK for arm64-v8a.
+
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797474885999.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 53s
+63 actionable tasks: 63 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
+screenshots allowed: 0
+sample things: 0
+screenshots allowed: 0
+61 screenshots, 0 problems: out/report.md
 ```
