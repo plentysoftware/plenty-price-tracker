@@ -34,6 +34,7 @@ pub use ui::*;
 plenty_ui::slint_glue!(TrackerWindow, app_icon);
 plenty_ui::colour_glue!(TrackerWindow, 11);
 plenty_ui::lock_glue!(TrackerWindow);
+plenty_ui::join_glue!(TrackerWindow);
 
 #[cfg(target_os = "android")]
 mod android;
@@ -234,6 +235,24 @@ pub trait AppPhone: Phone {
     fn app_label(&self, _package: &str) -> Option<String> {
         None
     }
+    /// Plenty Core's join flow's phone side (the shell's `ShellJoin`, with Price Tracker's own join).
+    fn join_host(&self) -> Option<Rc<dyn plenty_ui::join_start::Host>> {
+        None
+    }
+    /// Send feedback's details: (Android's version, its API level, the phone's maker and model).
+    fn about_phone(&self) -> (String, i32, String) {
+        ("?".into(), 0, String::new())
+    }
+    /// The privacy round's settings applied; a proxy's problem.
+    fn privacy_apply(&self, _shared: &Shared) -> Option<String> {
+        None
+    }
+    /// What Privacy and security and About show of the privacy round.
+    fn privacy(&self, _now: i64) -> plenty_ui::privacy::Privacy {
+        plenty_ui::privacy::Privacy::default()
+    }
+    /// What this app sent's Clear this list.
+    fn clear_sent(&self) {}
     /// Another Plenty app here that's joined to Plenty Connect (its package and how it's joined), looked up away from
     /// the screen.
     fn joined_here(&self, then: JoinedHere) {
@@ -390,6 +409,8 @@ pub fn run(win: &TrackerWindow, phone: Rc<dyn AppPhone>) {
         g.state.country = phone.country();
         Shared::from_prefs(&g.state.shared)
     };
+    // the privacy round at the start (Plenty Core 0.33.0)
+    let _ = phone.privacy_apply(&shared);
     let st: St = Rc::new(RefCell::new(Ui {
         k,
         nav: Nav::default(),
@@ -461,14 +482,7 @@ pub fn run(win: &TrackerWindow, phone: Rc<dyn AppPhone>) {
     }
     // your other devices and the folder: the next round at the next whole interval
     othersync::schedule(phone.as_ref());
-    // another Plenty app here already joined: Plenty Connect's page offers the same household
-    if !phone.client().is_some_and(|c| c.is_joined()) {
-        phone.joined_here(Box::new(|found| {
-            more::set_welcome(found);
-            // first open asks "Use Plenty Connect?" instead
-            later(|win, st, phone| screens::offer_connect(win, st, phone));
-        }));
-    }
+    // another Plenty app here already joined: Plenty Core's Join Plenty Connect asks "Use Plenty Connect?" itself
     if let Ok(mut s) = st.try_borrow_mut() {
         screens::refresh(win, &mut s, phone.as_ref());
         screens::arrived(win, &mut s, phone.as_ref());

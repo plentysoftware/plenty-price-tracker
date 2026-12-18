@@ -42,8 +42,6 @@ struct Here {
 /// What a scanned code is for.
 #[derive(Clone, Copy)]
 enum Scan {
-    /// A Plenty Connect join code.
-    Join,
     /// Another device's pairing code.
     Pair,
     /// Another device's Transfer between devices code (Send to a device nearby).
@@ -339,11 +337,6 @@ pub(crate) fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id:
     true
 }
 
-/// Plenty Connect's Scan a code: the camera (asked for first, if need be), then the join dialog with the code in it.
-pub(crate) fn scan_to_join(phone: &dyn AppPhone) {
-    with_camera(phone, Scan::Join);
-}
-
 /// Transfer between devices › Scan another device's code.
 pub(crate) fn scan_to_move(phone: &dyn AppPhone) {
     with_camera(phone, Scan::Move);
@@ -374,7 +367,6 @@ pub(crate) fn camera_check(phone: &dyn AppPhone) {
 
 fn scan(phone: &dyn AppPhone, what: Scan) {
     let prompt = w(match what {
-        Scan::Join => "plenty_connect_scan",
         Scan::Pair => "plenty_sync_scan_prompt",
         Scan::Move => "plenty_move_scan",
     });
@@ -383,7 +375,6 @@ fn scan(phone: &dyn AppPhone, what: Scan) {
         Box::new(move |code| {
             let Some(code) = code else { return };
             later(move |win, _st, phone| match what {
-                Scan::Join => crate::more::open_join_with(win, code.trim()),
                 Scan::Pair => pair_scan(win, phone, code),
                 Scan::Move => crate::more::move_code(win, &code),
             });
