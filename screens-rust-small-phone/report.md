@@ -2,215 +2,216 @@
 
 ## Problems
 
-- small-phone: the walk didn't come back to Settings (it ended on another app)
+None.
 
 The app's language: en-AU.
 
 ## small-phone
 
-- `001.png` small-phone: main screen
-- `002.png` small-phone: the Archive tab
+- `001.png` small-phone: Join Plenty Connect
+- `002.png` small-phone: Join Plenty Connect › why the camera
+  - (Android asked for the camera: Don't allow)
+- `003.png` small-phone: Join Plenty Connect, the camera refused or none
+  - Join Plenty Connect: Scan and Paste together; backed out to Plenty Connect
+- `004.png` small-phone: main screen
+- `005.png` small-phone: the Archive tab
   - Archive tab: pictured
-- `003.png` small-phone: the Settings tab
+- `006.png` small-phone: the Settings tab
   - Settings tab: pictured
-- `004.png` small-phone: Settings
-- `005.png` small-phone: Settings › Plenty Connect
+- `007.png` small-phone: Settings
+- `008.png` small-phone: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `006.png` small-phone: Settings › Plenty Connect › Paste a join link (over the page)
-  - Paste a join link: opened a dialog
-- `007.png` small-phone: Settings › Other ways to sync
+- `009.png` small-phone: Settings › Plenty Connect › Join Plenty Connect
+  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
+- `010.png` small-phone: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `008.png` small-phone: Settings › Other ways to sync › Sync with another device, Off
+- `011.png` small-phone: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `009.png` small-phone: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `012.png` small-phone: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `010.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off
+- `013.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off
   - Sync through a folder, Off: opened Sync through a folder
   - Choose folder, None: opened another app or Android's own screen
-- `011.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+- `014.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
   - Lock the sync files, With the backup password: opened a dialog
-- `012.png` small-phone: Settings › Your data
+- `015.png` small-phone: Settings › Your data
   - Your data: opened Your data
   - Choose what to export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `013.png` small-phone: Settings › Your data › Transfer between devices
+- `016.png` small-phone: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-- `014.png` small-phone: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+- `017.png` small-phone: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
-  - Scan another device's code: opened another app or Android's own screen
   - Save prices as a spreadsheet: opened another app or Android's own screen
-- `015.png` small-phone: Settings › Your data › What's stored (over the page)
+- `018.png` small-phone: Settings › Your data › What's stored (over the page)
   - What's stored: opened a dialog
-- `016.png` small-phone: Settings › Backups
+- `019.png` small-phone: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-- `017.png` small-phone: Settings › Backups › Password for backups (switched)
+- `020.png` small-phone: Settings › Backups › Password for backups (switched)
   - Password for backups: switched on, then back
-- `018.png` small-phone: Settings › Backups › Cancel (over the page)
+- `021.png` small-phone: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
-  - Back up now, 8 minutes ago: opened another app or Android's own screen
-- `019.png` small-phone: Settings › Watching
-  - Watching: opened Watching
-- `020.png` small-phone: Settings › Watching › Check prices now (over the page)
-  - Check prices now: changed the page
-- `021.png` small-phone: Settings › Watching › Sort (over the page)
-  - Sort: opened a dialog
-- `022.png` small-phone: Settings › Watching › All (switched)
-  - All: switched on, then back
-- `023.png` small-phone: Settings › Watching › Dropped (switched)
-  - Dropped: switched on, then back
-- `024.png` small-phone: Settings › Watching › On sale (switched)
-  - On sale: switched on, then back
-- `025.png` small-phone: Settings › Watching › Went up (switched)
-  - Went up: switched on, then back
-- `026.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449
-  - Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449: opened Headphones
-- `027.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Edit
-  - Edit: opened Edit
-- `028.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › More (over the page)
-  - More: opened a dialog
-- `029.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `030.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › 3 months (switched)
-  - 3 months: switched on, then back
-- `031.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › All (switched)
-  - All: switched on, then back
-- `032.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › The Good Guys. $399. The page is gone. On sale, was $449. Checked today, 7:57 am (over the page)
-  - The Good Guys. $399. The page is gone. On sale, was $449. Checked today, 7:57 am: opened a dialog
-- `033.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › JB Hi-Fi. $429. The page is gone. Checked today, 7:57 am (over the page)
-  - JB Hi-Fi. $429. The page is gone. Checked today, 7:57 am: opened a dialog
-- `034.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Add a shop
-  - Add a shop: opened Edit
-- `035.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `036.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Cancel (over the page)
-  - Cancel: changed the page
-- `037.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It goes on sale (switched)
+  - Back up now, 10 minutes ago: opened another app or Android's own screen
+  - Recycle bin: did nothing on screen
+- `022.png` small-phone: Settings › Price checks
+  - Price checks: opened Price checks
+- `023.png` small-phone: Settings › Price checks › Check prices, Every 24 hours (over the page)
+  - Check prices, Every 24 hours: opened a dialog
+- `024.png` small-phone: Settings › Price checks › At about, 7:00 am (over the page)
+  - At about, 7:00 am: opened a dialog
+- `025.png` small-phone: Settings › Price checks › Only on Wi-Fi (switched)
+  - Only on Wi-Fi: switched on, then back
+  - Last full check, Checked today, 8:29 pm: did nothing on screen
+- `026.png` small-phone: Settings › Shops
+  - Shops: opened Shops
+- `027.png` small-phone: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
+  - Check this shop, Harvey Norman. Working: switched on, then back
+- `028.png` small-phone: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now (switched)
+  - Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now: switched on, then back
+- `029.png` small-phone: Settings › Shops › Check this shop, The Good Guys. Working (switched)
+  - Check this shop, The Good Guys. Working: switched on, then back
+- `030.png` small-phone: Settings › Notifications
+  - Notifications: opened Notifications
+- `031.png` small-phone: Settings › Notifications › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `038.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Any price changes (switched)
+- `032.png` small-phone: Settings › Notifications › Any price changes (switched)
   - Any price changes: switched on, then back
-- `039.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It's the lowest yet (switched)
+- `033.png` small-phone: Settings › Notifications › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `040.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It's back in stock (switched)
+- `034.png` small-phone: Settings › Notifications › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `041.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › I bought it (over the page)
-  - I bought it: opened a dialog
-- `042.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday
-  - Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday: opened Laptop
-- `043.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Edit
-  - Edit: opened Edit
-- `044.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › More (over the page)
-  - More: opened a dialog
-- `045.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `046.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › 3 months (switched)
-  - 3 months: switched on, then back
-- `047.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › All (switched)
-  - All: switched on, then back
-- `048.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › JB Hi-Fi. $1,299. The page is gone. On sale, was $1,449. Checked today, 7:57 am (over the page)
-  - JB Hi-Fi. $1,299. The page is gone. On sale, was $1,449. Checked today, 7:57 am: opened a dialog
-- `049.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Harvey Norman. $1,349. The page is gone. Checked today, 7:57 am (over the page)
-  - Harvey Norman. $1,349. The page is gone. Checked today, 7:57 am: opened a dialog
-- `050.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › The Good Guys. $1,399. The page is gone. On sale, was $1,499. Checked today, 7:57 am (over the page)
-  - The Good Guys. $1,399. The page is gone. On sale, was $1,499. Checked today, 7:57 am: opened a dialog
-- `051.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Add a shop
-  - Add a shop: opened Edit
-- `052.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It drops to my price. $1,250 (switched)
-  - It drops to my price. $1,250: switched on, then back
-- `053.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Cancel (over the page)
-  - Cancel: changed the page
-- `054.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `055.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Save (over the page)
-  - Save: changed the page
-- `056.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `057.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `058.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `059.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `060.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › I bought it (over the page)
-  - I bought it: opened a dialog
-- `061.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday
-  - Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday: opened Coffee machine
-- `062.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › Edit
-  - Edit: opened Edit
-- `063.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › More (over the page)
-  - More: opened a dialog
-- `064.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `065.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › 3 months (switched)
-  - 3 months: switched on, then back
-- `066.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › All (switched)
-  - All: switched on, then back
-- `067.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › Harvey Norman. $649. The page is gone. Checked today, 7:56 am (over the page)
-  - Harvey Norman. $649. The page is gone. Checked today, 7:56 am: opened a dialog
-- `068.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › The Good Guys. $699. The page is gone. Checked today, 7:56 am (over the page)
-  - The Good Guys. $699. The page is gone. Checked today, 7:56 am: opened a dialog
-- `069.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › Add a shop
-  - Add a shop: opened Edit
-- `070.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `071.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › Cancel (over the page)
-  - Cancel: changed the page
-- `072.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `073.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `074.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `075.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `076.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › I bought it (over the page)
-  - I bought it: opened a dialog
-- `077.png` small-phone: Settings › Watching › Add something to watch
-  - Add something to watch: opened Add something to watch
-- `078.png` small-phone: Settings › Watching › Add something to watch › Paste a link (over the page)
-  - Paste a link: changed the page
-- `079.png` small-phone: Settings › Watching › Add something to watch › Add link (over the page)
-  - Add link: changed the page
-- `080.png` small-phone: Settings › Watching › Add something to watch › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `081.png` small-phone: Settings › Watching › Add something to watch › Cancel (over the page)
-  - Cancel: changed the page
-- `082.png` small-phone: Settings › Watching › Add something to watch › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `083.png` small-phone: Settings › Watching › Add something to watch › Start watching (over the page)
-  - Start watching: changed the page
-- `084.png` small-phone: Settings › Watching › Add something to watch › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `085.png` small-phone: Settings › Watching › Add something to watch › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `086.png` small-phone: Settings › Watching › Add something to watch › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `087.png` small-phone: Settings › Watching › Watching (switched)
-  - Watching: switched (no change shown), then back
-- `088.png` small-phone: Settings › Watching › Archive
-  - Archive: opened Archive
-- `089.png` small-phone: Settings › Watching › Archive › All (switched)
-  - All: switched (no change shown), then back
-- `090.png` small-phone: Settings › Watching › Archive › Bought (switched)
-  - Bought: switched on, then back
-- `091.png` small-phone: Settings › Watching › Archive › Stopped (switched)
-  - Stopped: switched on, then back
-- `092.png` small-phone: Settings › Watching › Archive › Air fryer. Harvey Norman · 23 November. Paid $139, saved $60
-  - Air fryer. Harvey Norman · 23 November. Paid $139, saved $60: opened Air fryer
-- `093.png` small-phone: Settings › Watching › Archive › Vacuum. The Good Guys · 29 October. Last price $499
-  - Vacuum. The Good Guys · 29 October. Last price $499: opened Vacuum
-- `094.png` small-phone: Settings › Watching › Archive › Watching (back to Watching)
-  - Watching: closed Archive, back to Watching
-  - (opened Archive again to carry on)
-- `095.png` small-phone: Settings › Watching › Archive › Archive (switched)
-  - Archive: switched (no change shown), then back
-- `096.png` small-phone: Settings › Watching › Archive › Settings
-  - Settings: opened Settings
-  - (came back to Settings, not Archive)
-  - (came back to Settings, not Watching)
-- `097.png` small-phone: Settings › Archive
-  - Archive: opened Archive
-  - (came back to Watching, not Settings)
+- `035.png` small-phone: Settings › Notifications › All in one notification (switched)
+  - All in one notification: switched on, then back
+- `036.png` small-phone: Settings › Notifications › Quiet time (switched)
+  - Quiet time: switched on, then back
+- `037.png` small-phone: Settings › Notifications › From, 9:00 pm (over the page)
+  - From, 9:00 pm: opened a dialog
+  - Until, 7:00 am: did nothing on screen
+- `038.png` small-phone: Settings › Notifications › When a price can't be read (switched)
+  - When a price can't be read: switched on, then back
+  - Notification settings: opened another app or Android's own screen
+- `039.png` small-phone: Settings › Permissions
+  - Permissions: opened Permissions
+  - Notifications, Allowed: did nothing on screen
+  - Camera, Not allowed: opened another app or Android's own screen
+  - App permissions: opened another app or Android's own screen
+- `040.png` small-phone: Settings › Make it yours
+  - Make it yours: opened Make it yours
+  - Add the Watching widget: opened another app or Android's own screen
+  - Widget style, Match the app: did nothing on screen
+- `041.png` small-phone: Settings › Make it yours › Theme, Follow phone (over the page)
+  - Theme, Follow phone: opened a dialog
+- `042.png` small-phone: Settings › Make it yours › App colour (a list of 10)
+  - App colour: opened a list of 10 choices
+- `043.png` small-phone: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `044.png` small-phone: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `045.png` small-phone: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+- `046.png` small-phone: Settings › Make it yours › Corners, Round (over the page)
+  - Corners, Round: opened a dialog
+- `047.png` small-phone: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+- `048.png` small-phone: Settings › Make it yours › Names under the tabs, Always (over the page)
+  - Names under the tabs, Always: opened a dialog
+- `049.png` small-phone: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `050.png` small-phone: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `051.png` small-phone: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
+- `052.png` small-phone: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched on, then back
+- `053.png` small-phone: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `054.png` small-phone: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `055.png` small-phone: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `056.png` small-phone: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `057.png` small-phone: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `058.png` small-phone: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `059.png` small-phone: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `060.png` small-phone: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `061.png` small-phone: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `062.png` small-phone: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `063.png` small-phone: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: did nothing on screen
+- `064.png` small-phone: Settings › Language and region
+  - Language and region: opened Language and region
+- `065.png` small-phone: Settings › Language and region › Language, English (over the page)
+  - Language, English: opened a dialog
+- `066.png` small-phone: Settings › Language and region › Region, As the phone: Australia (over the page)
+  - Region, As the phone: Australia: opened a dialog
+- `067.png` small-phone: Settings › Language and region › Format
+  - Format: opened Format
+- `068.png` small-phone: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+- `069.png` small-phone: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
+  - Temperature, Region default: Celsius (°C): opened a dialog
+- `070.png` small-phone: Settings › Language and region › Format › Currency, Region default: AUD (over the page)
+  - Currency, Region default: AUD: opened a dialog
+- `071.png` small-phone: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `072.png` small-phone: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `073.png` small-phone: Settings › Language and region › Format › Date format, Region default: 18/12/2026 (over the page)
+  - Date format, Region default: 18/12/2026: opened a dialog
+- `074.png` small-phone: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `075.png` small-phone: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `076.png` small-phone: Settings › Format
+  - Format: opened Format
+- `077.png` small-phone: Settings › Privacy and security
+  - Privacy and security: opened Privacy and security
+- `078.png` small-phone: Settings › Privacy and security › App lock, Off (a list of 16)
+  - App lock, Off: opened a list of 16 choices
+- `079.png` small-phone: Settings › Privacy and security › Hide from screenshots (switched)
+  - Hide from screenshots: switched on, then back
+- `080.png` small-phone: Settings › Privacy and security › Product pictures (switched)
+  - Product pictures: switched on, then back
+- `081.png` small-phone: Settings › Privacy and security › Offline mode (switched)
+  - Offline mode: switched on, then back
+- `082.png` small-phone: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+  - Use a proxy or Tor, Off: opened a dialog
+- `083.png` small-phone: Settings › Privacy and security › What this app sent. Nothing this month
+  - What this app sent. Nothing this month: opened What this app sent
+- `084.png` small-phone: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched (no change shown), then back
+- `085.png` small-phone: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched on, then back
+- `086.png` small-phone: Settings › Help
+  - Help: opened Help
+  - How does Price Tracker read a price?: did nothing on screen
+  - Why does a shop say No price yet?: did nothing on screen
+  - When are prices checked?: did nothing on screen
+  - How do I get told when the price drops?: did nothing on screen
+  - Do my things go to my other phone?: did nothing on screen
+  - Is it really free? What's the catch?: did nothing on screen
+  - Do I need a server or an account?: did nothing on screen
+  - How do I keep my things safe?: did nothing on screen
+  - How do I get updates?: did nothing on screen
+  - More help on the web: opened another app or Android's own screen
+- `087.png` small-phone: Settings › About
+  - About: opened About
+  - App version, 0.22.0: did nothing on screen
+  - Core version, 0.33.0: did nothing on screen
+  - Made by, Plenty Software: opened another app or Android's own screen
+  - What's new: did nothing on screen
+  - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
+  - Privacy: opened another app or Android's own screen
+  - Plenty Software: opened another app or Android's own screen
