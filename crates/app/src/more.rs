@@ -4,7 +4,6 @@
 //! Permissions, the recycle bin, and Your data's export and import.
 
 use std::rc::Rc;
-use std::sync::Mutex;
 
 use plenty_ui::settings::{ids, Page, Row, Value};
 use plenty_ui::shared::{Ctx, Nav, Tapped};
