@@ -2,161 +2,161 @@
 
 ## Problems
 
-- large-text: the walk didn't come back to Settings (it ended on another app)
+None.
 
 The app's language: en-AU.
 
 ## large-text
 
-- `001.png` large-text: main screen
-- `002.png` large-text: the Archive tab
+- `001.png` large-text: Join Plenty Connect
+- `002.png` large-text: Join Plenty Connect › why the camera
+  - (Android asked for the camera: Don't allow)
+- `003.png` large-text: Join Plenty Connect, the camera refused or none
+  - Join Plenty Connect: Scan and Paste together; backed out to Plenty Connect
+- `004.png` large-text: main screen
+- `005.png` large-text: the Archive tab
   - Archive tab: pictured
-- `003.png` large-text: the Settings tab
+- `006.png` large-text: the Settings tab
   - Settings tab: pictured
-- `004.png` large-text: Settings
-- `005.png` large-text: Settings › Plenty Connect
+- `007.png` large-text: Settings
+- `008.png` large-text: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `006.png` large-text: Settings › Plenty Connect › Paste a join link (over the page)
-  - Paste a join link: opened a dialog
-- `007.png` large-text: Settings › Other ways to sync
+- `009.png` large-text: Settings › Plenty Connect › Join Plenty Connect
+  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
+- `010.png` large-text: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `008.png` large-text: Settings › Other ways to sync › Sync with another device, Off
+- `011.png` large-text: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `009.png` large-text: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `012.png` large-text: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `010.png` large-text: Settings › Other ways to sync › Sync through a folder, Off
+- `013.png` large-text: Settings › Other ways to sync › Sync through a folder, Off
   - Sync through a folder, Off: opened Sync through a folder
   - Choose folder, None: opened another app or Android's own screen
-- `011.png` large-text: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+- `014.png` large-text: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
   - Lock the sync files, With the backup password: opened a dialog
-- `012.png` large-text: Settings › Watching
-  - Watching: opened Watching
-- `013.png` large-text: Settings › Watching › Check prices now (over the page)
-  - Check prices now: changed the page
-- `014.png` large-text: Settings › Watching › Sort (over the page)
-  - Sort: opened a dialog
-- `015.png` large-text: Settings › Watching › All (switched)
-  - All: switched on, then back
-- `016.png` large-text: Settings › Watching › Dropped (switched)
-  - Dropped: switched on, then back
-- `017.png` large-text: Settings › Watching › On sale (switched)
-  - On sale: switched on, then back
-- `018.png` large-text: Settings › Watching › Went up (switched)
-  - Went up: switched on, then back
-- `019.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449
-  - Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449: opened Headphones
-- `020.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Edit
-  - Edit: opened Edit
-- `021.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › More (over the page)
-  - More: opened a dialog
-- `022.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `023.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › 3 months (switched)
-  - 3 months: switched on, then back
-- `024.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › All (switched)
-  - All: switched on, then back
-- `025.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › The Good Guys. $399. The page is gone. On sale, was $449. Checked today, 8:26 am (over the page)
-  - The Good Guys. $399. The page is gone. On sale, was $449. Checked today, 8:26 am: opened a dialog
-- `026.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › JB Hi-Fi. $429. The page is gone. Checked today, 8:27 am (over the page)
-  - JB Hi-Fi. $429. The page is gone. Checked today, 8:27 am: opened a dialog
-- `027.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Add a shop
-  - Add a shop: opened Edit
-- `028.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `029.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Cancel (over the page)
-  - Cancel: changed the page
-- `030.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It goes on sale (switched)
-  - It goes on sale: switched (no change shown), then back
-- `031.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `032.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `033.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `034.png` large-text: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › I bought it (over the page)
-  - I bought it: opened a dialog
-- `035.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday
-  - Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday: opened Laptop
-- `036.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Edit
-  - Edit: opened Edit
-- `037.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › More (over the page)
-  - More: opened a dialog
-- `038.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `039.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › 3 months (switched)
-  - 3 months: switched on, then back
-- `040.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › All (switched)
-  - All: switched on, then back
-- `041.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › JB Hi-Fi. $1,299. The page is gone. On sale, was $1,449. Checked today, 8:26 am (over the page)
-  - JB Hi-Fi. $1,299. The page is gone. On sale, was $1,449. Checked today, 8:26 am: opened a dialog
-- `042.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Harvey Norman. $1,349. The page is gone. Checked today, 8:26 am (over the page)
-  - Harvey Norman. $1,349. The page is gone. Checked today, 8:26 am: opened a dialog
-- `043.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › The Good Guys. $1,399. The page is gone. On sale, was $1,499. Checked today, 8:26 am (over the page)
-  - The Good Guys. $1,399. The page is gone. On sale, was $1,499. Checked today, 8:26 am: opened a dialog
-- `044.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Add a shop
-  - Add a shop: opened Edit
-- `045.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It drops to my price. $1,250 (switched)
-  - It drops to my price. $1,250: switched on, then back
-- `046.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Cancel (over the page)
-  - Cancel: changed the page
-- `047.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `048.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Save (over the page)
-  - Save: changed the page
-- `049.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `050.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `051.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `052.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `053.png` large-text: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › I bought it (over the page)
-  - I bought it: opened a dialog
-- `054.png` large-text: Settings › Watching › Add something to watch
-  - Add something to watch: opened Add something to watch
-- `055.png` large-text: Settings › Watching › Add something to watch › Paste a link (over the page)
-  - Paste a link: changed the page
-- `056.png` large-text: Settings › Watching › Add something to watch › Add link (over the page)
-  - Add link: changed the page
-- `057.png` large-text: Settings › Watching › Add something to watch › Start watching (over the page)
-  - Start watching: changed the page
-- `058.png` large-text: Settings › Watching › Add something to watch › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `059.png` large-text: Settings › Watching › Add something to watch › It goes on sale (switched)
-  - It goes on sale: switched (no change shown), then back
-- `060.png` large-text: Settings › Watching › Add something to watch › Cancel (over the page)
-  - Cancel: changed the page
-- `061.png` large-text: Settings › Watching › Add something to watch › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `062.png` large-text: Settings › Watching › Add something to watch › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `063.png` large-text: Settings › Watching › Add something to watch › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `064.png` large-text: Settings › Watching › Watching (switched)
-  - Watching: switched (no change shown), then back
-- `065.png` large-text: Settings › Watching › Archive
-  - Archive: opened Archive
-- `066.png` large-text: Settings › Watching › Archive › All (switched)
-  - All: switched (no change shown), then back
-- `067.png` large-text: Settings › Watching › Archive › Bought (switched)
-  - Bought: switched on, then back
-- `068.png` large-text: Settings › Watching › Archive › Stopped (switched)
-  - Stopped: switched on, then back
-- `069.png` large-text: Settings › Watching › Archive › Air fryer. Harvey Norman · 23 November. Paid $139, saved $60
-  - Air fryer. Harvey Norman · 23 November. Paid $139, saved $60: opened Air fryer
-- `070.png` large-text: Settings › Watching › Archive › Vacuum. The Good Guys · 29 October. Last price $499
-  - Vacuum. The Good Guys · 29 October. Last price $499: opened Vacuum
-- `071.png` large-text: Settings › Watching › Archive › Watching (back to Watching)
-  - Watching: closed Archive, back to Watching
-  - (opened Archive again to carry on)
-- `072.png` large-text: Settings › Watching › Archive › Archive (switched)
-  - Archive: switched (no change shown), then back
-- `073.png` large-text: Settings › Watching › Archive › Settings
-  - Settings: opened Settings
-  - (came back to Settings, not Archive)
-  - (came back to Settings, not Watching)
   - Your data: did nothing on screen
-- `074.png` large-text: Settings › Archive
-  - Archive: opened Archive
-  - (came back to Watching, not Settings)
+- `015.png` large-text: Settings › Backups
+  - Backups: opened Backups
+  - Backup folder, Not chosen: opened another app or Android's own screen
+- `016.png` large-text: Settings › Backups › Password for backups (switched)
+  - Password for backups: switched on, then back
+- `017.png` large-text: Settings › Backups › Cancel (over the page)
+  - Cancel: changed the page
+  - Back up now, 6 minutes ago: opened another app or Android's own screen
+- `018.png` large-text: Settings › Recycle bin
+  - Recycle bin: opened Recycle bin
+- `019.png` large-text: Settings › Recycle bin › Use the recycle bin (switched)
+  - Use the recycle bin: switched on, then back
+  - Price checks: did nothing on screen
+- `020.png` large-text: Settings › Shops
+  - Shops: opened Shops
+- `021.png` large-text: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
+  - Check this shop, Harvey Norman. Working: switched on, then back
+- `022.png` large-text: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now (switched)
+  - Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now: switched on, then back
+- `023.png` large-text: Settings › Shops › Check this shop, The Good Guys. Working (switched)
+  - Check this shop, The Good Guys. Working: switched (no change shown), then back
+  - Notifications: did nothing on screen
+- `024.png` large-text: Settings › Permissions
+  - Permissions: opened Permissions
+  - Notifications, Allowed: did nothing on screen
+  - Camera, Not allowed: opened another app or Android's own screen
+  - App permissions: did nothing on screen
+- `025.png` large-text: Settings › Make it yours
+  - Make it yours: opened Make it yours
+  - Add the Watching widget: opened another app or Android's own screen
+- `026.png` large-text: Settings › Make it yours › Widget style, Match the app (over the page)
+  - Widget style, Match the app: opened a dialog
+- `027.png` large-text: Settings › Make it yours › Theme, Follow phone (over the page)
+  - Theme, Follow phone: opened a dialog
+  - App colour: did nothing on screen
+- `028.png` large-text: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `029.png` large-text: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `030.png` large-text: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+- `031.png` large-text: Settings › Make it yours › Corners, Round (over the page)
+  - Corners, Round: opened a dialog
+- `032.png` large-text: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+  - Names under the tabs, Always: did nothing on screen
+- `033.png` large-text: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `034.png` large-text: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `035.png` large-text: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
+- `036.png` large-text: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched on, then back
+- `037.png` large-text: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `038.png` large-text: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `039.png` large-text: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `040.png` large-text: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `041.png` large-text: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `042.png` large-text: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `043.png` large-text: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `044.png` large-text: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `045.png` large-text: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `046.png` large-text: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `047.png` large-text: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: did nothing on screen
+- `048.png` large-text: Settings › Language and region
+  - Language and region: opened Language and region
+- `049.png` large-text: Settings › Language and region › Language, English (over the page)
+  - Language, English: opened a dialog
+- `050.png` large-text: Settings › Language and region › Region, As the phone: Australia (over the page)
+  - Region, As the phone: Australia: opened a dialog
+- `051.png` large-text: Settings › Language and region › Format
+  - Format: opened Format
+- `052.png` large-text: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+- `053.png` large-text: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
+  - Temperature, Region default: Celsius (°C): opened a dialog
+- `054.png` large-text: Settings › Language and region › Format › Currency, Region default: AUD (over the page)
+  - Currency, Region default: AUD: opened a dialog
+- `055.png` large-text: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `056.png` large-text: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `057.png` large-text: Settings › Language and region › Format › Date format, Region default: 18/12/2026 (over the page)
+  - Date format, Region default: 18/12/2026: opened a dialog
+- `058.png` large-text: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `059.png` large-text: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `060.png` large-text: Settings › Format
+  - Format: opened Format
+  - Privacy and security: did nothing on screen
+- `061.png` large-text: Settings › Help
+  - Help: opened Help
+  - How does Price Tracker read a price?: did nothing on screen
+  - Why does a shop say No price yet?: did nothing on screen
+  - When are prices checked?: did nothing on screen
+  - How do I get told when the price drops?: did nothing on screen
+  - Do my things go to my other phone?: did nothing on screen
+  - Is it really free? What's the catch?: did nothing on screen
+  - Do I need a server or an account?: did nothing on screen
+  - How do I keep my things safe?: did nothing on screen
+  - How do I get updates?: did nothing on screen
+  - More help on the web: opened another app or Android's own screen
+- `062.png` large-text: Settings › About
+  - About: opened About
+  - App version, 0.22.0: did nothing on screen
+  - Core version, 0.33.0: did nothing on screen
+  - Made by, Plenty Software: opened another app or Android's own screen
+  - What's new: did nothing on screen
+  - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
+  - Privacy: opened another app or Android's own screen
+  - Plenty Software: opened another app or Android's own screen
