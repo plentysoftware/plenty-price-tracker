@@ -1,15 +1,18 @@
 # screens-rust-dark: success
 
-- commit: be401f80697004c5892a5a293bcc4cd8a8db2981
+- commit: c9a6078c3867fa6ddccb55680b2eee03a0ae5165
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50375617356
-- time: 2026-12-18T21:02:33Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50397125281
+- time: 2026-12-18T23:02:27Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+BUILD SUCCESSFUL in 39s
+63 actionable tasks: 63 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 screenshots allowed: 0
 sample things: 0
 screenshots allowed: 0
@@ -41,7 +44,7 @@ walk: dark: Settings › Price checks
 walk: dark: Settings › Price checks › Check prices, Every 24 hours
 walk: dark: Settings › Price checks › At about, 7:00 am
 walk: dark: Settings › Price checks › Only on Wi-Fi
-walk: dark: Settings › Price checks › Last full check, Checked today, 8:22 pm
+walk: dark: Settings › Price checks › Last full check, Checked today, 10:24 pm
 walk: dark: Settings › Shops
 walk: dark: Settings › Shops › Check this shop, Harvey Norman. Working
 walk: dark: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now
@@ -89,18 +92,15 @@ walk: dark: Settings › Accessibility › Messages stay longer. Short messages 
 walk: dark: Settings › Accessibility › Messages stay longer
 walk: dark: Settings › Accessibility › Phone's accessibility settings
 walk: dark: Settings › Language and region
-walk: dark: Settings › Language and region › Language, English
-walk: dark: Settings › Language and region › Region, As the phone: Australia
-walk: dark: Settings › Language and region › Format
-walk: dark: Settings › Language and region › Format › Units, Region default: Metric
-walk: dark: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
-walk: dark: Settings › Language and region › Format › Currency, Region default: AUD
-walk: dark: Settings › Language and region › Format › Thousands marks, $1,234.00
-walk: dark: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: dark: Settings › Language and region › Format › Date format, Region default: 18/12/2026
-walk: dark: Settings › Language and region › Format › Time format, Region default: 12-hour
-walk: dark: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: dark: Settings › Format
+walk: dark: Settings › Format › Units, Region default: Metric
+walk: dark: Settings › Format › Temperature, Region default: Celsius (°C)
+walk: dark: Settings › Format › Currency, Region default: AUD
+walk: dark: Settings › Format › Thousands marks, $1,234.00
+walk: dark: Settings › Format › Energy, Region default: Kilojoules (kJ)
+walk: dark: Settings › Format › Date format, Region default: 18/12/2026
+walk: dark: Settings › Format › Time format, Region default: 12-hour
+walk: dark: Settings › Format › First day of the week, Region default: Monday
 walk: dark: Settings › Privacy and security
 walk: dark: Settings › Privacy and security › App lock, Off
 walk: dark: Settings › Privacy and security › Hide from screenshots
@@ -129,5 +129,5 @@ walk: dark: Settings › About › What's new
 walk: dark: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: dark: Settings › About › Privacy
 walk: dark: Settings › Plenty Software
-88 screenshots, 0 problems: out/report.md
+84 screenshots, 0 problems: out/report.md
 ```
