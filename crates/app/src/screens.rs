@@ -211,9 +211,15 @@ pub fn show_list(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
         let key = views::CHIPS.get(chip).copied().unwrap_or("all");
         (
             views::watching(&f, &things, &st.s.query, key, &sort),
-            st.s.checking
-                .clone()
-                .unwrap_or_else(|| views::watching_line(&f, &things)),
+            st.s.checking.clone().unwrap_or_else(|| {
+                let line = views::watching_line(&f, &things);
+                // said where it's seen: alerts can't arrive while notifications are off (nothing said so)
+                if any && !phone.notifications_allowed() {
+                    format!("{line} · {}", w("pt_alerts_off"))
+                } else {
+                    line
+                }
+            }),
             vec![
                 w("pt_all"),
                 w("pt_dropped"),

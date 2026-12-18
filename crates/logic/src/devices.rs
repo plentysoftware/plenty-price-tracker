@@ -80,16 +80,22 @@ impl SyncStore for Things<'_> {
         if collection != COLLECTION {
             return Ok(Vec::new());
         }
+        // What this app sends is honoured here too, as by Plenty Connect (Standard §8.3; it sent everything before)
         let k = self.k();
-        let mut out: Records = k
-            .things(self.now)
-            .into_iter()
-            .filter_map(|t| match t.data() {
-                Value::Object(m) => Some((t.id.clone(), m)),
-                _ => None,
-            })
-            .collect();
-        out.push((SETTINGS.to_string(), settings_record(&k)));
+        let mut out: Records = if k.state.sends("things") {
+            k.things(self.now)
+                .into_iter()
+                .filter_map(|t| match t.data() {
+                    Value::Object(m) => Some((t.id.clone(), m)),
+                    _ => None,
+                })
+                .collect()
+        } else {
+            Vec::new()
+        };
+        if k.state.sends("settings") {
+            out.push((SETTINGS.to_string(), settings_record(&k)));
+        }
         Ok(out)
     }
 
@@ -108,7 +114,15 @@ impl SyncStore for Things<'_> {
         }
         let now = self.now;
         let mut k = self.k();
-        if data.get("kind").and_then(Value::as_str) == Some("settings") {
+        let is_settings = data.get("kind").and_then(Value::as_str) == Some("settings");
+        // a kind this phone doesn't send isn't taken either, as with Plenty Connect
+        if !k
+            .state
+            .sends(if is_settings { "settings" } else { "things" })
+        {
+            return Ok(None);
+        }
+        if is_settings {
             let changed = data.get("changed").and_then(Value::as_i64).unwrap_or(0);
             if changed > k.state.settings_changed {
                 if let Some(s) = data.get("settings") {
@@ -147,6 +161,9 @@ impl SyncStore for Things<'_> {
             return Ok(());
         }
         let mut k = self.k();
+        if !k.state.sends("things") {
+            return Ok(());
+        }
         if k.thing(local, self.now).is_some() {
             k.bin(local, self.now).map_err(|p| p.0)?;
             self.mark();
@@ -232,6 +249,35 @@ mod tests {
         t.links.push(l);
         t.updated = updated;
         t
+    }
+
+    #[test]
+    fn what_this_app_sends_is_honoured_between_devices() {
+        let (ad, bd) = (tempfile::tempdir().unwrap(), tempfile::tempdir().unwrap());
+        let mut a = Kept::open(ad.path()).unwrap();
+        a.put(&thing("Laptop", &[(1, 10_000)], 10), 10).unwrap();
+        a.state.set_sends("settings", false);
+        let a = Mutex::new(a);
+        let all = Things::new(&a, 50).records(COLLECTION).unwrap();
+        assert_eq!(all.len(), 1, "the thing only: settings aren't sent");
+        a.lock().unwrap().state.set_sends("things", false);
+        assert!(Things::new(&a, 50).records(COLLECTION).unwrap().is_empty());
+        // and a kind this phone doesn't send isn't taken in either
+        let mut b = Kept::open(bd.path()).unwrap();
+        b.state.set_sends("things", false);
+        let b = Mutex::new(b);
+        let t = thing("Kettle", &[(1, 5_000)], 10);
+        let data = match t.data() {
+            Value::Object(m) => m,
+            _ => Map::new(),
+        };
+        assert_eq!(
+            Things::new(&b, 50)
+                .write(COLLECTION, Some(t.id.as_str()), &data)
+                .unwrap(),
+            None
+        );
+        assert!(b.lock().unwrap().thing(&t.id, 50).is_none());
     }
 
     #[test]

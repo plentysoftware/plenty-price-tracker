@@ -1040,7 +1040,7 @@ checksum = "925383efa346730478fb4838dbe9137d2a47675ad789c546d150a6e1dd4ab31c"
 
 [[package]]
 name = "pricetracker"
-version = "0.21.0"
+version = "0.22.0"
 dependencies = [
  "plenty-web",
  "serde_json",
@@ -1048,7 +1048,7 @@ dependencies = [
 
 [[package]]
 name = "pricetracker-logic"
-version = "0.21.0"
+version = "0.22.0"
 dependencies = [
  "jiff",
  "plenty-backup",

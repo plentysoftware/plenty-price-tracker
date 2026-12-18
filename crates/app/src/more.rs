@@ -234,6 +234,8 @@ fn tapped(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, s: usize, r: u
             }
         }
         Tapped::Open(url) => phone.open_link(&url),
+        // Transfer between devices' buttons and What's stored (Plenty Core 0.32.0): answered by their words, as before
+        Tapped::Move(m) => action(win, st, phone, m.id()),
         Tapped::Nothing => {}
     }
 }
