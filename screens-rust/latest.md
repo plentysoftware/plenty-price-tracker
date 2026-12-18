@@ -1,15 +1,16 @@
-# screens-rust: success
+# screens-rust: cancelled
 
-- commit: be401f80697004c5892a5a293bcc4cd8a8db2981
+- commit: c9a6078c3867fa6ddccb55680b2eee03a0ae5165
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50375617356
-- time: 2026-12-18T21:24:10Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50397125281
+- time: 2026-12-18T23:03:04Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+BUILD SUCCESSFUL in 39s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 screenshots allowed: 0
@@ -129,5 +130,4 @@ walk: normal: Settings › About › This copy isn't signed with Plenty Software
 walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
 84 screenshots, 0 problems: out/report.md
-walkthrough: done
 ```

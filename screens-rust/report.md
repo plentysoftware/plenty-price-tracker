@@ -111,7 +111,7 @@ The app's language: en-AU.
 - `044.png` normal: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
 - `045.png` normal: Settings › Make it yours › Same colours in every Plenty app (switched)
-  - Same colours in every Plenty app: switched (no change shown), then back
+  - Same colours in every Plenty app: switched on, then back
 - `046.png` normal: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
 - `047.png` normal: Settings › Make it yours › Corners, Round (over the page)
