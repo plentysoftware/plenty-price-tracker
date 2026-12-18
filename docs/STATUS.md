@@ -1,5 +1,43 @@
 # Plenty Price Tracker: status
 
+## 0.22.0 ready (18 Dec 2026, the alignment round): on Plenty Core 0.32.0, not released (the main session releases)
+- **Paused (18 Dec, heat):** 478ef8b: Build 50245871427 green; Household 50245871377 red (the Core walker item above, fixed in Core's `core-0320` for v0.32.0); Screens 50245871321 was queued. Next: when v0.32.0 is out, point the submodule at it and run again.
+- **Version** 0.22.0, VERSION_CODE 11 (APKs 111, 112, 113, above 0.21.0's). Submodule at Core `origin/main` 43bf3ad
+  (0.32.0's content; from 0.31.2). Release note `.github/release-note.md` for Declan's users.
+- **Core 0.32.0 moves:** `Tapped::Move(m) => action(…, m.id())` (the six were already answered, the model for every
+  app); `open_phone` and `open_folder` gone (Core opens those pages; the folder page still comes from
+  `othersync::page`); Slint from `tools/slint.sh` in Build, Release, Screens and Household; licence GPL-3.0-only
+  (already); AppInfo already sends `group` and `install`; Screens and Household given 150 min.
+  `sync_restoring` isn't used: Price Tracker's round isn't Plenty Core's engine, and its records are named by the
+  person (`<person>.t-…`, 0.1.0's TrackerSync), so a reinstall or a new phone takes them straight away.
+- **Alignment findings fixed:** Sync with another device and Sync through a folder honour **What this app sends**
+  (things, settings), both ways, as Plenty Connect does (decision 6 is replaced; test
+  `devices::tests::what_this_app_sends_is_honoured_between_devices`); the old words are the family's ("Bring back a
+  backup", "The newest 7 are kept", in `words/changed.json`).
+- **Phone findings fixed** (click-through 1.2.0 §7): Watching's line says when notifications are off, so alerts can't
+  arrive (finding 3).
+- **Left, and why:**
+  - Join Plenty Connect's QR scan and "use the Plenty Connect on this phone": Core 0.33.0's Join flow, per the brief.
+  - **Household red at 478ef8b (run 50245871377), a Core walker item** (passed to the Core helper; the check is not
+    weakened): Settings is Price Tracker's third bottom tab, so Core 0.32.0's `tools/screens.py` walks the Watching and
+    Archive tab buttons under Settings as if they were Settings rows (report: "Settings › Watching › Add something to
+    watch…", then "Settings › Archive"), and its last Back leaves the app: "the walk didn't come back to Settings (it
+    ended on another app)". Suggested fix in Core: the Settings walk skips the bottom bar's tabs (`tabs()` already
+    finds them, and `walk_tabs` pictures them). Re-run once Core has it.
+  - The Household check's reinstall and leave-and-join-again steps (Core 0.32.0's note): they join through the walk's
+    join link and Join button, which Core 0.33.0's Join flow replaces; written then.
+  - An Update test from 0.1.0 (part 3 §0.3): the takeover is unit-tested (`takeover.rs`); a CI test installing 0.1.0
+    with data and updating in place is still to write (Calculator's is the model).
+  - The Settings tab's title bar shows Back on its root (finding 5): Plenty Core's `SettingsPage` always has Back; a
+    Core item for apps with Settings as a tab.
+  - Two Add buttons, the Add form moving with the keyboard, the missing-price fix being two taps deep, the Edit page's
+    fields, "checked today" with no per-shop summary (findings 1, 2, 4, 6, 8): the rewrite kept 0.1.0's screens; left
+    for Declan's own look on the phone after this round.
+
+### Feature parity (0.22.0)
+The table "Parity with 0.1.0" below still holds (every row Built, iOS held at Declan's word, the Kotlin backup choices
+replaced by the family's); 0.22.0 adds What this app sends honoured by every way of syncing.
+
 ## Alignment round (18 Dec, on `rust`, goes out with 0.22.0)
 
 - Watching at large text: a thing's card is as tall as its words need (its fixed 72 px let the name and lines run over the next card). 404906f: Build 50075070555, Screens 50075070830 green; Household 50075070900 green on its re-run (the first try came up black after first open, an emulator start problem: adb couldn't reach its daemon).
