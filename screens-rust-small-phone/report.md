@@ -2,269 +2,215 @@
 
 ## Problems
 
-None.
+- small-phone: the walk didn't come back to Settings (it ended on another app)
+
+The app's language: en-AU.
 
 ## small-phone
 
 - `001.png` small-phone: main screen
-- `002.png` small-phone: Settings
-- `003.png` small-phone: Settings › Plenty Connect
+- `002.png` small-phone: the Archive tab
+  - Archive tab: pictured
+- `003.png` small-phone: the Settings tab
+  - Settings tab: pictured
+- `004.png` small-phone: Settings
+- `005.png` small-phone: Settings › Plenty Connect
   - Plenty Connect: opened Plenty Connect
-- `004.png` small-phone: Settings › Plenty Connect › Paste a join link (over the page)
+- `006.png` small-phone: Settings › Plenty Connect › Paste a join link (over the page)
   - Paste a join link: opened a dialog
-- `005.png` small-phone: Settings › Other ways to sync
+- `007.png` small-phone: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
-- `006.png` small-phone: Settings › Other ways to sync › Sync with another device, Off
+- `008.png` small-phone: Settings › Other ways to sync › Sync with another device, Off
   - Sync with another device, Off: opened Sync with another device
-- `007.png` small-phone: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+- `009.png` small-phone: Settings › Other ways to sync › Sync with another device, Off › Pair a device
   - Pair a device: opened Pair a device
-- `008.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off
+- `010.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off
   - Sync through a folder, Off: opened Sync through a folder
   - Choose folder, None: opened another app or Android's own screen
-- `009.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+- `011.png` small-phone: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
   - Lock the sync files, With the backup password: opened a dialog
-- `010.png` small-phone: Settings › Your data
+- `012.png` small-phone: Settings › Your data
   - Your data: opened Your data
   - Choose what to export: opened another app or Android's own screen
   - Choose what to import: opened another app or Android's own screen
-- `011.png` small-phone: Settings › Your data › Transfer between devices
+- `013.png` small-phone: Settings › Your data › Transfer between devices
   - Transfer between devices: opened Move your data
   - Save to a folder: opened another app or Android's own screen
   - Share: opened another app or Android's own screen
-- `012.png` small-phone: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+- `014.png` small-phone: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
   - From a file: opened another app or Android's own screen
-  - Scan another device's code: did nothing on screen
+  - Scan another device's code: opened another app or Android's own screen
   - Save prices as a spreadsheet: opened another app or Android's own screen
-- `013.png` small-phone: Settings › Your data › What's stored (over the page)
+- `015.png` small-phone: Settings › Your data › What's stored (over the page)
   - What's stored: opened a dialog
-- `014.png` small-phone: Settings › Backups
+- `016.png` small-phone: Settings › Backups
   - Backups: opened Backups
   - Backup folder, Not chosen: opened another app or Android's own screen
-- `015.png` small-phone: Settings › Backups › Password for backups (switched)
+- `017.png` small-phone: Settings › Backups › Password for backups (switched)
   - Password for backups: switched on, then back
-- `016.png` small-phone: Settings › Backups › Cancel (over the page)
+- `018.png` small-phone: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
-  - Back up now, 7 minutes ago: opened another app or Android's own screen
-- `017.png` small-phone: Settings › Watching
+  - Back up now, 8 minutes ago: opened another app or Android's own screen
+- `019.png` small-phone: Settings › Watching
   - Watching: opened Watching
-- `018.png` small-phone: Settings › Watching › Check prices now (over the page)
+- `020.png` small-phone: Settings › Watching › Check prices now (over the page)
   - Check prices now: changed the page
-- `019.png` small-phone: Settings › Watching › Sort (over the page)
+- `021.png` small-phone: Settings › Watching › Sort (over the page)
   - Sort: opened a dialog
-- `020.png` small-phone: Settings › Watching › All (switched)
+- `022.png` small-phone: Settings › Watching › All (switched)
   - All: switched on, then back
-- `021.png` small-phone: Settings › Watching › Dropped (switched)
+- `023.png` small-phone: Settings › Watching › Dropped (switched)
   - Dropped: switched on, then back
-- `022.png` small-phone: Settings › Watching › On sale (switched)
+- `024.png` small-phone: Settings › Watching › On sale (switched)
   - On sale: switched on, then back
-- `023.png` small-phone: Settings › Watching › Went up (switched)
+- `025.png` small-phone: Settings › Watching › Went up (switched)
   - Went up: switched on, then back
-- `024.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-  - Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449: opened Headphones
-- `025.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › Edit
+- `026.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449
+  - Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449: opened Headphones
+- `027.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Edit
   - Edit: opened Edit
-- `026.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › More (over the page)
+- `028.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › More (over the page)
   - More: opened a dialog
-- `027.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › 30 days (switched)
+- `029.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › 30 days (switched)
   - 30 days: switched (no change shown), then back
-- `028.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › 3 months (switched)
+- `030.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › 3 months (switched)
   - 3 months: switched on, then back
-- `029.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › All (switched)
+- `031.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › All (switched)
   - All: switched on, then back
-- `030.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › The Good Guys. AUD $399. The page is gone. On sale, was AUD $449. Checked today, 2:48 pm (over the page)
-  - The Good Guys. AUD $399. The page is gone. On sale, was AUD $449. Checked today, 2:48 pm: opened a dialog
-- `031.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › JB Hi-Fi. AUD $429. The page is gone. Checked today, 2:49 pm (over the page)
-  - JB Hi-Fi. AUD $429. The page is gone. Checked today, 2:49 pm: opened a dialog
-- `032.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › Add a shop
+- `032.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › The Good Guys. $399. The page is gone. On sale, was $449. Checked today, 7:57 am (over the page)
+  - The Good Guys. $399. The page is gone. On sale, was $449. Checked today, 7:57 am: opened a dialog
+- `033.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › JB Hi-Fi. $429. The page is gone. Checked today, 7:57 am (over the page)
+  - JB Hi-Fi. $429. The page is gone. Checked today, 7:57 am: opened a dialog
+- `034.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Add a shop
   - Add a shop: opened Edit
-- `033.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › It drops to my price (switched)
+- `035.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `034.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › Cancel (over the page)
+- `036.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Cancel (over the page)
   - Cancel: changed the page
-- `035.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › It goes on sale (switched)
+- `037.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `036.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › Any price changes (switched)
+- `038.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Any price changes (switched)
   - Any price changes: switched on, then back
-- `037.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › It's the lowest yet (switched)
+- `039.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `038.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › It's back in stock (switched)
+- `040.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `039.png` small-phone: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › I bought it (over the page)
+- `041.png` small-phone: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › I bought it (over the page)
   - I bought it: opened a dialog
-- `040.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday
-  - Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday: opened Laptop
-- `041.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Edit
+- `042.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday
+  - Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday: opened Laptop
+- `043.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Edit
   - Edit: opened Edit
-- `042.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › More (over the page)
+- `044.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › More (over the page)
   - More: opened a dialog
-- `043.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › 30 days (switched)
+- `045.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › 30 days (switched)
   - 30 days: switched (no change shown), then back
-- `044.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › 3 months (switched)
+- `046.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › 3 months (switched)
   - 3 months: switched on, then back
-- `045.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › All (switched)
+- `047.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › All (switched)
   - All: switched on, then back
-- `046.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › JB Hi-Fi. AUD $1,299. The page is gone. On sale, was AUD $1,449. Checked today, 2:49 pm (over the page)
-  - JB Hi-Fi. AUD $1,299. The page is gone. On sale, was AUD $1,449. Checked today, 2:49 pm: opened a dialog
-- `047.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Harvey Norman. AUD $1,349. The page is gone. Checked today, 2:49 pm (over the page)
-  - Harvey Norman. AUD $1,349. The page is gone. Checked today, 2:49 pm: opened a dialog
-- `048.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › The Good Guys. AUD $1,399. The page is gone. On sale, was AUD $1,499. Checked today, 2:49 pm (over the page)
-  - The Good Guys. AUD $1,399. The page is gone. On sale, was AUD $1,499. Checked today, 2:49 pm: opened a dialog
-- `049.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Add a shop
+- `048.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › JB Hi-Fi. $1,299. The page is gone. On sale, was $1,449. Checked today, 7:57 am (over the page)
+  - JB Hi-Fi. $1,299. The page is gone. On sale, was $1,449. Checked today, 7:57 am: opened a dialog
+- `049.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Harvey Norman. $1,349. The page is gone. Checked today, 7:57 am (over the page)
+  - Harvey Norman. $1,349. The page is gone. Checked today, 7:57 am: opened a dialog
+- `050.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › The Good Guys. $1,399. The page is gone. On sale, was $1,499. Checked today, 7:57 am (over the page)
+  - The Good Guys. $1,399. The page is gone. On sale, was $1,499. Checked today, 7:57 am: opened a dialog
+- `051.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Add a shop
   - Add a shop: opened Edit
-- `050.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It drops to my price. AUD $1,250 (switched)
-  - It drops to my price. AUD $1,250: switched on, then back
-- `051.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Cancel (over the page)
+- `052.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It drops to my price. $1,250 (switched)
+  - It drops to my price. $1,250: switched on, then back
+- `053.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Cancel (over the page)
   - Cancel: changed the page
-- `052.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It drops to my price (switched)
+- `054.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `053.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Save (over the page)
+- `055.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Save (over the page)
   - Save: changed the page
-- `054.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It goes on sale (switched)
+- `056.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `055.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Any price changes (switched)
+- `057.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › Any price changes (switched)
   - Any price changes: switched on, then back
-- `056.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It's the lowest yet (switched)
+- `058.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `057.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It's back in stock (switched)
+- `059.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `058.png` small-phone: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › I bought it (over the page)
+- `060.png` small-phone: Settings › Watching › Laptop. $1,299. JB Hi-Fi · best of 3 shops. Down $50 yesterday › I bought it (over the page)
   - I bought it: opened a dialog
-- `059.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday
-  - Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday: opened Coffee machine
-- `060.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Edit
+- `061.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday
+  - Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday: opened Coffee machine
+- `062.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › Edit
   - Edit: opened Edit
-- `061.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › More (over the page)
+- `063.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › More (over the page)
   - More: opened a dialog
-- `062.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 30 days (switched)
+- `064.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › 30 days (switched)
   - 30 days: switched (no change shown), then back
-- `063.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 3 months (switched)
+- `065.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › 3 months (switched)
   - 3 months: switched on, then back
-- `064.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
+- `066.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › All (switched)
   - All: switched on, then back
-- `065.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 2:49 pm (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 2:49 pm: opened a dialog
-- `066.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 2:49 pm (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 2:49 pm: opened a dialog
-- `067.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
+- `067.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › Harvey Norman. $649. The page is gone. Checked today, 7:56 am (over the page)
+  - Harvey Norman. $649. The page is gone. Checked today, 7:56 am: opened a dialog
+- `068.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › The Good Guys. $699. The page is gone. Checked today, 7:56 am (over the page)
+  - The Good Guys. $699. The page is gone. Checked today, 7:56 am: opened a dialog
+- `069.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › Add a shop
   - Add a shop: opened Edit
-- `068.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
+- `070.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `069.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Cancel (over the page)
+- `071.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › Cancel (over the page)
   - Cancel: changed the page
-- `070.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It goes on sale (switched)
+- `072.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `071.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Any price changes (switched)
+- `073.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › Any price changes (switched)
   - Any price changes: switched on, then back
-- `072.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's the lowest yet (switched)
+- `074.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `073.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's back in stock (switched)
+- `075.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `074.png` small-phone: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › I bought it (over the page)
+- `076.png` small-phone: Settings › Watching › Coffee machine. $649. Harvey Norman · best of 2 shops. Up $30 yesterday › I bought it (over the page)
   - I bought it: opened a dialog
-- `075.png` small-phone: Settings › Watching › Add something to watch
+- `077.png` small-phone: Settings › Watching › Add something to watch
   - Add something to watch: opened Add something to watch
-- `076.png` small-phone: Settings › Watching › Add something to watch › Paste a link (over the page)
+- `078.png` small-phone: Settings › Watching › Add something to watch › Paste a link (over the page)
   - Paste a link: changed the page
-- `077.png` small-phone: Settings › Watching › Add something to watch › Add link (over the page)
+- `079.png` small-phone: Settings › Watching › Add something to watch › Add link (over the page)
   - Add link: changed the page
-- `078.png` small-phone: Settings › Watching › Add something to watch › It drops to my price (switched)
+- `080.png` small-phone: Settings › Watching › Add something to watch › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `079.png` small-phone: Settings › Watching › Add something to watch › Cancel (over the page)
+- `081.png` small-phone: Settings › Watching › Add something to watch › Cancel (over the page)
   - Cancel: changed the page
-- `080.png` small-phone: Settings › Watching › Add something to watch › It goes on sale (switched)
+- `082.png` small-phone: Settings › Watching › Add something to watch › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `081.png` small-phone: Settings › Watching › Add something to watch › Start watching (over the page)
+- `083.png` small-phone: Settings › Watching › Add something to watch › Start watching (over the page)
   - Start watching: changed the page
-- `082.png` small-phone: Settings › Watching › Add something to watch › Any price changes (switched)
+- `084.png` small-phone: Settings › Watching › Add something to watch › Any price changes (switched)
   - Any price changes: switched on, then back
-- `083.png` small-phone: Settings › Watching › Add something to watch › It's the lowest yet (switched)
+- `085.png` small-phone: Settings › Watching › Add something to watch › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `084.png` small-phone: Settings › Watching › Add something to watch › It's back in stock (switched)
+- `086.png` small-phone: Settings › Watching › Add something to watch › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `085.png` small-phone: Settings › Watching › Watching (switched)
+- `087.png` small-phone: Settings › Watching › Watching (switched)
   - Watching: switched (no change shown), then back
-- `086.png` small-phone: Settings › Watching › Archive
+- `088.png` small-phone: Settings › Watching › Archive
   - Archive: opened Archive
-- `087.png` small-phone: Settings › Watching › Archive › All (switched)
+- `089.png` small-phone: Settings › Watching › Archive › All (switched)
   - All: switched (no change shown), then back
-- `088.png` small-phone: Settings › Watching › Archive › Bought (switched)
+- `090.png` small-phone: Settings › Watching › Archive › Bought (switched)
   - Bought: switched on, then back
-- `089.png` small-phone: Settings › Watching › Archive › Stopped (switched)
+- `091.png` small-phone: Settings › Watching › Archive › Stopped (switched)
   - Stopped: switched on, then back
-- `090.png` small-phone: Settings › Watching › Archive › Air fryer. Harvey Norman · 22 November. Paid $139, saved $60
-  - Air fryer. Harvey Norman · 22 November. Paid $139, saved $60: opened Air fryer
-- `091.png` small-phone: Settings › Watching › Archive › Vacuum. The Good Guys · 28 October. Last price AUD $499
-  - Vacuum. The Good Guys · 28 October. Last price AUD $499: opened Vacuum
-- `092.png` small-phone: Settings › Watching › Archive › Watching (back to Watching)
+- `092.png` small-phone: Settings › Watching › Archive › Air fryer. Harvey Norman · 23 November. Paid $139, saved $60
+  - Air fryer. Harvey Norman · 23 November. Paid $139, saved $60: opened Air fryer
+- `093.png` small-phone: Settings › Watching › Archive › Vacuum. The Good Guys · 29 October. Last price $499
+  - Vacuum. The Good Guys · 29 October. Last price $499: opened Vacuum
+- `094.png` small-phone: Settings › Watching › Archive › Watching (back to Watching)
   - Watching: closed Archive, back to Watching
   - (opened Archive again to carry on)
-- `093.png` small-phone: Settings › Watching › Archive › Archive (switched)
+- `095.png` small-phone: Settings › Watching › Archive › Archive (switched)
   - Archive: switched (no change shown), then back
-- `094.png` small-phone: Settings › Watching › Archive › Settings
+- `096.png` small-phone: Settings › Watching › Archive › Settings
   - Settings: opened Settings
-  - (came back to Watching, not Archive)
-- `095.png` small-phone: Settings › Watching › Settings (back to Settings)
-  - Settings: closed Watching, back to Settings
-  - (opened Watching again to carry on)
-- `096.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800
-  - Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800: opened Dishwasher
-- `097.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Edit
-  - Edit: opened Edit
-- `098.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › More (over the page)
-  - More: opened a dialog
-- `099.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `100.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › 3 months (switched)
-  - 3 months: switched on, then back
-- `101.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › All (switched)
-  - All: switched on, then back
-- `102.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › The Good Guys. AUD $899. The page is gone. Checked today, 2:49 pm (over the page)
-  - The Good Guys. AUD $899. The page is gone. Checked today, 2:49 pm: opened a dialog
-- `103.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Harvey Norman. AUD $949. The page is gone. Checked today, 2:49 pm (over the page)
-  - Harvey Norman. AUD $949. The page is gone. Checked today, 2:49 pm: opened a dialog
-- `104.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Add a shop
-  - Add a shop: opened Edit
-- `105.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It drops to my price. AUD $800 (switched)
-  - It drops to my price. AUD $800: switched on, then back
-- `106.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Cancel (over the page)
-  - Cancel: changed the page
-- `107.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `108.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Save (over the page)
-  - Save: changed the page
-- `109.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `110.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `111.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `112.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `113.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › I bought it (over the page)
-  - I bought it: opened a dialog
-- `114.png` small-phone: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. No change
-  - Dishwasher. AUD $899. The Good Guys · best of 2 shops. No change: opened Dishwasher
-- `115.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone
-  - Robot vacuum. JB Hi-Fi. The page is gone: opened Robot vacuum
-- `116.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › Edit
-  - Edit: opened Edit
-- `117.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › More (over the page)
-  - More: opened a dialog
-- `118.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › JB Hi-Fi. The page is gone. Checked today, 2:49 pm (over the page)
-  - JB Hi-Fi. The page is gone. Checked today, 2:49 pm: opened a dialog
-- `119.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › Add a shop
-  - Add a shop: opened Edit
-- `120.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `121.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `122.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `123.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `124.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `125.png` small-phone: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › I bought it (over the page)
-  - I bought it: opened a dialog
-  - (came back to , not Settings)
+  - (came back to Settings, not Archive)
+  - (came back to Settings, not Watching)
+- `097.png` small-phone: Settings › Archive
+  - Archive: opened Archive
+  - (came back to Watching, not Settings)
