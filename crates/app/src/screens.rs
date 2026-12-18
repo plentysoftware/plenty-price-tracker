@@ -177,7 +177,12 @@ fn picture(st: &mut Ui, id: &str) -> Option<slint::Image> {
 /// Shows whatever is open again.
 pub fn refresh(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
     match win.get_screen() {
-        0 => show_list(win, st, phone),
+        0 => {
+            show_list(win, st, phone);
+            if win.get_side_open() && !st.s.thing.is_empty() {
+                show_thing(win, st, phone);
+            }
+        }
         3 => show_thing(win, st, phone),
         4 => show_form(win, st),
         1 => more::show_settings(win, st, phone),
@@ -376,7 +381,14 @@ pub fn show_thing(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
 pub fn open_thing(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) {
     st.s.thing = id.to_string();
     st.s.range = 0;
-    win.set_screen(3);
+    // beside the list on a tablet or sideways (Plenty Core 0.33.0's two columns); its own page upright on a phone
+    if win.get_screen() == 0 && win.get_list_wide() {
+        win.set_side_empty(w("pt_side_empty").into());
+        win.set_side_open(true);
+    } else {
+        win.set_side_open(false);
+        win.set_screen(3);
+    }
     show_thing(win, st, phone);
 }
 
@@ -596,6 +608,11 @@ fn leave_form(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
     if was_new || st.s.thing.is_empty() {
         win.set_screen(0);
         show_list(win, st, phone);
+    } else if win.get_side_open() {
+        // back beside the list it was changed from
+        win.set_screen(0);
+        show_list(win, st, phone);
+        show_thing(win, st, phone);
     } else {
         win.set_screen(3);
         show_thing(win, st, phone);
@@ -1170,6 +1187,10 @@ pub fn wire(win: &TrackerWindow, st: &St, phone: &Rc<dyn AppPhone>) {
         }};
     }
     on!(on_tab_chosen, |win, st, phone, i: i32| {
+        if win.get_side_open() {
+            st.s.thing.clear();
+            win.set_side_open(false);
+        }
         if i == 2 {
             more::open_settings(&win, st, phone);
         } else {
@@ -1221,8 +1242,12 @@ pub fn wire(win: &TrackerWindow, st: &St, phone: &Rc<dyn AppPhone>) {
             &w("pt_sort"),
         );
     });
+    on!(on_side_more, |win, st, phone| {
+        more_tapped(&win, st, phone);
+    });
     on!(on_thing_back, |win, st, phone| {
         st.s.thing.clear();
+        win.set_side_open(false);
         win.set_screen(0);
         show_list(&win, st, phone);
     });

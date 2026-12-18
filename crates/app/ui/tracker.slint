@@ -2,7 +2,7 @@
 // the third tab, Declan's call), a thing's own page with its price history, the add and change form, first open,
 // Settings and the bin, the dialogs and the message.
 
-import { PlentyTheme, PlentyWindow, SettingsSectionData, SettingsRowData, SettingsPage, SettingsList, FirstOpen, RecycleBin, BinItem, Dialog, Choice, Message, BottomBar, Tab, Button, IconButton, Chip, TopBar, Card, MainAction, TextBox, Row, SectionTitle, SwitchRow, ColourPicker, LockScreen, QrCode, PlentyJoin, JoinStart, HelpScreen, HelpItem, FeedbackScreen, ChoiceDialog } from "@plenty/plenty.slint";
+import { PlentyTheme, PlentyWindow, SettingsSectionData, SettingsRowData, SettingsPage, SettingsList, FirstOpen, RecycleBin, BinItem, Dialog, Choice, Message, BottomBar, Tab, Button, IconButton, Chip, TopBar, Card, MainAction, TextBox, Row, SectionTitle, SwitchRow, ColourPicker, LockScreen, QrCode, PlentyJoin, JoinStart, HelpScreen, HelpItem, FeedbackScreen, ChoiceDialog, ListDetail, ListPane, DetailPane } from "@plenty/plenty.slint";
 import { ScrollView } from "std-widgets.slint";
 export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, Tab, PlentyJoin, HelpItem }
 
@@ -70,7 +70,7 @@ component ThingCard inherits Rectangle {
 export component TrackerWindow inherits PlentyWindow {
     title: "Price Tracker";
     background: PlentyTheme.page;
-    depth: (PlentyJoin.open ? 1 : 0) + (root.lock-shown ? (root.lock-can-cancel ? 1 : 0) : (root.dialog != 0 ? 1 : 0) + (root.screen == 3 || root.screen == 4 || root.screen == 5 || root.screen == 6 || root.screen == 7 ? 1 : 0) + (root.screen == 1 ? 1 : 0) + (root.screen == 0 && root.tab != 0 ? 1 : 0));
+    depth: (PlentyJoin.open ? 1 : 0) + (root.lock-shown ? (root.lock-can-cancel ? 1 : 0) : (root.dialog != 0 ? 1 : 0) + (root.screen == 3 || root.screen == 4 || root.screen == 5 || root.screen == 6 || root.screen == 7 ? 1 : 0) + (root.screen == 1 ? 1 : 0) + (root.screen == 0 && root.tab != 0 ? 1 : 0) + (root.screen == 0 && root.side-open && root.list-wide ? 1 : 0));
     go-back => {
         if (PlentyJoin.open) { PlentyJoin.tapped("back"); }
         else if (root.lock-shown) { if (root.lock-can-cancel) { root.lock-cancel(); } }
@@ -83,11 +83,17 @@ export component TrackerWindow inherits PlentyWindow {
         else if (root.screen == 4) { root.form-back(); }
         else if (root.screen == 5) { root.screen = 1; }
         else if (root.screen == 6 || root.screen == 7) { root.screen = 1; }
+        else if (root.screen == 0 && root.side-open && root.list-wide) { root.thing-back(); }
         else if (root.screen == 0) { root.tab-chosen(0); }
     }
 
     // 0 the tabs, 1 Settings (the third tab), 2 first open, 3 a thing, 4 the form, 5 the bin
     in-out property <int> screen: 2;
+    // a thing beside the list on a wide screen
+    in-out property <bool> list-wide;
+    in property <bool> side-open;
+    in property <string> side-empty;
+    callback side-more();
     // Help (screen 6) and Send feedback (screen 7), Plenty Core 0.33.0's own pages
     in property <[HelpItem]> help-items;
     in property <string> fb-details;
@@ -324,37 +330,212 @@ export component TrackerWindow inherits PlentyWindow {
         }
         Rectangle {
             vertical-stretch: 1;
-            ScrollView {
-                VerticalLayout {
-                    padding: 14px;
-                    spacing: 10px;
-                    // a short list (Archive's Bought, one thing) stays as tall as its cards: without it the cards
-                    // were stretched to fill the screen, their lines spread apart
-                    alignment: start;
-                    if root.empty: VerticalLayout {
-                        padding-top: 64px;
-                        spacing: 16px;
-                        alignment: start;
-                        Text { text: root.empty-title; color: PlentyTheme.text; font-size: 1.286rem; font-weight: 700; horizontal-alignment: center; wrap: word-wrap; }
-                        Text { text: root.empty-text; color: PlentyTheme.quiet; font-size: 1rem; horizontal-alignment: center; wrap: word-wrap; }
-                        if root.empty-button != "": HorizontalLayout { alignment: center; Button { label: root.empty-button; main: true; clicked => { root.add-tapped(); } } }
-                    }
-                    for g in root.groups: VerticalLayout {
-                        spacing: 8px;
-                        if g.title != "": SectionTitle { text: g.title; }
-                        for c in g.cards: ThingCard {
-                            data: c;
-                            clicked => { root.card-tapped(c.id); }
-                        }
-                    }
-                    Rectangle { height: 96px; }
+            // Watching and Archive: on a tablet or sideways the chosen thing shows beside the list (Plenty Core
+            // 0.33.0's two columns); upright on a phone it opens as its own page, as before
+            ld := ListDetail {
+                showing: root.side-open && self.wide;
+                changed wide => { root.list-wide = self.wide; }
+                init => { root.list-wide = self.wide; }
+              ListPane {
+                wide: ld.wide;
+                showing: ld.showing;
+                list-width: ld.list-width;
+                full-width: ld.width;
+                full-height: ld.height;
+                  ScrollView {
+                      VerticalLayout {
+                          padding: 14px;
+                          spacing: 10px;
+                          // a short list (Archive's Bought, one thing) stays as tall as its cards: without it the cards
+                          // were stretched to fill the screen, their lines spread apart
+                          alignment: start;
+                          if root.empty: VerticalLayout {
+                              padding-top: 64px;
+                              spacing: 16px;
+                              alignment: start;
+                              Text { text: root.empty-title; color: PlentyTheme.text; font-size: 1.286rem; font-weight: 700; horizontal-alignment: center; wrap: word-wrap; }
+                              Text { text: root.empty-text; color: PlentyTheme.quiet; font-size: 1rem; horizontal-alignment: center; wrap: word-wrap; }
+                              if root.empty-button != "": HorizontalLayout { alignment: center; Button { label: root.empty-button; main: true; clicked => { root.add-tapped(); } } }
+                          }
+                          for g in root.groups: VerticalLayout {
+                              spacing: 8px;
+                              if g.title != "": SectionTitle { text: g.title; }
+                              for c in g.cards: ThingCard {
+                                  data: c;
+                                  clicked => { root.card-tapped(c.id); }
+                              }
+                          }
+                          Rectangle { height: 96px; }
+                      }
+                  }
+                  if root.tab == 0: MainAction {
+                      x: parent.width - self.width - 16px;
+                      y: parent.height - self.height - 16px;
+                      label: root.w-add;
+                      clicked => { root.add-tapped(); }
+                  }
+              }
+              DetailPane {
+                wide: ld.wide;
+                showing: ld.showing;
+                list-width: ld.list-width;
+                full-width: ld.width;
+                full-height: ld.height;
+                empty: root.side-empty;
+                TopBar {
+                    title: root.th-name;
+                    subtitle: root.th-checking;
+                    IconButton { icon: @image-url("../../../plenty-core/crates/plenty-ui/ui/icons/edit.svg"); label: root.w-edit; clicked => { root.edit-tapped(); } }
+                    IconButton { icon: @image-url("../../../plenty-core/crates/plenty-ui/ui/icons/more.svg"); label: root.w-more; clicked => { root.side-more(); } }
                 }
-            }
-            if root.tab == 0: MainAction {
-                x: parent.width - self.width - 16px;
-                y: parent.height - self.height - 16px;
-                label: root.w-add;
-                clicked => { root.add-tapped(); }
+                ScrollView {
+                    vertical-stretch: 1;
+                    VerticalLayout {
+                        padding: 14px;
+                        spacing: 10px;
+                        Card {
+                            HorizontalLayout {
+                                padding: 16px;
+                                spacing: 16px;
+                                if root.th-has-picture: Rectangle {
+                                    width: 84px;
+                                    height: 84px;
+                                    border-radius: 18px;
+                                    clip: true;
+                                    background: #FFFFFF;
+                                    Image { source: root.th-picture; width: parent.width; height: parent.height; image-fit: contain; accessible-role: none; }
+                                }
+                                VerticalLayout {
+                                    horizontal-stretch: 1;
+                                    spacing: 4px;
+                                    alignment: center;
+                                    if root.th-pill != "": HorizontalLayout {
+                                        alignment: start;
+                                        Rectangle {
+                                            border-radius: 12px;
+                                            background: root.th-pill-tone == 1 ? #E3F1E4 : #ECECEC;
+                                            HorizontalLayout {
+                                                padding-left: 10px;
+                                                padding-right: 10px;
+                                                padding-top: 4px;
+                                                padding-bottom: 4px;
+                                                Text { text: root.th-pill; color: root.th-pill-tone == 1 ? #1B5E20 : #424242; font-size: 0.857rem; font-weight: 700; }
+                                            }
+                                        }
+                                    }
+                                    Text { text: root.th-price; color: PlentyTheme.text; font-size: 2rem; font-weight: 700; wrap: word-wrap; }
+                                    if root.th-line != "": Text { text: root.th-line; color: PlentyTheme.quiet; font-size: 0.929rem; wrap: word-wrap; }
+                                }
+                            }
+                        }
+                        if root.th-has-history: SectionTitle { text: root.w-history; }
+                        if root.th-has-history && root.th-one-price != "": Card {
+                            HorizontalLayout {
+                                padding: 16px;
+                                spacing: 12px;
+                                VerticalLayout {
+                                    alignment: center;
+                                    Rectangle { width: 14px; height: 14px; border-radius: 7px; background: root.th-one-colour; accessible-role: none; }
+                                }
+                                Text { text: root.th-one-price; color: PlentyTheme.text; font-size: 1rem; wrap: word-wrap; horizontal-stretch: 1; vertical-alignment: center; }
+                            }
+                        }
+                        if root.th-has-history && root.th-one-price == "": Card {
+                            VerticalLayout {
+                                padding: 16px;
+                                spacing: 10px;
+                                HorizontalLayout {
+                                    spacing: 8px;
+                                    alignment: start;
+                                    for r[i] in root.th-ranges: Chip { label: r; chosen: root.th-range == i; clicked => { root.th-range = i; root.range-chosen(i); } }
+                                }
+                                Rectangle {
+                                    height: 170px;
+                                    accessible-role: image;
+                                    accessible-label: root.th-chart-spoken;
+                                    for l in root.th-lines: Path {
+                                        width: parent.width;
+                                        height: parent.height;
+                                        viewbox-width: 100;
+                                        viewbox-height: 100;
+                                        // the whole box, not a square in its middle
+                                        fit: ImageFit.fill;
+                                        commands: l.path;
+                                        stroke: l.colour;
+                                        stroke-width: 2.5px;
+                                        fill: transparent;
+                                        accessible-role: none;
+                                    }
+                                    if root.th-has-own: Path {
+                                        width: parent.width;
+                                        height: parent.height;
+                                        viewbox-width: 100;
+                                        viewbox-height: 100;
+                                        fit: ImageFit.fill;
+                                        commands: "M 0 " + root.th-own-at + " L 2 " + root.th-own-at + " M 6 " + root.th-own-at + " L 8 " + root.th-own-at + " M 12 " + root.th-own-at + " L 14 " + root.th-own-at + " M 18 " + root.th-own-at + " L 20 " + root.th-own-at + " M 24 " + root.th-own-at + " L 26 " + root.th-own-at + " M 30 " + root.th-own-at + " L 32 " + root.th-own-at + " M 36 " + root.th-own-at + " L 38 " + root.th-own-at + " M 42 " + root.th-own-at + " L 44 " + root.th-own-at + " M 48 " + root.th-own-at + " L 50 " + root.th-own-at + " M 54 " + root.th-own-at + " L 56 " + root.th-own-at + " M 60 " + root.th-own-at + " L 62 " + root.th-own-at + " M 66 " + root.th-own-at + " L 68 " + root.th-own-at + " M 72 " + root.th-own-at + " L 74 " + root.th-own-at + " M 78 " + root.th-own-at + " L 80 " + root.th-own-at + " M 84 " + root.th-own-at + " L 86 " + root.th-own-at + " M 90 " + root.th-own-at + " L 92 " + root.th-own-at + " M 96 " + root.th-own-at + " L 98 " + root.th-own-at;
+                                        stroke: PlentyTheme.quiet;
+                                        stroke-width: 1.5px;
+                                        fill: transparent;
+                                        accessible-role: none;
+                                    }
+                                }
+                                if root.th-lines.length == 2: HorizontalLayout {
+                                    spacing: 14px;
+                                    alignment: start;
+                                    for l in root.th-lines: HorizontalLayout {
+                                        spacing: 6px;
+                                        VerticalLayout { alignment: center; Rectangle { width: 14px; height: 4px; border-radius: 2px; background: l.colour; } }
+                                        Text { text: l.shop; color: PlentyTheme.text; font-size: 0.857rem; }
+                                    }
+                                }
+                                // three shops or more, one to a line: side by side they were wider than the card, and the
+                                // chart ran off its edge
+                                if root.th-lines.length > 2: VerticalLayout {
+                                    spacing: 4px;
+                                    for l in root.th-lines: HorizontalLayout {
+                                        spacing: 6px;
+                                        alignment: start;
+                                        VerticalLayout { alignment: center; Rectangle { width: 14px; height: 4px; border-radius: 2px; background: l.colour; } }
+                                        Text { text: l.shop; color: PlentyTheme.text; font-size: 0.857rem; wrap: word-wrap; }
+                                    }
+                                }
+                                if root.th-facts != "": Text { text: root.th-facts; color: PlentyTheme.quiet; font-size: 0.857rem; wrap: word-wrap; }
+                            }
+                        }
+                        SectionTitle { text: root.w-shops; }
+                        if root.th-shops.length == 0: Text { text: root.th-no-shops; color: PlentyTheme.quiet; font-size: 1rem; wrap: word-wrap; }
+                        for s[i] in root.th-shops: Row {
+                            icon: @image-url("icons/shop.svg");
+                            has-icon: true;
+                            label: s.shop;
+                            line: s.lines;
+                            value: s.price;
+                            accessible-label: s.spoken;
+                            clicked => { root.shop-tapped(i); }
+                        }
+                        HorizontalLayout {
+                            alignment: start;
+                            Button { label: root.w-add-shop; has-icon: true; icon: @image-url("../../../plenty-core/crates/plenty-ui/ui/icons/plus.svg"); clicked => { root.edit-tapped(); } }
+                        }
+                        if root.th-watching: SectionTitle { text: root.w-alerts; }
+                        if root.th-watching: Card {
+                            VerticalLayout {
+                                padding-left: 4px;
+                                padding-right: 4px;
+                                for a[i] in root.th-alerts: SwitchRow { label: a.label; line: a.line; on: a.on; toggled(on) => { root.alert-toggled(i, on); } }
+                            }
+                        }
+                        HorizontalLayout {
+                            padding-top: 8px;
+                            spacing: 10px;
+                            if root.th-watching: Button { label: root.w-bought; main: true; clicked => { root.bought-tapped(); } }
+                            if root.th-watching: Button { label: root.w-stop; clicked => { root.stop-tapped(); } }
+                            if !root.th-watching: Button { label: root.w-watch-again; main: true; clicked => { root.watch-again-tapped(); } }
+                        }
+                        Rectangle { height: 24px + PlentyTheme.inset-bottom; }
+                    }
+                }
+              }
             }
         }
         BottomBar {

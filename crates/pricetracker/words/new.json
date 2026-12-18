@@ -33,6 +33,7 @@
     "pt_help_q4": "How do I get told when the price drops?",
     "pt_help_a4": "On a thing's page, Tell me when: when it drops to your price, goes on sale, is the lowest yet, or is back in stock. Notifications must be allowed for the alerts to arrive.",
     "pt_help_q5": "Do my things go to my other phone?",
-    "pt_help_a5": "Yes, with Sync with another device or your household's Plenty Connect server. What this app sends chooses whether your things, your settings, or both go."
+    "pt_help_a5": "Yes, with Sync with another device or your household's Plenty Connect server. What this app sends chooses whether your things, your settings, or both go.",
+    "pt_side_empty": "Choose a thing to see its prices here"
   }
 }
