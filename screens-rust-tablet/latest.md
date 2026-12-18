@@ -1,133 +1,133 @@
-# screens-rust-tablet: failure
+# screens-rust-tablet: success
 
-- commit: 478ef8b1784ca4162bb6083b29463c279f4bd1c2
+- commit: be401f80697004c5892a5a293bcc4cd8a8db2981
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50245871321
-- time: 2026-12-18T08:02:04Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50375617356
+- time: 2026-12-18T21:12:46Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-Daemon will be stopped at the end of the build 
-> Task :app:preBuild UP-TO-DATE
-> Task :app:preDebugBuild UP-TO-DATE
-> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :app:generateDebugResources
-> Task :app:packageDebugResources
-> Task :shell:preBuild UP-TO-DATE
-> Task :shell:preDebugBuild UP-TO-DATE
-> Task :shell:processDebugNavigationResources
-> Task :app:processDebugNavigationResources
-> Task :shell:generateDebugResources
-> Task :shell:packageDebugResources
-> Task :shell:javaPreCompileDebug
-> Task :app:generateDebugAssets UP-TO-DATE
-> Task :shell:generateDebugAssets UP-TO-DATE
-> Task :app:javaPreCompileDebug
-> Task :shell:mergeDebugAssets
-> Task :shell:parseDebugLocalResources
-> Task :app:parseDebugLocalResources
-> Task :app:mergeDebugAssets
-> Task :app:compressDebugAssets
-> Task :shell:generateDebugRFile
-> Task :app:generateDebugRFile
-> Task :app:generateDebugGlobalSynthetics
-> Task :shell:compileDebugKotlin NO-SOURCE
-
-> Task :shell:compileDebugJavaWithJavac
-Note: Some input files use or override a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-
-> Task :shell:compressDebugJavaRes NO-SOURCE
-> Task :shell:bundleLibCompileToJarDebug
-> Task :app:compileDebugKotlin NO-SOURCE
-> Task :app:checkDebugDuplicateClasses
-> Task :app:compileDebugJavaWithJavac
-> Task :app:compressDebugJavaRes NO-SOURCE
-> Task :app:desugarDebugFileDependencies
-> Task :app:mergeDebugJavaResource
-> Task :app:mapDebugSourceSetPaths
-> Task :shell:writeDebugAarMetadata
-> Task :shell:bundleLibRuntimeToDirDebug
-> Task :app:checkDebugAarMetadata
-> Task :app:compileDebugNavigationResources
-> Task :app:createDebugCompatibleScreenManifests
-> Task :app:extractDeepLinksDebug
-> Task :shell:extractDeepLinksDebug
-> Task :app:mergeDebugResources
-> Task :shell:mapDebugSourceSetPaths
-> Task :shell:compileDebugLibraryResources
-
-> Task :shell:processDebugManifest
-/home/runner/work/plenty-price-tracker/plenty-price-tracker/plenty-core/crates/plenty-shell/android/src/main/AndroidManifest.xml:95:9-96:96 Warning:
-	activity#com.journeyapps.barcodescanner.CaptureActivity@android:screenOrientation was tagged at AndroidManifest.xml:95 to replace other declarations but no other declaration present
-
-> Task :app:mergeDebugJniLibFolders
-
-> Task :app:processDebugMainManifest
-/home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/main/AndroidManifest.xml:20:37-70 Warning:
-	android:extractNativeLibs should not be specified in this source AndroidManifest.xml file. See https://d.android.com/guide/topics/manifest/application-element#extractNativeLibs for more information.
-The AGP Upgrade Assistant can remove the attribute from the AndroidManifest.xml file and update the build file accordingly. See https://d.android.com/studio/build/agp-upgrade-assistant for more information.
-/home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/debug/AndroidManifest.xml Warning:
-	uses-permission#android.permission.USE_FINGERPRINT was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
-/home/runner/work/plenty-price-tracker/plenty-price-tracker/android/app/src/debug/AndroidManifest.xml Warning:
-	uses-permission#android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS was tagged at AndroidManifest.xml:0 to remove other declarations but no other declaration present
-
-> Task :app:processDebugManifest
-> Task :shell:mergeDebugJniLibFolders
-> Task :shell:mergeDebugNativeLibs NO-SOURCE
-> Task :shell:copyDebugJniLibsProjectOnly
-> Task :app:processDebugManifestForPackage
-> Task :app:mergeLibDexDebug
-> Task :app:mergeDebugNativeLibs
-> Task :app:processDebugResources
-> Task :app:validateSigningDebug
-> Task :app:dexBuilderDebug
-> Task :app:mergeProjectDexDebug
-> Task :app:writeDebugAppMetadata
-> Task :app:writeDebugSigningConfigVersions
-> Task :shell:stripDebugDebugSymbols NO-SOURCE
-> Task :shell:checkDebugAarMetadata
-
-> Task :app:stripDebugDebugSymbols
-Unable to strip the following libraries, packaging them as they are: libplenty_price_tracker.so. Run with --info option to learn more.
-
-> Task :shell:copyDebugJniLibsProjectAndLocalJars
-> Task :app:mergeExtDexDebug
-> Task :shell:extractDebugAnnotations
-> Task :shell:extractDeepLinksForAarDebug
-> Task :shell:mergeDebugGeneratedProguardFiles
-> Task :shell:mergeDebugConsumerProguardFiles
-> Task :shell:prepareDebugArtProfile
-> Task :shell:prepareLintJarForPublish
-> Task :shell:mergeDebugJavaResource
-> Task :shell:syncDebugLibJars
-> Task :shell:bundleDebugAar
-> Task :shell:assembleDebug
-
-> Task :app:packageDebug
-There are no .so files available to package in the APK for arm64-v8a.
-There are no .so files available to package in the APK for armeabi-v7a.
-
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797578140855.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/android/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 44s
-63 actionable tasks: 63 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-screenshots allowed: 0
 sample things: 0
 screenshots allowed: 0
-148 screenshots, 1 problems: out/report.md
+walk: tablet: Settings › Plenty Connect
+walk: tablet: Settings › Plenty Connect › Join Plenty Connect
+walk: tablet: Settings › Other ways to sync
+walk: tablet: Settings › Other ways to sync › Sync with another device, Off
+walk: tablet: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+walk: tablet: Settings › Other ways to sync › Sync through a folder, Off
+walk: tablet: Settings › Other ways to sync › Sync through a folder, Off › Choose folder, None
+walk: tablet: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password
+walk: tablet: Settings › Your data
+walk: tablet: Settings › Your data › Choose what to export
+walk: tablet: Settings › Your data › Choose what to import
+walk: tablet: Settings › Your data › Transfer between devices
+walk: tablet: Settings › Your data › Transfer between devices › Save to a folder
+walk: tablet: Settings › Your data › Transfer between devices › Share
+walk: tablet: Settings › Your data › Transfer between devices › Send to a device nearby
+walk: tablet: Settings › Your data › Transfer between devices › From a file
+walk: tablet: Settings › Your data › Save prices as a spreadsheet
+walk: tablet: Settings › Your data › What's stored
+walk: tablet: Settings › Backups
+walk: tablet: Settings › Backups › Backup folder, Not chosen
+walk: tablet: Settings › Backups › Password for backups
+walk: tablet: Settings › Backups › Back up now, 9 minutes ago
+walk: tablet: Settings › Backups › Cancel
+walk: tablet: Settings › Recycle bin
+walk: tablet: Settings › Recycle bin › Use the recycle bin
+walk: tablet: Settings › Price checks
+walk: tablet: Settings › Price checks › Check prices, Every 24 hours
+walk: tablet: Settings › Price checks › At about, 7:00 am
+walk: tablet: Settings › Price checks › Only on Wi-Fi
+walk: tablet: Settings › Price checks › Last full check, Checked today, 8:35 pm
+walk: tablet: Settings › Shops
+walk: tablet: Settings › Shops › Check this shop, Harvey Norman. Working
+walk: tablet: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now
+walk: tablet: Settings › Shops › Check this shop, The Good Guys. Working
+walk: tablet: Settings › Notifications
+walk: tablet: Settings › Notifications › It goes on sale
+walk: tablet: Settings › Notifications › Any price changes
+walk: tablet: Settings › Notifications › It's the lowest yet
+walk: tablet: Settings › Notifications › It's back in stock
+walk: tablet: Settings › Notifications › All in one notification
+walk: tablet: Settings › Notifications › Quiet time
+walk: tablet: Settings › Notifications › From, 9:00 pm
+walk: tablet: Settings › Notifications › Until, 7:00 am
+walk: tablet: Settings › Notifications › When a price can't be read
+walk: tablet: Settings › Notifications › Notification settings
+walk: tablet: Settings › Permissions
+walk: tablet: Settings › Permissions › Notifications, Allowed
+walk: tablet: Settings › Permissions › Camera, Not allowed
+walk: tablet: Settings › Permissions › App permissions
+walk: tablet: Settings › Make it yours
+walk: tablet: Settings › Make it yours › Add the Watching widget
+walk: tablet: Settings › Make it yours › Widget style, Match the app
+walk: tablet: Settings › Make it yours › Theme, Follow phone
+walk: tablet: Settings › Make it yours › App colour
+walk: tablet: Settings › Make it yours › Accent
+walk: tablet: Settings › Make it yours › Same colours in every Plenty app
+walk: tablet: Settings › Make it yours › Style, Plenty
+walk: tablet: Settings › Make it yours › Corners, Round
+walk: tablet: Settings › Make it yours › Spacing, Normal
+walk: tablet: Settings › Make it yours › Names under the tabs, Always
+walk: tablet: Settings › Accessibility
+walk: tablet: Settings › Accessibility › Text size, Normal
+walk: tablet: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read.
+walk: tablet: Settings › Accessibility › Bold text
+walk: tablet: Settings › Accessibility › High contrast
+walk: tablet: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia.
+walk: tablet: Settings › Accessibility › Easier reading spacing
+walk: tablet: Settings › Accessibility › Show ticks on switches
+walk: tablet: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized.
+walk: tablet: Settings › Accessibility › Bigger buttons
+walk: tablet: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead.
+walk: tablet: Settings › Accessibility › No swiping
+walk: tablet: Settings › Accessibility › Less motion
+walk: tablet: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer.
+walk: tablet: Settings › Accessibility › Messages stay longer
+walk: tablet: Settings › Accessibility › Phone's accessibility settings
+walk: tablet: Settings › Language and region
+walk: tablet: Settings › Language and region › Language, English
+walk: tablet: Settings › Language and region › Region, As the phone: Australia
+walk: tablet: Settings › Language and region › Format
+walk: tablet: Settings › Language and region › Format › Units, Region default: Metric
+walk: tablet: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: tablet: Settings › Language and region › Format › Currency, Region default: AUD
+walk: tablet: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: tablet: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: tablet: Settings › Language and region › Format › Date format, Region default: 18/12/2026
+walk: tablet: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: tablet: Settings › Language and region › Format › First day of the week, Region default: Monday
+walk: tablet: Settings › Format
+walk: tablet: Settings › Privacy and security
+walk: tablet: Settings › Privacy and security › App lock, Off
+walk: tablet: Settings › Privacy and security › Hide from screenshots
+walk: tablet: Settings › Privacy and security › Product pictures
+walk: tablet: Settings › Privacy and security › Offline mode
+walk: tablet: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: tablet: Settings › Privacy and security › What this app sent. Nothing this month
+walk: tablet: Settings › Privacy and security › Share privately
+walk: tablet: Settings › Privacy and security › Plain file names
+walk: tablet: Settings › Help
+walk: tablet: Settings › Help › How does Price Tracker read a price?
+walk: tablet: Settings › Help › Why does a shop say No price yet?
+walk: tablet: Settings › Help › When are prices checked?
+walk: tablet: Settings › Help › How do I get told when the price drops?
+walk: tablet: Settings › Help › Do my things go to my other phone?
+walk: tablet: Settings › Help › Is it really free? What's the catch?
+walk: tablet: Settings › Help › Do I need a server or an account?
+walk: tablet: Settings › Help › How do I keep my things safe?
+walk: tablet: Settings › Help › How do I get updates?
+walk: tablet: Settings › Help › More help on the web
+walk: tablet: Settings › About
+walk: tablet: Settings › About › App version, 0.22.0
+walk: tablet: Settings › About › Core version, 0.33.0
+walk: tablet: Settings › About › Made by, Plenty Software
+walk: tablet: Settings › About › What's new
+walk: tablet: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
+walk: tablet: Settings › About › Privacy
+walk: tablet: Settings › Plenty Software
+90 screenshots, 0 problems: out/report.md
 ```
