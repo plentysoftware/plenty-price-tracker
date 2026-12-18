@@ -394,8 +394,20 @@ fn run_soon(p: &ShellPhone, job: &str) {
         plenty_shell::background::schedule(p, job, plenty_shell::background::When::Once(5), true);
 }
 
+/// The privacy round (Plenty Core 0.33.0): Price Tracker goes online (shops, Plenty Connect) and shares files.
+fn privacy_on(p: &ShellPhone, shared: &plenty_ui::shared::Shared) -> Option<String> {
+    plenty_shell::privacy_round::start(p.files(), plenty_shell::privacy_round::online_pieces(true));
+    plenty_shell::privacy_round::apply(shared)
+}
+
 fn background_hook(job: &str, p: &ShellPhone) -> bool {
     let Ok(_one) = HOOKS.lock() else { return false };
+    // the privacy round before a background job (offline mode, the proxy, What this app sent)
+    {
+        let k = crate::kept::kept(&Android(p));
+        let shared = plenty_ui::shared::Shared::from_prefs(&crate::kept::lock(&k).state.shared);
+        let _ = privacy_on(p, &shared);
+    }
     let set_up = || sync_keep(p).is_some_and(|keep| keep.is_set_up(crate::now_ms()));
     if job == run::JOB {
         check_hour(p);
@@ -576,6 +588,54 @@ impl crate::AppPhone for Android<'static> {
     }
     fn client(&self) -> Option<Arc<Client>> {
         client(self.0)
+    }
+    fn join_host(&self) -> Option<Rc<dyn plenty_ui::join_start::Host>> {
+        let p: &'static ShellPhone = self.0;
+        let host = plenty_shell::join::ShellJoin::new(
+            p,
+            &w("app_name"),
+            move || client(p).is_some_and(|c| c.is_joined() && !c.needs_rejoin()),
+            move |link, _now| {
+                let c = client(p).ok_or_else(|| w("plenty_connect_bad_link"))?;
+                let name = plenty_shell::phone::device_name(p);
+                c.join(&link, &name, None).map_err(|e| e.message)?;
+                crate::later(|win, st, phone| crate::more::joined_now(win, st, phone));
+                Ok(())
+            },
+        )
+        .with_syncs(vec![w("pt_kind_things"), w("pt_kind_settings")]);
+        Some(Rc::new(host))
+    }
+    fn about_phone(&self) -> (String, i32, String) {
+        let sdk = plenty_shell::phone::sdk(self.0);
+        (
+            crate::more::android_version(sdk),
+            sdk,
+            plenty_shell::phone::device_name(self.0),
+        )
+    }
+    fn clear_sent(&self) {
+        plenty_shell::privacy_round::clear_sent();
+    }
+    fn privacy_apply(&self, shared: &plenty_ui::shared::Shared) -> Option<String> {
+        privacy_on(self.0, shared)
+    }
+    fn privacy(&self, now: i64) -> plenty_ui::privacy::Privacy {
+        let offset = jiff::Timestamp::from_millisecond(now)
+            .map(|t| {
+                i64::from(
+                    t.to_zoned(pricetracker_logic::phone::tz(self))
+                        .offset()
+                        .seconds(),
+                ) * 1000
+            })
+            .unwrap_or(0);
+        plenty_shell::privacy_round::privacy(
+            plenty_shell::privacy_round::online_pieces(true),
+            plenty_shell::privacy_round::genuine(self.0),
+            now,
+            offset,
+        )
     }
     fn device_name(&self) -> String {
         plenty_shell::phone::device_name(self.0)

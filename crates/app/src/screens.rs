@@ -57,8 +57,6 @@ pub struct Screens {
     pub pending_seen: usize,
     /// Seconds since the app opened (the change check runs every few).
     pub ticks: u32,
-    /// First open is asking "Use Plenty Connect?" (another Plenty app here is joined).
-    pub fo_connect: bool,
 }
 
 /// What Undo undoes.
@@ -1073,7 +1071,7 @@ pub fn arrived(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
     soon(st, phone);
     if let Some(id) = phone.opened_at() {
         if let Some(link) = id.strip_prefix(crate::JOIN_PLACE) {
-            more::open_join_with(win, link);
+            more::open_join_with(win, phone, link);
         } else if id == "settings" {
             more::open_settings(win, st, phone);
         } else if !id.is_empty() && lock(&st.k).thing(&id, phone.now()).is_some() {
@@ -1129,31 +1127,6 @@ pub fn arrived(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
         0,
         &w("pt_use"),
     );
-}
-
-/// Another Plenty app here is joined to Plenty Connect: first open (if it's showing) asks "Use Plenty Connect?" with
-/// what Price Tracker syncs (0.1.0's welcome with its kinds).
-pub(crate) fn offer_connect(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
-    let Some((pkg, status)) = more::welcome() else {
-        return;
-    };
-    if win.get_screen() != 2 || lock(&st.k).state.welcomed {
-        return;
-    }
-    let here = plenty_ui::first_open::JoinedHere {
-        app: phone.app_label(&pkg).unwrap_or_else(|| w("plenty_connect")),
-        house: status.house.clone().unwrap_or_default(),
-        person: status.person.clone(),
-    };
-    let syncs = [w("pt_kind_things"), w("pt_kind_settings")];
-    let fo = plenty_ui::first_open::use_connect(&here, &w("app_home_name"), &syncs);
-    win.set_fo_title(fo.title.into());
-    win.set_fo_body(fo.body.into());
-    win.set_fo_tagline(fo.tagline.into());
-    win.set_fo_main(fo.main.into());
-    win.set_fo_second(fo.second.into());
-    win.set_fo_third(SharedString::new());
-    st.s.fo_connect = true;
 }
 
 /// First open is done.
@@ -1415,25 +1388,14 @@ pub fn wire(win: &TrackerWindow, st: &St, phone: &Rc<dyn AppPhone>) {
         show_form(&win, st);
     });
     on!(on_fo_start, |win, st, phone| {
-        if st.s.fo_connect {
-            // Yes, use Plenty Connect: the same household, as the same person
-            more::connect_this(phone);
-        } else {
-            welcomed(&win, st, phone);
-        }
+        welcomed(&win, st, phone);
     });
     on!(on_fo_backup, |win, st, phone| {
-        if st.s.fo_connect {
-            // No, set it up another way: the one screen
-            st.s.fo_connect = false;
-            crate::first_open_words(&win);
-        } else {
-            more::open_page(&win, st, phone, plenty_ui::settings::ids::YOUR_DATA);
-        }
+        more::open_page(&win, st, phone, plenty_ui::settings::ids::YOUR_DATA);
     });
     on!(on_fo_join, |win, st, phone| {
-        let _ = (st, phone);
-        more::open_join(&win);
+        let _ = st;
+        more::open_join(&win, phone);
     });
     on!(on_fo_privacy, |win, st, phone| {
         let _ = (st, win);

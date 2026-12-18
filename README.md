@@ -40,7 +40,7 @@
   <img src="https://plentysoftware.org/apps/price-tracker/shots/4.webp" width="200" alt="Plenty Price Tracker: Settings">
 </p>
 
-Plenty Price Tracker watches the price of anything you want to buy. Add a link from each shop that sells it, and your phone checks them every day and tells you when a price moves. Rebuilt in Rust from 0.21.0, when it joined the Plenty Apps repo (it had its own before).
+Plenty Price Tracker watches the price of anything you want to buy. Add a link from each shop that sells it, and your phone checks them every day and tells you when a price moves. Rebuilt in Rust from 0.21.0, when it joined the Plenty Apps repo (it had its own before); version 0.22.0 is on Plenty Core 0.33.0, as every Plenty app.
 
 > **Beta.** Plenty Price Tracker is in beta (versions 0.x; the badge above shows the newest). It works and people use it every day, but expect the odd rough edge, and back up anything important. Releases are marked "(beta)".
 

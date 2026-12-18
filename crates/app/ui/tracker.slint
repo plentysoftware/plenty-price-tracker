@@ -2,9 +2,9 @@
 // the third tab, Declan's call), a thing's own page with its price history, the add and change form, first open,
 // Settings and the bin, the dialogs and the message.
 
-import { PlentyTheme, PlentyWindow, SettingsSectionData, SettingsRowData, SettingsPage, SettingsList, FirstOpen, RecycleBin, BinItem, Dialog, Choice, Message, BottomBar, Tab, Button, IconButton, Chip, TopBar, Card, MainAction, TextBox, Row, SectionTitle, SwitchRow, ColourPicker, LockScreen, QrCode } from "@plenty/plenty.slint";
+import { PlentyTheme, PlentyWindow, SettingsSectionData, SettingsRowData, SettingsPage, SettingsList, FirstOpen, RecycleBin, BinItem, Dialog, Choice, Message, BottomBar, Tab, Button, IconButton, Chip, TopBar, Card, MainAction, TextBox, Row, SectionTitle, SwitchRow, ColourPicker, LockScreen, QrCode, PlentyJoin, JoinStart, HelpScreen, HelpItem, FeedbackScreen, ChoiceDialog } from "@plenty/plenty.slint";
 import { ScrollView } from "std-widgets.slint";
-export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, Tab }
+export { PlentyTheme, SettingsSectionData, SettingsRowData, BinItem, Tab, PlentyJoin, HelpItem }
 
 // tone: 0 grey, 1 green, 2 amber, 3 red; arrow: 0 none, 1 down, 2 up
 export struct CardData { id: string, name: string, sub: string, status: string, tone: int, arrow: int, price: string, picture: image, has-picture: bool, spoken: string }
@@ -70,9 +70,10 @@ component ThingCard inherits Rectangle {
 export component TrackerWindow inherits PlentyWindow {
     title: "Price Tracker";
     background: PlentyTheme.page;
-    depth: root.lock-shown ? (root.lock-can-cancel ? 1 : 0) : (root.dialog != 0 ? 1 : 0) + (root.screen == 3 || root.screen == 4 || root.screen == 5 ? 1 : 0) + (root.screen == 1 ? 1 : 0) + (root.screen == 0 && root.tab != 0 ? 1 : 0);
+    depth: (PlentyJoin.open ? 1 : 0) + (root.lock-shown ? (root.lock-can-cancel ? 1 : 0) : (root.dialog != 0 ? 1 : 0) + (root.screen == 3 || root.screen == 4 || root.screen == 5 || root.screen == 6 || root.screen == 7 ? 1 : 0) + (root.screen == 1 ? 1 : 0) + (root.screen == 0 && root.tab != 0 ? 1 : 0));
     go-back => {
-        if (root.lock-shown) { if (root.lock-can-cancel) { root.lock-cancel(); } }
+        if (PlentyJoin.open) { PlentyJoin.tapped("back"); }
+        else if (root.lock-shown) { if (root.lock-can-cancel) { root.lock-cancel(); } }
         else if (root.dialog == 1) { root.dialog = 0; root.chose(-1); }
         else if (root.dialog == 12) { root.dialog = 0; root.qr-closed(); }
         else if (root.dialog == 6) { root.dialog = 0; root.pw-value = ""; root.pw-cancelled(); }
@@ -81,11 +82,17 @@ export component TrackerWindow inherits PlentyWindow {
         else if (root.screen == 3) { root.thing-back(); }
         else if (root.screen == 4) { root.form-back(); }
         else if (root.screen == 5) { root.screen = 1; }
+        else if (root.screen == 6 || root.screen == 7) { root.screen = 1; }
         else if (root.screen == 0) { root.tab-chosen(0); }
     }
 
     // 0 the tabs, 1 Settings (the third tab), 2 first open, 3 a thing, 4 the form, 5 the bin
     in-out property <int> screen: 2;
+    // Help (screen 6) and Send feedback (screen 7), Plenty Core 0.33.0's own pages
+    in property <[HelpItem]> help-items;
+    in property <string> fb-details;
+    callback help-web();
+    callback fb-sent(bool, string, bool);
     // 0 none, 1 a choice, 2 a menu, 3 an amount, 4 a question, 5 a join link, 6 a password, 11 a colour, 12 a QR code
     in-out property <int> dialog;
     in-out property <string> message;
@@ -250,12 +257,6 @@ export component TrackerWindow inherits PlentyWindow {
     in property <string> ask-other;
     in property <bool> ask-danger;
     callback asked(int);
-    in property <string> link-title;
-    in property <string> link-main;
-    in-out property <string> link-text;
-    in property <string> link-hint;
-    in property <string> link-problem;
-    callback link-done(string);
     in property <string> qr-title;
     in property <image> qr-code;
     in property <string> qr-hint;
@@ -605,6 +606,8 @@ export component TrackerWindow inherits PlentyWindow {
     if root.screen == 1: VerticalLayout {
         SettingsPage {
             vertical-stretch: 1;
+            // Settings is the third tab: its first page has no Back (Plenty Core 0.33.0)
+            tab: root.settings-main;
             title: root.settings-title;
             header: root.settings-header;
             header-line: root.settings-line;
@@ -640,12 +643,13 @@ export component TrackerWindow inherits PlentyWindow {
     }
 
     // ================================================================ dialogs and the message
-    if root.dialog == 1: Dialog {
+    // one tap picks (Plenty Core 0.33.0's ChoiceDialog; a choice and then Use took two)
+    if root.dialog == 1: ChoiceDialog {
         title: root.choice-title;
-        main-label: root.choice-main;
         cancel-label: root.w-cancel;
-        for name[i] in root.choice-options: Choice { label: name; chosen: root.choice-index == i; clicked => { root.choice-index = i; } }
-        main => { root.dialog = 0; root.chose(root.choice-index); }
+        options: root.choice-options;
+        chosen: root.choice-index;
+        picked(i) => { root.dialog = 0; root.chose(i); }
         cancel => { root.dialog = 0; root.chose(-1); }
     }
     if root.dialog == 2: Dialog {
@@ -681,14 +685,6 @@ export component TrackerWindow inherits PlentyWindow {
         main => { root.dialog = 0; root.asked(1); }
         other => { root.dialog = 0; root.asked(2); }
         cancel => { root.dialog = 0; root.asked(0); }
-    }
-    if root.dialog == 5: Dialog {
-        title: root.link-title;
-        main-label: root.link-main;
-        cancel-label: root.w-cancel;
-        TextBox { label: root.link-hint; text <=> root.link-text; problem: root.link-problem; }
-        main => { root.link-done(root.link-text); }
-        cancel => { root.dialog = 0; }
     }
     if root.dialog == 12: Dialog {
         title: root.qr-title;
@@ -763,4 +759,19 @@ export component TrackerWindow inherits PlentyWindow {
         fingerprint => { root.lock-fingerprint(); }
         cancel => { root.lock-cancel(); }
     }
+    if root.screen == 6: HelpScreen {
+        items: root.help-items;
+        go-back => { root.screen = 1; }
+        web => { root.help-web(); }
+        feedback => { root.screen = 7; }
+    }
+    if root.screen == 7: FeedbackScreen {
+        details: root.fb-details;
+        go-back => { root.screen = 1; }
+        email(m, d) => { root.fb-sent(true, m, d); }
+        github(m, d) => { root.fb-sent(false, m, d); }
+    }
+    // Join Plenty Connect, Plenty Core's one flow, over everything
+    if PlentyJoin.open: JoinStart { }
+
 }

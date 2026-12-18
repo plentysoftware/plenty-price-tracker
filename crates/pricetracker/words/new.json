@@ -23,6 +23,16 @@
     "pt_one_price": "One price so far: %1$s at %2$s on %3$s. The chart starts once it changes.",
     "pt_stored_lines": "Watching: %1$s\nArchive: %2$s\nRecycle bin: %3$s\nPrices kept: %4$s\nOn this phone: %5$s",
     "pt_s_shop_spoken": "Check this shop, %1$s",
-    "pt_alerts_off": "Notifications are off, so price alerts can't reach you"
+    "pt_alerts_off": "Notifications are off, so price alerts can't reach you",
+    "pt_help_q1": "How does Price Tracker read a price?",
+    "pt_help_a1": "It opens the shop's page on this phone, as your browser would, and reads the price there. Nothing goes through anyone else's server, and the shop sees an ordinary visit.",
+    "pt_help_q2": "Why does a shop say No price yet?",
+    "pt_help_a2": "Some shops hide the price from anything but a browser. Tap the shop and choose Read the price with me, or Type the price: Price Tracker keeps checking either way.",
+    "pt_help_q3": "When are prices checked?",
+    "pt_help_a3": "Once a day at about 7 am to start (Settings › Price checks), only on Wi-Fi if you like. Check prices now checks straight away.",
+    "pt_help_q4": "How do I get told when the price drops?",
+    "pt_help_a4": "On a thing's page, Tell me when: when it drops to your price, goes on sale, is the lowest yet, or is back in stock. Notifications must be allowed for the alerts to arrive.",
+    "pt_help_q5": "Do my things go to my other phone?",
+    "pt_help_a5": "Yes, with Sync with another device or your household's Plenty Connect server. What this app sends chooses whether your things, your settings, or both go."
   }
 }
