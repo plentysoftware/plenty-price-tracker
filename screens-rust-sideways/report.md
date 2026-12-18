@@ -2,265 +2,136 @@
 
 ## Problems
 
-None.
+- sideways: the walk didn't come back to Settings (it ended on another app)
+
+The app's language: en-AU.
+
+(sideways: Android didn't turn the screen; it's made 2400 × 1080 instead)
 
 ## sideways
 
 - `001.png` sideways: main screen
-- `002.png` sideways: Settings
-- `003.png` sideways: Settings › Plenty Connect
-  - Plenty Connect: opened Plenty Connect
-- `004.png` sideways: Settings › Plenty Connect › Paste a join link (over the page)
-  - Paste a join link: opened a dialog
-- `005.png` sideways: Settings › Other ways to sync
-  - Other ways to sync: opened Other ways to sync
-- `006.png` sideways: Settings › Other ways to sync › Sync with another device, Off
-  - Sync with another device, Off: opened Sync with another device
-- `007.png` sideways: Settings › Other ways to sync › Sync with another device, Off › Pair a device
-  - Pair a device: opened Pair a device
-- `008.png` sideways: Settings › Other ways to sync › Sync through a folder, Off
-  - Sync through a folder, Off: opened Sync through a folder
-  - Choose folder, None: opened another app or Android's own screen
-- `009.png` sideways: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
-  - Lock the sync files, With the backup password: opened a dialog
-- `010.png` sideways: Settings › Your data
-  - Your data: opened Your data
-  - Choose what to export: opened another app or Android's own screen
-  - Choose what to import: opened another app or Android's own screen
-- `011.png` sideways: Settings › Your data › Transfer between devices
-  - Transfer between devices: opened Move your data
-  - Save to a folder: opened another app or Android's own screen
-  - Share: opened another app or Android's own screen
-- `012.png` sideways: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
-  - Send to a device nearby: opened a dialog
-  - From a file: did nothing on screen
-  - Scan another device's code: opened another app or Android's own screen
-  - Save prices as a spreadsheet: opened another app or Android's own screen
-- `013.png` sideways: Settings › Your data › What's stored (over the page)
-  - What's stored: opened a dialog
-- `014.png` sideways: Settings › Backups
-  - Backups: opened Backups
-  - Backup folder, Not chosen: opened another app or Android's own screen
-- `015.png` sideways: Settings › Backups › Password for backups (switched)
-  - Password for backups: switched on, then back
-- `016.png` sideways: Settings › Backups › Cancel (over the page)
-  - Cancel: changed the page
-  - Back up now, 7 minutes ago: opened another app or Android's own screen
-- `017.png` sideways: Settings › Watching
+- `002.png` sideways: the Archive tab
+  - Archive tab: pictured
+- `003.png` sideways: the Settings tab
+  - Settings tab: pictured
+- `004.png` sideways: Settings
+  - Plenty Connect: did nothing on screen
+- `005.png` sideways: Settings › Watching
   - Watching: opened Watching
-- `018.png` sideways: Settings › Watching › Check prices now (over the page)
+- `006.png` sideways: Settings › Watching › Check prices now (over the page)
   - Check prices now: changed the page
-- `019.png` sideways: Settings › Watching › Sort (over the page)
+- `007.png` sideways: Settings › Watching › Sort (over the page)
   - Sort: opened a dialog
-- `020.png` sideways: Settings › Watching › All (switched)
+- `008.png` sideways: Settings › Watching › All (switched)
   - All: switched on, then back
-- `021.png` sideways: Settings › Watching › Dropped (switched)
+- `009.png` sideways: Settings › Watching › Dropped (switched)
   - Dropped: switched on, then back
-- `022.png` sideways: Settings › Watching › On sale (switched)
+- `010.png` sideways: Settings › Watching › On sale (switched)
   - On sale: switched on, then back
-- `023.png` sideways: Settings › Watching › Went up (switched)
+- `011.png` sideways: Settings › Watching › Went up (switched)
   - Went up: switched on, then back
-- `024.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449
-  - Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449: opened Headphones
-- `025.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › Edit
+- `012.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449
+  - Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449: opened Headphones
+- `013.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Edit
   - Edit: opened Edit
-- `026.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › More (over the page)
+- `014.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › More (over the page)
   - More: opened a dialog
-- `027.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › 30 days (switched)
+- `015.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › 30 days (switched)
   - 30 days: switched (no change shown), then back
-- `028.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › 3 months (switched)
+- `016.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › 3 months (switched)
   - 3 months: switched on, then back
-- `029.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › All (switched)
+- `017.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › All (switched)
   - All: switched on, then back
-- `030.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › The Good Guys. AUD $399. The page is gone. On sale, was AUD $449. Checked today, 2:52 pm (over the page)
-  - The Good Guys. AUD $399. The page is gone. On sale, was AUD $449. Checked today, 2:52 pm: opened a dialog
-- `031.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › JB Hi-Fi. AUD $429. The page is gone. Checked today, 2:52 pm (over the page)
-  - JB Hi-Fi. AUD $429. The page is gone. Checked today, 2:52 pm: opened a dialog
-- `032.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › Add a shop
+- `018.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › The Good Guys. $399. The page is gone. On sale, was $449. Checked today, 7:20 am (over the page)
+  - The Good Guys. $399. The page is gone. On sale, was $449. Checked today, 7:20 am: opened a dialog
+- `019.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › JB Hi-Fi. $429. The page is gone. Checked today, 7:20 am (over the page)
+  - JB Hi-Fi. $429. The page is gone. Checked today, 7:20 am: opened a dialog
+- `020.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Add a shop
   - Add a shop: opened Edit
-- `033.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › It drops to my price (switched)
+- `021.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `034.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › Cancel (over the page)
+- `022.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Cancel (over the page)
   - Cancel: changed the page
-- `035.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › It goes on sale (switched)
+- `023.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `036.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › Any price changes (switched)
+- `024.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Any price changes (switched)
   - Any price changes: switched on, then back
-- `037.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › It's the lowest yet (switched)
+- `025.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `038.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › It's back in stock (switched)
+- `026.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `039.png` sideways: Settings › Watching › Headphones. AUD $399. The Good Guys · best of 2 shops. On sale, was AUD $449 › I bought it (over the page)
+- `027.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › I bought it (over the page)
   - I bought it: opened a dialog
-- `040.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday
-  - Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday: opened Laptop
-- `041.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Edit
-  - Edit: opened Edit
-- `042.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › More (over the page)
-  - More: opened a dialog
-- `043.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `044.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › 3 months (switched)
-  - 3 months: switched on, then back
-- `045.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › All (switched)
-  - All: switched on, then back
-- `046.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › JB Hi-Fi. AUD $1,299. The page is gone. On sale, was AUD $1,449. Checked today, 2:52 pm (over the page)
-  - JB Hi-Fi. AUD $1,299. The page is gone. On sale, was AUD $1,449. Checked today, 2:52 pm: opened a dialog
-- `047.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Harvey Norman. AUD $1,349. The page is gone. Checked today, 2:52 pm (over the page)
-  - Harvey Norman. AUD $1,349. The page is gone. Checked today, 2:52 pm: opened a dialog
-- `048.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › The Good Guys. AUD $1,399. The page is gone. On sale, was AUD $1,499. Checked today, 2:52 pm (over the page)
-  - The Good Guys. AUD $1,399. The page is gone. On sale, was AUD $1,499. Checked today, 2:52 pm: opened a dialog
-- `049.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Add a shop
-  - Add a shop: opened Edit
-- `050.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It drops to my price. AUD $1,250 (switched)
-  - It drops to my price. AUD $1,250: switched on, then back
-- `051.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Cancel (over the page)
-  - Cancel: changed the page
-- `052.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `053.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Save (over the page)
-  - Save: changed the page
-- `054.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `055.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `056.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `057.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `058.png` sideways: Settings › Watching › Laptop. AUD $1,299. JB Hi-Fi · best of 3 shops. Down AUD $50 yesterday › I bought it (over the page)
-  - I bought it: opened a dialog
-- `059.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday
-  - Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday: opened Coffee machine
-- `060.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Edit
-  - Edit: opened Edit
-- `061.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › More (over the page)
-  - More: opened a dialog
-- `062.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `063.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › 3 months (switched)
-  - 3 months: switched on, then back
-- `064.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › All (switched)
-  - All: switched on, then back
-- `065.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Harvey Norman. AUD $649. The page is gone. Checked today, 2:52 pm (over the page)
-  - Harvey Norman. AUD $649. The page is gone. Checked today, 2:52 pm: opened a dialog
-- `066.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › The Good Guys. AUD $699. The page is gone. Checked today, 2:52 pm (over the page)
-  - The Good Guys. AUD $699. The page is gone. Checked today, 2:52 pm: opened a dialog
-- `067.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Add a shop
-  - Add a shop: opened Edit
-- `068.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `069.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Cancel (over the page)
-  - Cancel: changed the page
-- `070.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `071.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `072.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `073.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `074.png` sideways: Settings › Watching › Coffee machine. AUD $649. Harvey Norman · best of 2 shops. Up AUD $30 yesterday › I bought it (over the page)
-  - I bought it: opened a dialog
-- `075.png` sideways: Settings › Watching › Add something to watch
+- `028.png` sideways: Settings › Watching › Add something to watch
   - Add something to watch: opened Add something to watch
-- `076.png` sideways: Settings › Watching › Add something to watch › Paste a link (over the page)
-  - Paste a link: changed the page
-- `077.png` sideways: Settings › Watching › Add something to watch › Add link (over the page)
-  - Add link: changed the page
-- `078.png` sideways: Settings › Watching › Add something to watch › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `079.png` sideways: Settings › Watching › Add something to watch › Cancel (over the page)
-  - Cancel: changed the page
-- `080.png` sideways: Settings › Watching › Add something to watch › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `081.png` sideways: Settings › Watching › Add something to watch › Start watching (over the page)
+- `029.png` sideways: Settings › Watching › Add something to watch › Start watching (over the page)
   - Start watching: changed the page
-- `082.png` sideways: Settings › Watching › Add something to watch › Any price changes (switched)
+- `030.png` sideways: Settings › Watching › Add something to watch › Paste a link (over the page)
+  - Paste a link: changed the page
+- `031.png` sideways: Settings › Watching › Add something to watch › Add link (over the page)
+  - Add link: changed the page
+- `032.png` sideways: Settings › Watching › Add something to watch › It drops to my price (switched)
+  - It drops to my price: switched on, then back
+- `033.png` sideways: Settings › Watching › Add something to watch › Cancel (over the page)
+  - Cancel: changed the page
+- `034.png` sideways: Settings › Watching › Add something to watch › It goes on sale (switched)
+  - It goes on sale: switched on, then back
+- `035.png` sideways: Settings › Watching › Add something to watch › Any price changes (switched)
   - Any price changes: switched on, then back
-- `083.png` sideways: Settings › Watching › Add something to watch › It's the lowest yet (switched)
+- `036.png` sideways: Settings › Watching › Add something to watch › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `084.png` sideways: Settings › Watching › Add something to watch › It's back in stock (switched)
+- `037.png` sideways: Settings › Watching › Add something to watch › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `085.png` sideways: Settings › Watching › Watching (switched)
+- `038.png` sideways: Settings › Watching › Watching (switched)
   - Watching: switched (no change shown), then back
-- `086.png` sideways: Settings › Watching › Archive
+- `039.png` sideways: Settings › Watching › Archive
   - Archive: opened Archive
-- `087.png` sideways: Settings › Watching › Archive › All (switched)
+- `040.png` sideways: Settings › Watching › Archive › All (switched)
   - All: switched (no change shown), then back
-- `088.png` sideways: Settings › Watching › Archive › Bought (switched)
+- `041.png` sideways: Settings › Watching › Archive › Bought (switched)
   - Bought: switched on, then back
-- `089.png` sideways: Settings › Watching › Archive › Stopped (switched)
+- `042.png` sideways: Settings › Watching › Archive › Stopped (switched)
   - Stopped: switched on, then back
-- `090.png` sideways: Settings › Watching › Archive › Air fryer. Harvey Norman · 22 November. Paid $139, saved $60
-  - Air fryer. Harvey Norman · 22 November. Paid $139, saved $60: opened Air fryer
-- `091.png` sideways: Settings › Watching › Archive › Vacuum. The Good Guys · 28 October. Last price AUD $499
-  - Vacuum. The Good Guys · 28 October. Last price AUD $499: opened Vacuum
-- `092.png` sideways: Settings › Watching › Archive › Watching (back to Watching)
+- `043.png` sideways: Settings › Watching › Archive › Air fryer. Harvey Norman · 23 November. Paid $139, saved $60
+  - Air fryer. Harvey Norman · 23 November. Paid $139, saved $60: opened Air fryer
+- `044.png` sideways: Settings › Watching › Archive › Watching (back to Watching)
   - Watching: closed Archive, back to Watching
   - (opened Archive again to carry on)
-- `093.png` sideways: Settings › Watching › Archive › Archive (switched)
+- `045.png` sideways: Settings › Watching › Archive › Archive (switched)
   - Archive: switched (no change shown), then back
-- `094.png` sideways: Settings › Watching › Archive › Settings
+- `046.png` sideways: Settings › Watching › Archive › Settings
   - Settings: opened Settings
-  - (came back to Watching, not Archive)
-- `095.png` sideways: Settings › Watching › Settings (back to Settings)
-  - Settings: closed Watching, back to Settings
-  - (opened Watching again to carry on)
-- `096.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800
-  - Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800: opened Dishwasher
-- `097.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Edit
+  - (came back to Settings, not Archive)
+  - (came back to Settings, not Watching)
+- `047.png` sideways: Settings › Archive
+  - Archive: opened Archive
+- `048.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499
+  - Vacuum. The Good Guys · 29 October. Last price $499: opened Vacuum
+- `049.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › Edit
   - Edit: opened Edit
-- `098.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › More (over the page)
+- `050.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › More (over the page)
   - More: opened a dialog
-- `099.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `100.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › 3 months (switched)
-  - 3 months: switched on, then back
-- `101.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › All (switched)
-  - All: switched on, then back
-- `102.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › The Good Guys. AUD $899. The page is gone. Checked today, 2:51 pm (over the page)
-  - The Good Guys. AUD $899. The page is gone. Checked today, 2:51 pm: opened a dialog
-- `103.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Harvey Norman. AUD $949. The page is gone. Checked today, 2:51 pm (over the page)
-  - Harvey Norman. AUD $949. The page is gone. Checked today, 2:51 pm: opened a dialog
-- `104.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Add a shop
+- `051.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › The Good Guys. $499. Checked today, 7:18 am (over the page)
+  - The Good Guys. $499. Checked today, 7:18 am: opened a dialog
+- `052.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › Add a shop
   - Add a shop: opened Edit
-- `105.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It drops to my price. AUD $800 (switched)
-  - It drops to my price. AUD $800: switched on, then back
-- `106.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It drops to my price (switched)
+- `053.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › Watch again (over the page)
+  - Watch again: changed the page
+- `054.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › The Good Guys. $499. The page is gone. Checked today, 7:32 am (over the page)
+  - The Good Guys. $499. The page is gone. Checked today, 7:32 am: opened a dialog
+- `055.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › It drops to my price (switched)
   - It drops to my price: switched on, then back
-- `107.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It goes on sale (switched)
+- `056.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › Cancel (over the page)
+  - Cancel: changed the page
+- `057.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `108.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › Any price changes (switched)
+- `058.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › Any price changes (switched)
   - Any price changes: switched on, then back
-- `109.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It's the lowest yet (switched)
+- `059.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `110.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › It's back in stock (switched)
+- `060.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `111.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. Waiting for AUD $800 › I bought it (over the page)
+- `061.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › I bought it (over the page)
   - I bought it: opened a dialog
-- `112.png` sideways: Settings › Watching › Dishwasher. AUD $899. The Good Guys · best of 2 shops. No change
-  - Dishwasher. AUD $899. The Good Guys · best of 2 shops. No change: opened Dishwasher
-- `113.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone
-  - Robot vacuum. JB Hi-Fi. The page is gone: opened Robot vacuum
-- `114.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › Edit
-  - Edit: opened Edit
-- `115.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › More (over the page)
-  - More: opened a dialog
-- `116.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › JB Hi-Fi. The page is gone. Checked today, 2:52 pm (over the page)
-  - JB Hi-Fi. The page is gone. Checked today, 2:52 pm: opened a dialog
-- `117.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › Add a shop
-  - Add a shop: opened Edit
-- `118.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `119.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `120.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `121.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `122.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `123.png` sideways: Settings › Watching › Robot vacuum. JB Hi-Fi. The page is gone › I bought it (over the page)
-  - I bought it: opened a dialog
-  - (came back to , not Settings)
+  - (came back to Watching, not Settings)
