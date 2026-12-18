@@ -1,9 +1,9 @@
 # screens-rust-tablet: success
 
-- commit: be401f80697004c5892a5a293bcc4cd8a8db2981
+- commit: c9a6078c3867fa6ddccb55680b2eee03a0ae5165
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50375617356
-- time: 2026-12-18T21:12:46Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50397125281
+- time: 2026-12-18T23:01:17Z
 
 ## Errors
 ```
@@ -41,7 +41,7 @@ walk: tablet: Settings › Price checks
 walk: tablet: Settings › Price checks › Check prices, Every 24 hours
 walk: tablet: Settings › Price checks › At about, 7:00 am
 walk: tablet: Settings › Price checks › Only on Wi-Fi
-walk: tablet: Settings › Price checks › Last full check, Checked today, 8:35 pm
+walk: tablet: Settings › Price checks › Last full check, Checked today, 10:23 pm
 walk: tablet: Settings › Shops
 walk: tablet: Settings › Shops › Check this shop, Harvey Norman. Working
 walk: tablet: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now

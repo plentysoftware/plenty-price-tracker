@@ -68,7 +68,7 @@ The app's language: en-AU.
   - At about, 7:00 am: opened a list of 13 choices
 - `027.png` tablet: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 8:35 pm: did nothing on screen
+  - Last full check, Checked today, 10:23 pm: did nothing on screen
 - `028.png` tablet: Settings › Shops
   - Shops: opened Shops
 - `029.png` tablet: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
