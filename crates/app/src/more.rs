@@ -86,7 +86,20 @@ fn ctx_with(_st: &Ui, phone: &dyn AppPhone, k: &pricetracker_logic::keep::Kept) 
 /// Opens Settings at its main page (the third tab).
 pub fn open_settings(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone) {
     st.nav = Nav::default();
-    win.set_screen(1);
+    if win.get_screen() == 1 {
+        // the Settings tab tapped while on it: Settings starts again at its top, as a tab tapped twice does (it
+        // stayed where it was scrolled to, so its first rows, Plenty Connect among them, were out of sight; the
+        // screens check's sideways walk)
+        win.set_screen(0);
+        let weak = win.as_weak();
+        slint::Timer::single_shot(std::time::Duration::from_millis(30), move || {
+            if let Some(win) = weak.upgrade() {
+                win.set_screen(1);
+            }
+        });
+    } else {
+        win.set_screen(1);
+    }
     show_settings(win, st, phone);
 }
 
