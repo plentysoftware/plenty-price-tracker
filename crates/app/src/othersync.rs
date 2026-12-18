@@ -290,8 +290,6 @@ fn on_folder_page(st: &Ui) -> bool {
 /// An action on Other ways to sync's pages. True when it was one of these.
 pub(crate) fn action(win: &TrackerWindow, st: &mut Ui, phone: &dyn AppPhone, id: &str) -> bool {
     match id {
-        "open_phone" => open(win, st, phone, settings::PHONE),
-        "open_folder" => open(win, st, phone, settings::FOLDER),
         "pair" => open(win, st, phone, "pair"),
         "phone_sync_now" | "folder_sync_now" => sync_now(win, st, phone),
         "pair_show" => pair_show(phone),

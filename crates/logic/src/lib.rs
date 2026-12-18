@@ -55,7 +55,7 @@ pub const APP: &str = pricetracker::APP;
 /// The app's ID.
 pub const APP_ID: &str = "org.plentysoftware.pricetracker";
 /// The version.
-pub const VERSION: &str = "0.21.0";
+pub const VERSION: &str = "0.22.0";
 /// The app's page on GitHub (Help, Send feedback, About).
 pub const REPO: &str = "https://github.com/plentysoftware/plenty-price-tracker";
 
