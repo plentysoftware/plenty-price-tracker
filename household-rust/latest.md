@@ -1,34 +1,15 @@
-# household-rust: success
+# household-rust: cancelled
 
-- commit: be401f80697004c5892a5a293bcc4cd8a8db2981
+- commit: c9a6078c3867fa6ddccb55680b2eee03a0ae5165
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50375617311
-- time: 2026-12-18T21:18:47Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50397125215
+- time: 2026-12-18T23:03:04Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-walk: normal: Settings › Plenty Software
-82 screenshots, 0 problems: out/report.md
-walk: normal: Settings › Plenty Connect
-walk: normal: Settings › Plenty Connect › Sync now
-walk: normal: Settings › Plenty Connect › Sync in the background, Every 15 minutes
-walk: normal: Settings › Plenty Connect › Encrypted link, On
-walk: normal: Settings › Plenty Connect › What you watch and the archive
-walk: normal: Settings › Plenty Connect › Settings
-walk: normal: Settings › Other ways to sync
-walk: normal: Settings › Other ways to sync › Sync with another device, Off
-walk: normal: Settings › Other ways to sync › Sync with another device, Off › Pair a device
-walk: normal: Settings › Other ways to sync › Sync through a folder, Off
-walk: normal: Settings › Other ways to sync › Sync through a folder, Off › Choose folder, None
-walk: normal: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password
-walk: normal: Settings › Your data
-walk: normal: Settings › Your data › Choose what to export
-walk: normal: Settings › Your data › Choose what to import
-walk: normal: Settings › Your data › Transfer between devices
-walk: normal: Settings › Your data › Transfer between devices › Save to a folder
 walk: normal: Settings › Your data › Transfer between devices › Share
 walk: normal: Settings › Your data › Transfer between devices › Send to a device nearby
 walk: normal: Settings › Your data › Transfer between devices › From a file
@@ -44,7 +25,7 @@ walk: normal: Settings › Price checks
 walk: normal: Settings › Price checks › Check prices, Every 24 hours
 walk: normal: Settings › Price checks › At about, 7:00 am
 walk: normal: Settings › Price checks › Only on Wi-Fi
-walk: normal: Settings › Price checks › Last full check, Checked today, 8:38 pm
+walk: normal: Settings › Price checks › Last full check, Checked today, 10:15 pm
 walk: normal: Settings › Shops
 walk: normal: Settings › Notifications
 walk: normal: Settings › Notifications › It goes on sale
@@ -89,18 +70,15 @@ walk: normal: Settings › Accessibility › Messages stay longer. Short message
 walk: normal: Settings › Accessibility › Messages stay longer
 walk: normal: Settings › Accessibility › Phone's accessibility settings
 walk: normal: Settings › Language and region
-walk: normal: Settings › Language and region › Language, English
-walk: normal: Settings › Language and region › Region, As the phone: Australia
-walk: normal: Settings › Language and region › Format
-walk: normal: Settings › Language and region › Format › Units, Region default: Metric
-walk: normal: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
-walk: normal: Settings › Language and region › Format › Currency, Region default: AUD
-walk: normal: Settings › Language and region › Format › Thousands marks, $1,234.00
-walk: normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: normal: Settings › Language and region › Format › Date format, Region default: 18/12/2026
-walk: normal: Settings › Language and region › Format › Time format, Region default: 12-hour
-walk: normal: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: normal: Settings › Format
+walk: normal: Settings › Format › Units, Region default: Metric
+walk: normal: Settings › Format › Temperature, Region default: Celsius (°C)
+walk: normal: Settings › Format › Currency, Region default: AUD
+walk: normal: Settings › Format › Thousands marks, $1,234.00
+walk: normal: Settings › Format › Energy, Region default: Kilojoules (kJ)
+walk: normal: Settings › Format › Date format, Region default: 18/12/2026
+walk: normal: Settings › Format › Time format, Region default: 12-hour
+walk: normal: Settings › Format › First day of the week, Region default: Monday
 walk: normal: Settings › Privacy and security
 walk: normal: Settings › Privacy and security › App lock, Off
 walk: normal: Settings › Privacy and security › Hide from screenshots
@@ -129,5 +107,27 @@ walk: normal: Settings › About › What's new
 walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
-86 screenshots, 0 problems: out-reinstall/report.md
+82 screenshots, 0 problems: out/report.md
+walk: normal: Settings › Plenty Connect
+walk: normal: Settings › Plenty Connect › Sync now
+walk: normal: Settings › Plenty Connect › Sync in the background, Every 15 minutes
+walk: normal: Settings › Plenty Connect › Encrypted link, On
+walk: normal: Settings › Plenty Connect › What you watch and the archive
+walk: normal: Settings › Plenty Connect › Settings
+walk: normal: Settings › Other ways to sync
+walk: normal: Settings › Other ways to sync › Sync with another device, Off
+walk: normal: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+walk: normal: Settings › Other ways to sync › Sync through a folder, Off
+walk: normal: Settings › Other ways to sync › Sync through a folder, Off › Choose folder, None
+walk: normal: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password
+walk: normal: Settings › Your data
+walk: normal: Settings › Your data › Choose what to export
+walk: normal: Settings › Your data › Choose what to import
+walk: normal: Settings › Your data › Transfer between devices
+walk: normal: Settings › Your data › Transfer between devices › Save to a folder
+walk: normal: Settings › Your data › Transfer between devices › Share
+walk: normal: Settings › Your data › Transfer between devices › Send to a device nearby
+walk: normal: Settings › Your data › Transfer between devices › From a file
+walk: normal: Settings › Your data › Save prices as a spreadsheet
+walk: normal: Settings › Your data › What's stored
 ```
