@@ -2,7 +2,7 @@
 
 ## Problems
 
-- sideways: the walk didn't come back to Settings (it ended on another app)
+- sideways: Settings › Plenty Connect has no Join Plenty Connect (Plenty Core 0.33.0's one join flow) (picture 001.png)
 
 The app's language: en-AU.
 
@@ -10,128 +10,184 @@ The app's language: en-AU.
 
 ## sideways
 
-- `001.png` sideways: main screen
-- `002.png` sideways: the Archive tab
+  - PROBLEM: sideways: Settings › Plenty Connect has no Join Plenty Connect (Plenty Core 0.33.0's one join flow) (picture 001.png)
+- `002.png` sideways: main screen
+- `003.png` sideways: the Archive tab
   - Archive tab: pictured
-- `003.png` sideways: the Settings tab
+- `004.png` sideways: the Settings tab
   - Settings tab: pictured
-- `004.png` sideways: Settings
+- `005.png` sideways: Settings
   - Plenty Connect: did nothing on screen
-- `005.png` sideways: Settings › Watching
-  - Watching: opened Watching
-- `006.png` sideways: Settings › Watching › Check prices now (over the page)
-  - Check prices now: changed the page
-- `007.png` sideways: Settings › Watching › Sort (over the page)
-  - Sort: opened a dialog
-- `008.png` sideways: Settings › Watching › All (switched)
-  - All: switched on, then back
-- `009.png` sideways: Settings › Watching › Dropped (switched)
-  - Dropped: switched on, then back
-- `010.png` sideways: Settings › Watching › On sale (switched)
-  - On sale: switched on, then back
-- `011.png` sideways: Settings › Watching › Went up (switched)
-  - Went up: switched on, then back
-- `012.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449
-  - Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449: opened Headphones
-- `013.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Edit
-  - Edit: opened Edit
-- `014.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › More (over the page)
-  - More: opened a dialog
-- `015.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › 30 days (switched)
-  - 30 days: switched (no change shown), then back
-- `016.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › 3 months (switched)
-  - 3 months: switched on, then back
-- `017.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › All (switched)
-  - All: switched on, then back
-- `018.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › The Good Guys. $399. The page is gone. On sale, was $449. Checked today, 7:20 am (over the page)
-  - The Good Guys. $399. The page is gone. On sale, was $449. Checked today, 7:20 am: opened a dialog
-- `019.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › JB Hi-Fi. $429. The page is gone. Checked today, 7:20 am (over the page)
-  - JB Hi-Fi. $429. The page is gone. Checked today, 7:20 am: opened a dialog
-- `020.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Add a shop
-  - Add a shop: opened Edit
-- `021.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `022.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Cancel (over the page)
+- `006.png` sideways: Settings › Other ways to sync
+  - Other ways to sync: opened Other ways to sync
+- `007.png` sideways: Settings › Other ways to sync › Sync with another device, Off
+  - Sync with another device, Off: opened Sync with another device
+- `008.png` sideways: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+  - Pair a device: opened Pair a device
+- `009.png` sideways: Settings › Other ways to sync › Sync through a folder, Off
+  - Sync through a folder, Off: opened Sync through a folder
+  - Choose folder, None: opened another app or Android's own screen
+  - Lock the sync files, With the backup password: did nothing on screen
+- `010.png` sideways: Settings › Your data
+  - Your data: opened Your data
+  - Choose what to export: did nothing on screen
+  - Choose what to import: opened another app or Android's own screen
+  - Transfer between devices: did nothing on screen
+  - Save prices as a spreadsheet: opened another app or Android's own screen
+- `011.png` sideways: Settings › Your data › What's stored (over the page)
+  - What's stored: opened a dialog
+- `012.png` sideways: Settings › Backups
+  - Backups: opened Backups
+  - Backup folder, Not chosen: opened another app or Android's own screen
+- `013.png` sideways: Settings › Backups › Password for backups (switched)
+  - Password for backups: switched on, then back
+- `014.png` sideways: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
-- `023.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It goes on sale (switched)
+  - Back up now, 7 minutes ago: opened another app or Android's own screen
+- `015.png` sideways: Settings › Recycle bin
+  - Recycle bin: opened Recycle bin
+- `016.png` sideways: Settings › Recycle bin › Use the recycle bin (switched)
+  - Use the recycle bin: switched on, then back
+  - Price checks: did nothing on screen
+- `017.png` sideways: Settings › Shops
+  - Shops: opened Shops
+- `018.png` sideways: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
+  - Check this shop, Harvey Norman. Working: switched on, then back
+- `019.png` sideways: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now (switched)
+  - Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now: switched on, then back
+- `020.png` sideways: Settings › Shops › Check this shop, The Good Guys. Working (switched)
+  - Check this shop, The Good Guys. Working: switched on, then back
+- `021.png` sideways: Settings › Notifications
+  - Notifications: opened Notifications
+- `022.png` sideways: Settings › Notifications › It goes on sale (switched)
   - It goes on sale: switched on, then back
-- `024.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › Any price changes (switched)
+- `023.png` sideways: Settings › Notifications › Any price changes (switched)
   - Any price changes: switched on, then back
-- `025.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It's the lowest yet (switched)
+- `024.png` sideways: Settings › Notifications › It's the lowest yet (switched)
   - It's the lowest yet: switched on, then back
-- `026.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › It's back in stock (switched)
+- `025.png` sideways: Settings › Notifications › It's back in stock (switched)
   - It's back in stock: switched on, then back
-- `027.png` sideways: Settings › Watching › Headphones. $399. The Good Guys · best of 2 shops. On sale, was $449 › I bought it (over the page)
-  - I bought it: opened a dialog
-- `028.png` sideways: Settings › Watching › Add something to watch
-  - Add something to watch: opened Add something to watch
-- `029.png` sideways: Settings › Watching › Add something to watch › Start watching (over the page)
-  - Start watching: changed the page
-- `030.png` sideways: Settings › Watching › Add something to watch › Paste a link (over the page)
-  - Paste a link: changed the page
-- `031.png` sideways: Settings › Watching › Add something to watch › Add link (over the page)
-  - Add link: changed the page
-- `032.png` sideways: Settings › Watching › Add something to watch › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `033.png` sideways: Settings › Watching › Add something to watch › Cancel (over the page)
-  - Cancel: changed the page
-- `034.png` sideways: Settings › Watching › Add something to watch › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `035.png` sideways: Settings › Watching › Add something to watch › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `036.png` sideways: Settings › Watching › Add something to watch › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `037.png` sideways: Settings › Watching › Add something to watch › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `038.png` sideways: Settings › Watching › Watching (switched)
-  - Watching: switched (no change shown), then back
-- `039.png` sideways: Settings › Watching › Archive
-  - Archive: opened Archive
-- `040.png` sideways: Settings › Watching › Archive › All (switched)
-  - All: switched (no change shown), then back
-- `041.png` sideways: Settings › Watching › Archive › Bought (switched)
-  - Bought: switched on, then back
-- `042.png` sideways: Settings › Watching › Archive › Stopped (switched)
-  - Stopped: switched on, then back
-- `043.png` sideways: Settings › Watching › Archive › Air fryer. Harvey Norman · 23 November. Paid $139, saved $60
-  - Air fryer. Harvey Norman · 23 November. Paid $139, saved $60: opened Air fryer
-- `044.png` sideways: Settings › Watching › Archive › Watching (back to Watching)
-  - Watching: closed Archive, back to Watching
-  - (opened Archive again to carry on)
-- `045.png` sideways: Settings › Watching › Archive › Archive (switched)
-  - Archive: switched (no change shown), then back
-- `046.png` sideways: Settings › Watching › Archive › Settings
-  - Settings: opened Settings
-  - (came back to Settings, not Archive)
-  - (came back to Settings, not Watching)
-- `047.png` sideways: Settings › Archive
-  - Archive: opened Archive
-- `048.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499
-  - Vacuum. The Good Guys · 29 October. Last price $499: opened Vacuum
-- `049.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › Edit
-  - Edit: opened Edit
-- `050.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › More (over the page)
-  - More: opened a dialog
-- `051.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › The Good Guys. $499. Checked today, 7:18 am (over the page)
-  - The Good Guys. $499. Checked today, 7:18 am: opened a dialog
-- `052.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › Add a shop
-  - Add a shop: opened Edit
-- `053.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › Watch again (over the page)
-  - Watch again: changed the page
-- `054.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › The Good Guys. $499. The page is gone. Checked today, 7:32 am (over the page)
-  - The Good Guys. $499. The page is gone. Checked today, 7:32 am: opened a dialog
-- `055.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › It drops to my price (switched)
-  - It drops to my price: switched on, then back
-- `056.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › Cancel (over the page)
-  - Cancel: changed the page
-- `057.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › It goes on sale (switched)
-  - It goes on sale: switched on, then back
-- `058.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › Any price changes (switched)
-  - Any price changes: switched on, then back
-- `059.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › It's the lowest yet (switched)
-  - It's the lowest yet: switched on, then back
-- `060.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › It's back in stock (switched)
-  - It's back in stock: switched on, then back
-- `061.png` sideways: Settings › Archive › Vacuum. The Good Guys · 29 October. Last price $499 › I bought it (over the page)
-  - I bought it: opened a dialog
-  - (came back to Watching, not Settings)
+- `026.png` sideways: Settings › Notifications › All in one notification (switched)
+  - All in one notification: switched on, then back
+- `027.png` sideways: Settings › Notifications › Quiet time (switched)
+  - Quiet time: switched on, then back
+- `028.png` sideways: Settings › Notifications › From, 9:00 pm (over the page)
+  - From, 9:00 pm: opened a dialog
+  - Until, 7:00 am: did nothing on screen
+- `029.png` sideways: Settings › Notifications › When a price can't be read (switched)
+  - When a price can't be read: switched on, then back
+  - Notification settings: did nothing on screen
+  - Permissions: did nothing on screen
+- `030.png` sideways: Settings › Make it yours
+  - Make it yours: opened Make it yours
+  - Add the Watching widget: opened another app or Android's own screen
+  - Widget style, Match the app: did nothing on screen
+- `031.png` sideways: Settings › Make it yours › Theme, Follow phone (over the page)
+  - Theme, Follow phone: opened a dialog
+- `032.png` sideways: Settings › Make it yours › App colour (a list of 10)
+  - App colour: opened a list of 10 choices
+- `033.png` sideways: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `034.png` sideways: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `035.png` sideways: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+- `036.png` sideways: Settings › Make it yours › Corners, Round (over the page)
+  - Corners, Round: opened a dialog
+- `037.png` sideways: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+- `038.png` sideways: Settings › Make it yours › Names under the tabs, Always (over the page)
+  - Names under the tabs, Always: opened a dialog
+- `039.png` sideways: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `040.png` sideways: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `041.png` sideways: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched (no change shown), then back
+- `042.png` sideways: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched (no change shown), then back
+- `043.png` sideways: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `044.png` sideways: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `045.png` sideways: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `046.png` sideways: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `047.png` sideways: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `048.png` sideways: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `049.png` sideways: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `050.png` sideways: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `051.png` sideways: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched (no change shown), then back
+- `052.png` sideways: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `053.png` sideways: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: did nothing on screen
+- `054.png` sideways: Settings › Language and region
+  - Language and region: opened Language and region
+- `055.png` sideways: Settings › Language and region › Language, English (over the page)
+  - Language, English: opened a dialog
+- `056.png` sideways: Settings › Language and region › Region, As the phone: Australia (over the page)
+  - Region, As the phone: Australia: opened a dialog
+- `057.png` sideways: Settings › Language and region › Format
+  - Format: opened Format
+- `058.png` sideways: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+  - Temperature, Region default: Celsius (°C): did nothing on screen
+- `059.png` sideways: Settings › Language and region › Format › Currency, Region default: AUD (over the page)
+  - Currency, Region default: AUD: opened a dialog
+- `060.png` sideways: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `061.png` sideways: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `062.png` sideways: Settings › Language and region › Format › Date format, Region default: 18/12/2026 (over the page)
+  - Date format, Region default: 18/12/2026: opened a dialog
+  - Time format, Region default: 12-hour: did nothing on screen
+- `063.png` sideways: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `064.png` sideways: Settings › Format
+  - Format: opened Format
+- `065.png` sideways: Settings › Privacy and security
+  - Privacy and security: opened Privacy and security
+- `066.png` sideways: Settings › Privacy and security › App lock, Off (a list of 12)
+  - App lock, Off: opened a list of 12 choices
+- `067.png` sideways: Settings › Privacy and security › Hide from screenshots (switched)
+  - Hide from screenshots: switched on, then back
+- `068.png` sideways: Settings › Privacy and security › Product pictures (switched)
+  - Product pictures: switched (no change shown), then back
+- `069.png` sideways: Settings › Privacy and security › Offline mode (switched)
+  - Offline mode: switched on, then back
+  - Use a proxy or Tor, Off: did nothing on screen
+- `070.png` sideways: Settings › Privacy and security › What this app sent. Nothing this month
+  - What this app sent. Nothing this month: opened What this app sent
+- `071.png` sideways: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched on, then back
+- `072.png` sideways: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched on, then back
+- `073.png` sideways: Settings › Help
+  - Help: opened Help
+  - How does Price Tracker read a price?: did nothing on screen
+  - Why does a shop say No price yet?: did nothing on screen
+  - When are prices checked?: did nothing on screen
+  - How do I get told when the price drops?: did nothing on screen
+  - Do my things go to my other phone?: did nothing on screen
+  - Is it really free? What's the catch?: did nothing on screen
+  - Do I need a server or an account?: did nothing on screen
+  - How do I keep my things safe?: did nothing on screen
+  - How do I get updates?: did nothing on screen
+  - More help on the web: opened another app or Android's own screen
+- `074.png` sideways: Settings › About
+  - About: opened About
+  - App version, 0.22.0: did nothing on screen
+  - Core version, 0.33.0: did nothing on screen
+  - Made by, Plenty Software: opened another app or Android's own screen
+  - What's new: did nothing on screen
+  - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
+  - Privacy: opened another app or Android's own screen
+  - Plenty Software: opened another app or Android's own screen
