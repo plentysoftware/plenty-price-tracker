@@ -65,7 +65,7 @@ The app's language: en-AU.
   - At about, 7:00 am: opened a dialog
 - `025.png` dark: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 12:10 am: did nothing on screen
+  - Last full check, Checked today, 1:21 am: did nothing on screen
 - `026.png` dark: Settings › Shops
   - Shops: opened Shops
 - `027.png` dark: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
@@ -111,7 +111,7 @@ The app's language: en-AU.
 - `044.png` dark: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
 - `045.png` dark: Settings › Make it yours › Same colours in every Plenty app (switched)
-  - Same colours in every Plenty app: switched (no change shown), then back
+  - Same colours in every Plenty app: switched on, then back
 - `046.png` dark: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
 - `047.png` dark: Settings › Make it yours › Corners, Round (over the page)
