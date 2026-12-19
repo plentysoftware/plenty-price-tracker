@@ -42,7 +42,7 @@ The app's language: en-AU.
   - Password for backups: switched on, then back
 - `017.png` large-text: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
-  - Back up now, 6 minutes ago: opened another app or Android's own screen
+  - Back up now, 7 minutes ago: opened another app or Android's own screen
 - `018.png` large-text: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `019.png` large-text: Settings › Recycle bin › Use the recycle bin (switched)
@@ -130,16 +130,33 @@ The app's language: en-AU.
   - Thousands marks, $1,234.00: opened a dialog
 - `056.png` large-text: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `057.png` large-text: Settings › Language and region › Format › Date format, Region default: 18/12/2026 (over the page)
-  - Date format, Region default: 18/12/2026: opened a dialog
+- `057.png` large-text: Settings › Language and region › Format › Date format, Region default: 19/12/2026 (over the page)
+  - Date format, Region default: 19/12/2026: opened a dialog
 - `058.png` large-text: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
 - `059.png` large-text: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
   - First day of the week, Region default: Monday: opened a dialog
 - `060.png` large-text: Settings › Format
   - Format: opened Format
-  - Privacy and security: did nothing on screen
-- `061.png` large-text: Settings › Help
+- `061.png` large-text: Settings › Privacy and security
+  - Privacy and security: opened Privacy and security
+- `062.png` large-text: Settings › Privacy and security › App lock, Off (a list of 16)
+  - App lock, Off: opened a list of 16 choices
+- `063.png` large-text: Settings › Privacy and security › Hide from screenshots (switched)
+  - Hide from screenshots: switched on, then back
+- `064.png` large-text: Settings › Privacy and security › Product pictures (switched)
+  - Product pictures: switched on, then back
+- `065.png` large-text: Settings › Privacy and security › Offline mode (switched)
+  - Offline mode: switched on, then back
+- `066.png` large-text: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+  - Use a proxy or Tor, Off: opened a dialog
+- `067.png` large-text: Settings › Privacy and security › What this app sent. Nothing this month
+  - What this app sent. Nothing this month: opened What this app sent
+- `068.png` large-text: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched on, then back
+- `069.png` large-text: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched on, then back
+- `070.png` large-text: Settings › Help
   - Help: opened Help
   - How does Price Tracker read a price?: did nothing on screen
   - Why does a shop say No price yet?: did nothing on screen
@@ -151,12 +168,12 @@ The app's language: en-AU.
   - How do I keep my things safe?: did nothing on screen
   - How do I get updates?: did nothing on screen
   - More help on the web: opened another app or Android's own screen
-- `062.png` large-text: Settings › About
+- `071.png` large-text: Settings › About
   - About: opened About
   - App version, 0.22.0: did nothing on screen
   - Core version, 0.33.0: did nothing on screen
   - Made by, Plenty Software: opened another app or Android's own screen
   - What's new: did nothing on screen
   - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
-  - Privacy: opened another app or Android's own screen
+  - Privacy: did nothing on screen
   - Plenty Software: opened another app or Android's own screen
