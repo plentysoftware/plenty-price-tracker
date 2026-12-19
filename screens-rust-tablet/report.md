@@ -53,9 +53,10 @@ The app's language: en-AU.
   - Backup folder, Not chosen: opened another app or Android's own screen
 - `020.png` tablet: Settings › Backups › Password for backups (switched)
   - Password for backups: switched on, then back
-  - Back up now, 9 minutes ago: did nothing on screen
+  - Back up now, 8 minutes ago: did nothing on screen
 - `021.png` tablet: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
+  - Back up now, 9 minutes ago: opened another app or Android's own screen
 - `022.png` tablet: Settings › Recycle bin
   - Recycle bin: opened Recycle bin
 - `023.png` tablet: Settings › Recycle bin › Use the recycle bin (switched)
@@ -68,7 +69,7 @@ The app's language: en-AU.
   - At about, 7:00 am: opened a list of 13 choices
 - `027.png` tablet: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 12:00 am: did nothing on screen
+  - Last full check, Checked today, 1:19 am: did nothing on screen
 - `028.png` tablet: Settings › Shops
   - Shops: opened Shops
 - `029.png` tablet: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
