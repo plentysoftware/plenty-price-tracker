@@ -68,7 +68,7 @@ The app's language: en-AU.
   - At about, 7:00 am: opened a list of 13 choices
 - `027.png` tablet: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 10:23 pm: did nothing on screen
+  - Last full check, Checked today, 12:00 am: did nothing on screen
 - `028.png` tablet: Settings › Shops
   - Shops: opened Shops
 - `029.png` tablet: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
@@ -172,8 +172,8 @@ The app's language: en-AU.
   - Thousands marks, $1,234.00: opened a dialog
 - `075.png` tablet: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `076.png` tablet: Settings › Language and region › Format › Date format, Region default: 18/12/2026 (a list of 9)
-  - Date format, Region default: 18/12/2026: opened a list of 9 choices
+- `076.png` tablet: Settings › Language and region › Format › Date format, Region default: 19/12/2026 (a list of 9)
+  - Date format, Region default: 19/12/2026: opened a list of 9 choices
 - `077.png` tablet: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
 - `078.png` tablet: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
