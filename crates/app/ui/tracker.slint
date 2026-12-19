@@ -790,7 +790,9 @@ export component TrackerWindow inherits PlentyWindow {
             // Settings is the third tab: its first page has no Back (Plenty Core 0.33.0)
             tab: root.settings-main;
             title: root.settings-title;
-            header: root.settings-header;
+            // Settings is a tab here, so the bottom bar takes room too: on a short (sideways) screen the app's card
+            // is left off the first page, so its first rows (Plenty Connect) show whole (19 Dec 2026)
+            header: root.settings-main && root.height < 520px ? "" : root.settings-header;
             header-line: root.settings-line;
             header-icon: root.settings-header-icon;
             has-header-icon: root.settings-has-header-icon;
