@@ -1,9 +1,9 @@
 # household-rust: success
 
-- commit: d43773009d4018a93cd6a22c053562731dc0c646
+- commit: 2e757fa85dac0b5db84376e08aadc473295a9079
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50407323348
-- time: 2026-12-19T00:44:16Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50423716453
+- time: 2026-12-19T02:34:11Z
 
 ## Errors
 ```
@@ -14,7 +14,7 @@ walk: normal: Settings › About › What's new
 walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
-86 screenshots, 0 problems: out/report.md
+82 screenshots, 0 problems: out/report.md
 walk: normal: Settings › Plenty Connect
 walk: normal: Settings › Plenty Connect › Sync now
 walk: normal: Settings › Plenty Connect › Sync in the background, Every 15 minutes
@@ -47,7 +47,7 @@ walk: normal: Settings › Price checks
 walk: normal: Settings › Price checks › Check prices, Every 24 hours
 walk: normal: Settings › Price checks › At about, 7:00 am
 walk: normal: Settings › Price checks › Only on Wi-Fi
-walk: normal: Settings › Price checks › Last full check, Checked today, 12:05 am
+walk: normal: Settings › Price checks › Last full check, Checked today, 1:56 am
 walk: normal: Settings › Shops
 walk: normal: Settings › Notifications
 walk: normal: Settings › Notifications › It goes on sale

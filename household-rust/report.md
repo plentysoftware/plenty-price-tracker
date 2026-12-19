@@ -25,7 +25,7 @@ The app's language: en-AU.
 - `009.png` normal: Settings › Plenty Connect › What you watch and the archive (switched)
   - What you watch and the archive: switched on, then back
 - `010.png` normal: Settings › Plenty Connect › Settings (switched)
-  - Settings: switched on, then back
+  - Settings: switched (no change shown), then back
 - `011.png` normal: Settings › Other ways to sync
   - Other ways to sync: opened Other ways to sync
 - `012.png` normal: Settings › Other ways to sync › Sync with another device, Off
@@ -68,7 +68,7 @@ The app's language: en-AU.
   - At about, 7:00 am: opened a dialog
 - `026.png` normal: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 11:24 pm: did nothing on screen
+  - Last full check, Checked today, 1:18 am: did nothing on screen
 - `027.png` normal: Settings › Shops
   - Shops: opened Shops
 - `028.png` normal: Settings › Notifications
@@ -148,51 +148,44 @@ The app's language: en-AU.
 - `062.png` normal: Settings › Accessibility › Messages stay longer (switched)
   - Messages stay longer: switched on, then back
   - Phone's accessibility settings: did nothing on screen
-- `063.png` normal: Settings › Language and region
-  - Language and region: opened Language and region
-- `064.png` normal: Settings › Language and region › Language, English (over the page)
-  - Language, English: opened a dialog
-- `065.png` normal: Settings › Language and region › Region, As the phone: Australia (over the page)
-  - Region, As the phone: Australia: opened a dialog
-- `066.png` normal: Settings › Language and region › Format
+  - Language and region: did nothing on screen
+- `063.png` normal: Settings › Format
   - Format: opened Format
-- `067.png` normal: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+- `064.png` normal: Settings › Format › Units, Region default: Metric (over the page)
   - Units, Region default: Metric: opened a dialog
-- `068.png` normal: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
+- `065.png` normal: Settings › Format › Temperature, Region default: Celsius (°C) (over the page)
   - Temperature, Region default: Celsius (°C): opened a dialog
-- `069.png` normal: Settings › Language and region › Format › Currency, Region default: AUD (over the page)
+- `066.png` normal: Settings › Format › Currency, Region default: AUD (over the page)
   - Currency, Region default: AUD: opened a dialog
-- `070.png` normal: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+- `067.png` normal: Settings › Format › Thousands marks, $1,234.00 (over the page)
   - Thousands marks, $1,234.00: opened a dialog
-- `071.png` normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+- `068.png` normal: Settings › Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `072.png` normal: Settings › Language and region › Format › Date format, Region default: 18/12/2026 (over the page)
-  - Date format, Region default: 18/12/2026: opened a dialog
-- `073.png` normal: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+- `069.png` normal: Settings › Format › Date format, Region default: 19/12/2026 (over the page)
+  - Date format, Region default: 19/12/2026: opened a dialog
+- `070.png` normal: Settings › Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
-- `074.png` normal: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+- `071.png` normal: Settings › Format › First day of the week, Region default: Monday (over the page)
   - First day of the week, Region default: Monday: opened a dialog
-- `075.png` normal: Settings › Format
-  - Format: opened Format
-- `076.png` normal: Settings › Privacy and security
+- `072.png` normal: Settings › Privacy and security
   - Privacy and security: opened Privacy and security
-- `077.png` normal: Settings › Privacy and security › App lock, Off (a list of 16)
+- `073.png` normal: Settings › Privacy and security › App lock, Off (a list of 16)
   - App lock, Off: opened a list of 16 choices
-- `078.png` normal: Settings › Privacy and security › Hide from screenshots (switched)
+- `074.png` normal: Settings › Privacy and security › Hide from screenshots (switched)
   - Hide from screenshots: switched on, then back
-- `079.png` normal: Settings › Privacy and security › Product pictures (switched)
+- `075.png` normal: Settings › Privacy and security › Product pictures (switched)
   - Product pictures: switched on, then back
-- `080.png` normal: Settings › Privacy and security › Offline mode (switched)
+- `076.png` normal: Settings › Privacy and security › Offline mode (switched)
   - Offline mode: switched on, then back
-- `081.png` normal: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+- `077.png` normal: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
   - Use a proxy or Tor, Off: opened a dialog
-- `082.png` normal: Settings › Privacy and security › What this app sent. Nothing this month
+- `078.png` normal: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
-- `083.png` normal: Settings › Privacy and security › Share privately (switched)
-  - Share privately: switched on, then back
-- `084.png` normal: Settings › Privacy and security › Plain file names (switched)
+- `079.png` normal: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched (no change shown), then back
+- `080.png` normal: Settings › Privacy and security › Plain file names (switched)
   - Plain file names: switched on, then back
-- `085.png` normal: Settings › Help
+- `081.png` normal: Settings › Help
   - Help: opened Help
   - How does Price Tracker read a price?: did nothing on screen
   - Why does a shop say No price yet?: did nothing on screen
@@ -204,7 +197,7 @@ The app's language: en-AU.
   - How do I keep my things safe?: did nothing on screen
   - How do I get updates?: did nothing on screen
   - More help on the web: opened another app or Android's own screen
-- `086.png` normal: Settings › About
+- `082.png` normal: Settings › About
   - About: opened About
   - App version, 0.22.0: did nothing on screen
   - Core version, 0.33.0: did nothing on screen
@@ -264,7 +257,7 @@ The app's language: en-AU.
   - Share: opened another app or Android's own screen
 - `018.png` normal: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
   - Send to a device nearby: opened a dialog
-  - From a file: did nothing on screen
+  - From a file: opened another app or Android's own screen
   - Save prices as a spreadsheet: opened another app or Android's own screen
 - `019.png` normal: Settings › Your data › What's stored (over the page)
   - What's stored: opened a dialog
@@ -285,7 +278,7 @@ The app's language: en-AU.
   - At about, 7:00 am: opened a dialog
 - `026.png` normal: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 12:05 am: did nothing on screen
+  - Last full check, Checked today, 1:56 am: did nothing on screen
 - `027.png` normal: Settings › Shops
   - Shops: opened Shops
 - `028.png` normal: Settings › Notifications
