@@ -111,7 +111,7 @@ The app's language: en-AU.
 - `044.png` normal: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
 - `045.png` normal: Settings › Make it yours › Same colours in every Plenty app (switched)
-  - Same colours in every Plenty app: switched (no change shown), then back
+  - Same colours in every Plenty app: switched on, then back
 - `046.png` normal: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
 - `047.png` normal: Settings › Make it yours › Corners, Round (over the page)
@@ -192,7 +192,7 @@ The app's language: en-AU.
 - `084.png` normal: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
 - `085.png` normal: Settings › Privacy and security › Share privately (switched)
-  - Share privately: switched on, then back
+  - Share privately: switched (no change shown), then back
 - `086.png` normal: Settings › Privacy and security › Plain file names (switched)
   - Plain file names: switched on, then back
 - `087.png` normal: Settings › Help
