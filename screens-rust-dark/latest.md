@@ -1,9 +1,9 @@
 # screens-rust-dark: success
 
-- commit: c9a6078c3867fa6ddccb55680b2eee03a0ae5165
+- commit: d43773009d4018a93cd6a22c053562731dc0c646
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50397125281
-- time: 2026-12-18T23:02:27Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50407323288
+- time: 2026-12-19T00:49:50Z
 
 ## Errors
 ```
@@ -44,7 +44,7 @@ walk: dark: Settings › Price checks
 walk: dark: Settings › Price checks › Check prices, Every 24 hours
 walk: dark: Settings › Price checks › At about, 7:00 am
 walk: dark: Settings › Price checks › Only on Wi-Fi
-walk: dark: Settings › Price checks › Last full check, Checked today, 10:24 pm
+walk: dark: Settings › Price checks › Last full check, Checked today, 12:10 am
 walk: dark: Settings › Shops
 walk: dark: Settings › Shops › Check this shop, Harvey Norman. Working
 walk: dark: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now
@@ -98,7 +98,7 @@ walk: dark: Settings › Format › Temperature, Region default: Celsius (°C)
 walk: dark: Settings › Format › Currency, Region default: AUD
 walk: dark: Settings › Format › Thousands marks, $1,234.00
 walk: dark: Settings › Format › Energy, Region default: Kilojoules (kJ)
-walk: dark: Settings › Format › Date format, Region default: 18/12/2026
+walk: dark: Settings › Format › Date format, Region default: 19/12/2026
 walk: dark: Settings › Format › Time format, Region default: 12-hour
 walk: dark: Settings › Format › First day of the week, Region default: Monday
 walk: dark: Settings › Privacy and security

@@ -65,7 +65,7 @@ The app's language: en-AU.
   - At about, 7:00 am: opened a dialog
 - `025.png` dark: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 10:24 pm: did nothing on screen
+  - Last full check, Checked today, 12:10 am: did nothing on screen
 - `026.png` dark: Settings › Shops
   - Shops: opened Shops
 - `027.png` dark: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
@@ -111,7 +111,7 @@ The app's language: en-AU.
 - `044.png` dark: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
 - `045.png` dark: Settings › Make it yours › Same colours in every Plenty app (switched)
-  - Same colours in every Plenty app: switched on, then back
+  - Same colours in every Plenty app: switched (no change shown), then back
 - `046.png` dark: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
 - `047.png` dark: Settings › Make it yours › Corners, Round (over the page)
@@ -164,8 +164,8 @@ The app's language: en-AU.
   - Thousands marks, $1,234.00: opened a dialog
 - `070.png` dark: Settings › Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `071.png` dark: Settings › Format › Date format, Region default: 18/12/2026 (over the page)
-  - Date format, Region default: 18/12/2026: opened a dialog
+- `071.png` dark: Settings › Format › Date format, Region default: 19/12/2026 (over the page)
+  - Date format, Region default: 19/12/2026: opened a dialog
 - `072.png` dark: Settings › Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
 - `073.png` dark: Settings › Format › First day of the week, Region default: Monday (over the page)
@@ -185,7 +185,7 @@ The app's language: en-AU.
 - `080.png` dark: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
 - `081.png` dark: Settings › Privacy and security › Share privately (switched)
-  - Share privately: switched (no change shown), then back
+  - Share privately: switched on, then back
 - `082.png` dark: Settings › Privacy and security › Plain file names (switched)
   - Plain file names: switched on, then back
 - `083.png` dark: Settings › Help
