@@ -1,5 +1,13 @@
 # Plenty Price Tracker: status
 
+## 0.22.0 released (19 Dec 2026)
+
+- **Released:** https://github.com/plentysoftware/plenty-price-tracker/releases/tag/v0.22.0 (pre-release, beta), from `main` 1ba63ac, Release run 50441482701.
+- **Signing:** all three APKs (arm64, armv7, x86_64) checked with `apksigner verify --print-certs`: SHA-256 `1a5e1a45d5a311f2806e65d273ced968aea737f7d70c9c5c8eb4bfe62a45d83b`, the family key.
+- **F-Droid:** in the Plenty Apps repo (`plenty-fdroid`); repo.yml 50442719331 green; https://apps.plentysoftware.org/repo/index-v1.json lists 0.22.0.
+- **Website:** plentysoftware.org deploy.yml 50444313068 green; plentysoftware.org/apps/price-tracker/ shows 0.22.0, and Price Tracker is in the apps page's Everything else group.
+- **Old releases:** 0.1.0 deleted; 0.21.0 kept as the fallback. Tags kept.
+
 ## 0.22.0 ready (18 Dec 2026, the alignment round): on Plenty Core 0.32.0, not released (the main session releases)
 - **On Plenty Core 0.33.0 (19 Dec):** submodule at v0.33.0 (b75dbcd). Join through Core's one flow (its own dialog, first open's Use Plenty Connect? and its welcome back are gone; plentyconnect://join links open it with the link in its box); Help and Send feedback pages; the privacy round; ChoiceDialog; Settings, the third tab, has no Back on its first page (`SettingsPage { tab }`), and tapping it again starts Settings at its top; a thing beside Watching's list on wide screens. Household now walks again after a reinstall with a new code (first walk's problems kept): **green at be401f8 (50375617311)**. One debug key. Sideways: the app card is left off the Settings tab on a short screen, so Plenty Connect shows whole. Runs: **all green at 2e757fa** (Build 50423716461, Screens 50423716479, Household 50423716453). Ready to release; the push to `main` is Declan's call (the permission check refused it, 19 Dec).
 - **Paused (18 Dec, heat):** 478ef8b: Build 50245871427 green; Household 50245871377 red (the Core walker item above, fixed in Core's `core-0320` for v0.32.0); Screens 50245871321 was queued. Next: when v0.32.0 is out, point the submodule at it and run again.
