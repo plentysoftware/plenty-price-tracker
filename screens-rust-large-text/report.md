@@ -56,107 +56,115 @@ The app's language: en-AU.
   - Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now: switched on, then back
 - `023.png` large-text: Settings › Shops › Check this shop, The Good Guys. Working (switched)
   - Check this shop, The Good Guys. Working: switched (no change shown), then back
-  - Notifications: did nothing on screen
-- `024.png` large-text: Settings › Permissions
-  - Permissions: opened Permissions
-  - Notifications, Allowed: did nothing on screen
-  - Camera, Not allowed: opened another app or Android's own screen
-  - App permissions: did nothing on screen
-- `025.png` large-text: Settings › Make it yours
+- `024.png` large-text: Settings › Notifications
+  - Notifications: opened Notifications
+- `025.png` large-text: Settings › Notifications › It goes on sale (switched)
+  - It goes on sale: switched on, then back
+- `026.png` large-text: Settings › Notifications › Any price changes (switched)
+  - Any price changes: switched on, then back
+- `027.png` large-text: Settings › Notifications › It's the lowest yet (switched)
+  - It's the lowest yet: switched on, then back
+- `028.png` large-text: Settings › Notifications › It's back in stock (switched)
+  - It's back in stock: switched on, then back
+- `029.png` large-text: Settings › Notifications › All in one notification (switched)
+  - All in one notification: switched on, then back
+- `030.png` large-text: Settings › Notifications › Quiet time (switched)
+  - Quiet time: switched on, then back
+- `031.png` large-text: Settings › Notifications › From, 9:00 pm (over the page)
+  - From, 9:00 pm: opened a dialog
+- `032.png` large-text: Settings › Notifications › Until, 7:00 am (over the page)
+  - Until, 7:00 am: opened a dialog
+- `033.png` large-text: Settings › Notifications › When a price can't be read (switched)
+  - When a price can't be read: switched (no change shown), then back
+  - Notification settings: opened another app or Android's own screen
+  - Permissions: did nothing on screen
+- `034.png` large-text: Settings › Make it yours
   - Make it yours: opened Make it yours
   - Add the Watching widget: opened another app or Android's own screen
-- `026.png` large-text: Settings › Make it yours › Widget style, Match the app (over the page)
+- `035.png` large-text: Settings › Make it yours › Widget style, Match the app (over the page)
   - Widget style, Match the app: opened a dialog
-- `027.png` large-text: Settings › Make it yours › Theme, Follow phone (over the page)
+- `036.png` large-text: Settings › Make it yours › Theme, Follow phone (over the page)
   - Theme, Follow phone: opened a dialog
   - App colour: did nothing on screen
-- `028.png` large-text: Settings › Make it yours › Accent (a list of 10)
+- `037.png` large-text: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
-- `029.png` large-text: Settings › Make it yours › Same colours in every Plenty app (switched)
+- `038.png` large-text: Settings › Make it yours › Same colours in every Plenty app (switched)
   - Same colours in every Plenty app: switched on, then back
-- `030.png` large-text: Settings › Make it yours › Style, Plenty (over the page)
-  - Style, Plenty: opened a dialog
-- `031.png` large-text: Settings › Make it yours › Corners, Round (over the page)
+  - Style, Plenty: did nothing on screen
+- `039.png` large-text: Settings › Make it yours › Corners, Round (over the page)
   - Corners, Round: opened a dialog
-- `032.png` large-text: Settings › Make it yours › Spacing, Normal (over the page)
+- `040.png` large-text: Settings › Make it yours › Spacing, Normal (over the page)
   - Spacing, Normal: opened a dialog
   - Names under the tabs, Always: did nothing on screen
-- `033.png` large-text: Settings › Accessibility
+- `041.png` large-text: Settings › Accessibility
   - Accessibility: opened Accessibility
-- `034.png` large-text: Settings › Accessibility › Text size, Normal (over the page)
+- `042.png` large-text: Settings › Accessibility › Text size, Normal (over the page)
   - Text size, Normal: opened a dialog
-- `035.png` large-text: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+- `043.png` large-text: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
   - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
-- `036.png` large-text: Settings › Accessibility › Bold text (switched)
+- `044.png` large-text: Settings › Accessibility › Bold text (switched)
   - Bold text: switched on, then back
-- `037.png` large-text: Settings › Accessibility › High contrast (switched)
+- `045.png` large-text: Settings › Accessibility › High contrast (switched)
   - High contrast: switched on, then back
-- `038.png` large-text: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+- `046.png` large-text: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
   - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
-- `039.png` large-text: Settings › Accessibility › Easier reading spacing (switched)
+- `047.png` large-text: Settings › Accessibility › Easier reading spacing (switched)
   - Easier reading spacing: switched on, then back
-- `040.png` large-text: Settings › Accessibility › Show ticks on switches (switched)
+- `048.png` large-text: Settings › Accessibility › Show ticks on switches (switched)
   - Show ticks on switches: switched on, then back
-- `041.png` large-text: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+- `049.png` large-text: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
   - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
-- `042.png` large-text: Settings › Accessibility › Bigger buttons (switched)
+- `050.png` large-text: Settings › Accessibility › Bigger buttons (switched)
   - Bigger buttons: switched on, then back
-- `043.png` large-text: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+- `051.png` large-text: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
   - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
-- `044.png` large-text: Settings › Accessibility › No swiping (switched)
+- `052.png` large-text: Settings › Accessibility › No swiping (switched)
   - No swiping: switched on, then back
-- `045.png` large-text: Settings › Accessibility › Less motion (switched)
+- `053.png` large-text: Settings › Accessibility › Less motion (switched)
   - Less motion: switched on, then back
-- `046.png` large-text: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+- `054.png` large-text: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
   - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
-- `047.png` large-text: Settings › Accessibility › Messages stay longer (switched)
+- `055.png` large-text: Settings › Accessibility › Messages stay longer (switched)
   - Messages stay longer: switched on, then back
   - Phone's accessibility settings: did nothing on screen
-- `048.png` large-text: Settings › Language and region
-  - Language and region: opened Language and region
-- `049.png` large-text: Settings › Language and region › Language, English (over the page)
-  - Language, English: opened a dialog
-- `050.png` large-text: Settings › Language and region › Region, As the phone: Australia (over the page)
-  - Region, As the phone: Australia: opened a dialog
-- `051.png` large-text: Settings › Language and region › Format
+  - Language and region: did nothing on screen
+- `056.png` large-text: Settings › Format
   - Format: opened Format
-- `052.png` large-text: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+- `057.png` large-text: Settings › Format › Units, Region default: Metric (over the page)
   - Units, Region default: Metric: opened a dialog
-- `053.png` large-text: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
+- `058.png` large-text: Settings › Format › Temperature, Region default: Celsius (°C) (over the page)
   - Temperature, Region default: Celsius (°C): opened a dialog
-- `054.png` large-text: Settings › Language and region › Format › Currency, Region default: AUD (over the page)
+- `059.png` large-text: Settings › Format › Currency, Region default: AUD (over the page)
   - Currency, Region default: AUD: opened a dialog
-- `055.png` large-text: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+- `060.png` large-text: Settings › Format › Thousands marks, $1,234.00 (over the page)
   - Thousands marks, $1,234.00: opened a dialog
-- `056.png` large-text: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+- `061.png` large-text: Settings › Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `057.png` large-text: Settings › Language and region › Format › Date format, Region default: 19/12/2026 (over the page)
+- `062.png` large-text: Settings › Format › Date format, Region default: 19/12/2026 (over the page)
   - Date format, Region default: 19/12/2026: opened a dialog
-- `058.png` large-text: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+- `063.png` large-text: Settings › Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
-- `059.png` large-text: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+- `064.png` large-text: Settings › Format › First day of the week, Region default: Monday (over the page)
   - First day of the week, Region default: Monday: opened a dialog
-- `060.png` large-text: Settings › Format
-  - Format: opened Format
-- `061.png` large-text: Settings › Privacy and security
+- `065.png` large-text: Settings › Privacy and security
   - Privacy and security: opened Privacy and security
-- `062.png` large-text: Settings › Privacy and security › App lock, Off (a list of 16)
+- `066.png` large-text: Settings › Privacy and security › App lock, Off (a list of 16)
   - App lock, Off: opened a list of 16 choices
-- `063.png` large-text: Settings › Privacy and security › Hide from screenshots (switched)
+- `067.png` large-text: Settings › Privacy and security › Hide from screenshots (switched)
   - Hide from screenshots: switched on, then back
-- `064.png` large-text: Settings › Privacy and security › Product pictures (switched)
+- `068.png` large-text: Settings › Privacy and security › Product pictures (switched)
   - Product pictures: switched on, then back
-- `065.png` large-text: Settings › Privacy and security › Offline mode (switched)
+- `069.png` large-text: Settings › Privacy and security › Offline mode (switched)
   - Offline mode: switched on, then back
-- `066.png` large-text: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+- `070.png` large-text: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
   - Use a proxy or Tor, Off: opened a dialog
-- `067.png` large-text: Settings › Privacy and security › What this app sent. Nothing this month
+- `071.png` large-text: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
-- `068.png` large-text: Settings › Privacy and security › Share privately (switched)
+- `072.png` large-text: Settings › Privacy and security › Share privately (switched)
   - Share privately: switched on, then back
-- `069.png` large-text: Settings › Privacy and security › Plain file names (switched)
-  - Plain file names: switched on, then back
-- `070.png` large-text: Settings › Help
+- `073.png` large-text: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched (no change shown), then back
+- `074.png` large-text: Settings › Help
   - Help: opened Help
   - How does Price Tracker read a price?: did nothing on screen
   - Why does a shop say No price yet?: did nothing on screen
@@ -168,7 +176,7 @@ The app's language: en-AU.
   - How do I keep my things safe?: did nothing on screen
   - How do I get updates?: did nothing on screen
   - More help on the web: opened another app or Android's own screen
-- `071.png` large-text: Settings › About
+- `075.png` large-text: Settings › About
   - About: opened About
   - App version, 0.22.0: did nothing on screen
   - Core version, 0.33.0: did nothing on screen
@@ -176,4 +184,4 @@ The app's language: en-AU.
   - What's new: did nothing on screen
   - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
   - Privacy: did nothing on screen
-  - Plenty Software: opened another app or Android's own screen
+  - Plenty Software: did nothing on screen

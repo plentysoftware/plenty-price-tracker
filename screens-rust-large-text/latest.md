@@ -1,25 +1,21 @@
 # screens-rust-large-text: success
 
-- commit: d43773009d4018a93cd6a22c053562731dc0c646
+- commit: 2e757fa85dac0b5db84376e08aadc473295a9079
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50407323288
-- time: 2026-12-19T00:54:43Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50423716479
+- time: 2026-12-19T01:58:29Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-> Task :shell:assembleDebug
-> Task :app:mergeExtDexDebug
-
-> Task :app:packageDebug
-There are no .so files available to package in the APK for armeabi-v7a.
 There are no .so files available to package in the APK for arm64-v8a.
+There are no .so files available to package in the APK for armeabi-v7a.
 
 > Task :app:createDebugApkListingFileRedirect
 > Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797636286970.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797642978646.json
 
 [Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/android/build/reports/problems/problems-report.html
 
@@ -29,7 +25,7 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 39s
+BUILD SUCCESSFUL in 33s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 screenshots allowed: 0
@@ -57,10 +53,17 @@ walk: large-text: Settings › Shops › Check this shop, Harvey Norman. Working
 walk: large-text: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now
 walk: large-text: Settings › Shops › Check this shop, The Good Guys. Working
 walk: large-text: Settings › Notifications
+walk: large-text: Settings › Notifications › It goes on sale
+walk: large-text: Settings › Notifications › Any price changes
+walk: large-text: Settings › Notifications › It's the lowest yet
+walk: large-text: Settings › Notifications › It's back in stock
+walk: large-text: Settings › Notifications › All in one notification
+walk: large-text: Settings › Notifications › Quiet time
+walk: large-text: Settings › Notifications › From, 9:00 pm
+walk: large-text: Settings › Notifications › Until, 7:00 am
+walk: large-text: Settings › Notifications › When a price can't be read
+walk: large-text: Settings › Notifications › Notification settings
 walk: large-text: Settings › Permissions
-walk: large-text: Settings › Permissions › Notifications, Allowed
-walk: large-text: Settings › Permissions › Camera, Not allowed
-walk: large-text: Settings › Permissions › App permissions
 walk: large-text: Settings › Make it yours
 walk: large-text: Settings › Make it yours › Add the Watching widget
 walk: large-text: Settings › Make it yours › Widget style, Match the app
@@ -89,18 +92,15 @@ walk: large-text: Settings › Accessibility › Messages stay longer. Short mes
 walk: large-text: Settings › Accessibility › Messages stay longer
 walk: large-text: Settings › Accessibility › Phone's accessibility settings
 walk: large-text: Settings › Language and region
-walk: large-text: Settings › Language and region › Language, English
-walk: large-text: Settings › Language and region › Region, As the phone: Australia
-walk: large-text: Settings › Language and region › Format
-walk: large-text: Settings › Language and region › Format › Units, Region default: Metric
-walk: large-text: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
-walk: large-text: Settings › Language and region › Format › Currency, Region default: AUD
-walk: large-text: Settings › Language and region › Format › Thousands marks, $1,234.00
-walk: large-text: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
-walk: large-text: Settings › Language and region › Format › Date format, Region default: 19/12/2026
-walk: large-text: Settings › Language and region › Format › Time format, Region default: 12-hour
-walk: large-text: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: large-text: Settings › Format
+walk: large-text: Settings › Format › Units, Region default: Metric
+walk: large-text: Settings › Format › Temperature, Region default: Celsius (°C)
+walk: large-text: Settings › Format › Currency, Region default: AUD
+walk: large-text: Settings › Format › Thousands marks, $1,234.00
+walk: large-text: Settings › Format › Energy, Region default: Kilojoules (kJ)
+walk: large-text: Settings › Format › Date format, Region default: 19/12/2026
+walk: large-text: Settings › Format › Time format, Region default: 12-hour
+walk: large-text: Settings › Format › First day of the week, Region default: Monday
 walk: large-text: Settings › Privacy and security
 walk: large-text: Settings › Privacy and security › App lock, Off
 walk: large-text: Settings › Privacy and security › Hide from screenshots
@@ -129,5 +129,5 @@ walk: large-text: Settings › About › What's new
 walk: large-text: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: large-text: Settings › About › Privacy
 walk: large-text: Settings › Plenty Software
-71 screenshots, 0 problems: out/report.md
+75 screenshots, 0 problems: out/report.md
 ```
