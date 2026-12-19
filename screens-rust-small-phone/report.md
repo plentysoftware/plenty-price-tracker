@@ -55,7 +55,7 @@ The app's language: en-AU.
   - Password for backups: switched on, then back
 - `021.png` small-phone: Settings › Backups › Cancel (over the page)
   - Cancel: changed the page
-  - Back up now, 10 minutes ago: opened another app or Android's own screen
+  - Back up now, 9 minutes ago: opened another app or Android's own screen
   - Recycle bin: did nothing on screen
 - `022.png` small-phone: Settings › Price checks
   - Price checks: opened Price checks
@@ -65,7 +65,7 @@ The app's language: en-AU.
   - At about, 7:00 am: opened a dialog
 - `025.png` small-phone: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 11:33 pm: did nothing on screen
+  - Last full check, Checked today, 1:18 am: did nothing on screen
 - `026.png` small-phone: Settings › Shops
   - Shops: opened Shops
 - `027.png` small-phone: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
@@ -163,8 +163,8 @@ The app's language: en-AU.
   - Thousands marks, $1,234.00: opened a dialog
 - `069.png` small-phone: Settings › Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `070.png` small-phone: Settings › Format › Date format, Region default: 18/12/2026 (over the page)
-  - Date format, Region default: 18/12/2026: opened a dialog
+- `070.png` small-phone: Settings › Format › Date format, Region default: 19/12/2026 (over the page)
+  - Date format, Region default: 19/12/2026: opened a dialog
 - `071.png` small-phone: Settings › Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
 - `072.png` small-phone: Settings › Format › First day of the week, Region default: Monday (over the page)
@@ -184,7 +184,7 @@ The app's language: en-AU.
 - `079.png` small-phone: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
 - `080.png` small-phone: Settings › Privacy and security › Share privately (switched)
-  - Share privately: switched on, then back
+  - Share privately: switched (no change shown), then back
 - `081.png` small-phone: Settings › Privacy and security › Plain file names (switched)
   - Plain file names: switched on, then back
 - `082.png` small-phone: Settings › Help
