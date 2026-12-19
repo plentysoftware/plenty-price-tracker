@@ -1,19 +1,15 @@
-# screens-rust: cancelled
+# screens-rust: success
 
-- commit: c9a6078c3867fa6ddccb55680b2eee03a0ae5165
+- commit: d43773009d4018a93cd6a22c053562731dc0c646
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50397125281
-- time: 2026-12-18T23:03:04Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50407323288
+- time: 2026-12-19T00:56:16Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-BUILD SUCCESSFUL in 39s
-63 actionable tasks: 63 executed
-Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
-screenshots allowed: 0
 sample things: 0
 screenshots allowed: 0
 walk: normal: Settings › Plenty Connect
@@ -92,15 +88,18 @@ walk: normal: Settings › Accessibility › Messages stay longer. Short message
 walk: normal: Settings › Accessibility › Messages stay longer
 walk: normal: Settings › Accessibility › Phone's accessibility settings
 walk: normal: Settings › Language and region
+walk: normal: Settings › Language and region › Language, English
+walk: normal: Settings › Language and region › Region, As the phone: Australia
+walk: normal: Settings › Language and region › Format
+walk: normal: Settings › Language and region › Format › Units, Region default: Metric
+walk: normal: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: normal: Settings › Language and region › Format › Currency, Region default: AUD
+walk: normal: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: normal: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: normal: Settings › Language and region › Format › Date format, Region default: 19/12/2026
+walk: normal: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: normal: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: normal: Settings › Format
-walk: normal: Settings › Format › Units, Region default: Metric
-walk: normal: Settings › Format › Temperature, Region default: Celsius (°C)
-walk: normal: Settings › Format › Currency, Region default: AUD
-walk: normal: Settings › Format › Thousands marks, $1,234.00
-walk: normal: Settings › Format › Energy, Region default: Kilojoules (kJ)
-walk: normal: Settings › Format › Date format, Region default: 18/12/2026
-walk: normal: Settings › Format › Time format, Region default: 12-hour
-walk: normal: Settings › Format › First day of the week, Region default: Monday
 walk: normal: Settings › Privacy and security
 walk: normal: Settings › Privacy and security › App lock, Off
 walk: normal: Settings › Privacy and security › Hide from screenshots
@@ -129,5 +128,6 @@ walk: normal: Settings › About › What's new
 walk: normal: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: normal: Settings › About › Privacy
 walk: normal: Settings › Plenty Software
-84 screenshots, 0 problems: out/report.md
+88 screenshots, 0 problems: out/report.md
+walkthrough: done
 ```
