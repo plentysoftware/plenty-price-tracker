@@ -1,6 +1,7 @@
 # Plenty Price Tracker: status
 
 ## 0.22.0 ready (18 Dec 2026, the alignment round): on Plenty Core 0.32.0, not released (the main session releases)
+- **On Plenty Core 0.33.0 (19 Dec):** submodule at v0.33.0 (b75dbcd). Join through Core's one flow (its own dialog, first open's Use Plenty Connect? and its welcome back are gone; plentyconnect://join links open it with the link in its box); Help and Send feedback pages; the privacy round; ChoiceDialog; Settings, the third tab, has no Back on its first page (`SettingsPage { tab }`), and tapping it again starts Settings at its top; a thing beside Watching's list on wide screens. Household now walks again after a reinstall with a new code (first walk's problems kept): **green at be401f8 (50375617311)**. One debug key. Sideways: the app card is left off the Settings tab on a short screen, so Plenty Connect shows whole. Runs: **all green at 2e757fa** (Build 50423716461, Screens 50423716479, Household 50423716453). Ready to release; the push to `main` is Declan's call (the permission check refused it, 19 Dec).
 - **Paused (18 Dec, heat):** 478ef8b: Build 50245871427 green; Household 50245871377 red (the Core walker item above, fixed in Core's `core-0320` for v0.32.0); Screens 50245871321 was queued. Next: when v0.32.0 is out, point the submodule at it and run again.
 - **Version** 0.22.0, VERSION_CODE 11 (APKs 111, 112, 113, above 0.21.0's). Submodule at Core `origin/main` 43bf3ad
   (0.32.0's content; from 0.31.2). Release note `.github/release-note.md` for Declan's users.
