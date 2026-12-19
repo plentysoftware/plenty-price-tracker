@@ -1,48 +1,15 @@
-# screens-rust-small-phone: cancelled
+# screens-rust-small-phone: success
 
-- commit: c9a6078c3867fa6ddccb55680b2eee03a0ae5165
+- commit: d43773009d4018a93cd6a22c053562731dc0c646
 - ref: rust
-- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50397125281
-- time: 2026-12-18T23:03:04Z
+- run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/50407323288
+- time: 2026-12-19T00:13:07Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-Unable to strip the following libraries, packaging them as they are: libplenty_price_tracker.so. Run with --info option to learn more.
-
-> Task :shell:extractDebugAnnotations
-> Task :shell:extractDeepLinksForAarDebug
-> Task :shell:mergeDebugGeneratedProguardFiles
-> Task :shell:mergeDebugConsumerProguardFiles
-> Task :shell:prepareDebugArtProfile
-> Task :shell:prepareLintJarForPublish
-> Task :shell:mergeDebugJavaResource
-> Task :shell:syncDebugLibJars
-> Task :shell:bundleDebugAar
-> Task :shell:assembleDebug
-> Task :app:processDebugResources
-> Task :app:dexBuilderDebug
-> Task :app:mergeProjectDexDebug
-> Task :app:mergeExtDexDebug
-
-> Task :app:packageDebug
-There are no .so files available to package in the APK for arm64-v8a.
-There are no .so files available to package in the APK for armeabi-v7a.
-
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797632442265.json
-
-[Incubating] Problems report is available at: file:///home/runner/work/plenty-price-tracker/plenty-price-tracker/android/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
 BUILD SUCCESSFUL in 39s
 63 actionable tasks: 63 executed
 Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
@@ -71,13 +38,13 @@ walk: small-phone: Settings › Backups
 walk: small-phone: Settings › Backups › Backup folder, Not chosen
 walk: small-phone: Settings › Backups › Password for backups
 walk: small-phone: Settings › Backups › Cancel
-walk: small-phone: Settings › Backups › Back up now, 9 minutes ago
+walk: small-phone: Settings › Backups › Back up now, 10 minutes ago
 walk: small-phone: Settings › Recycle bin
 walk: small-phone: Settings › Price checks
 walk: small-phone: Settings › Price checks › Check prices, Every 24 hours
 walk: small-phone: Settings › Price checks › At about, 7:00 am
 walk: small-phone: Settings › Price checks › Only on Wi-Fi
-walk: small-phone: Settings › Price checks › Last full check, Checked today, 10:37 pm
+walk: small-phone: Settings › Price checks › Last full check, Checked today, 11:33 pm
 walk: small-phone: Settings › Shops
 walk: small-phone: Settings › Shops › Check this shop, Harvey Norman. Working
 walk: small-phone: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now
@@ -125,9 +92,42 @@ walk: small-phone: Settings › Accessibility › Messages stay longer. Short me
 walk: small-phone: Settings › Accessibility › Messages stay longer
 walk: small-phone: Settings › Accessibility › Phone's accessibility settings
 walk: small-phone: Settings › Language and region
-walk: small-phone: Settings › Language and region › Language, English
-walk: small-phone: Settings › Language and region › Region, As the phone: Australia
-walk: small-phone: Settings › Language and region › Format
-walk: small-phone: Settings › Language and region › Format › Units, Region default: Metric
-walk: small-phone: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: small-phone: Settings › Format
+walk: small-phone: Settings › Format › Units, Region default: Metric
+walk: small-phone: Settings › Format › Temperature, Region default: Celsius (°C)
+walk: small-phone: Settings › Format › Currency, Region default: AUD
+walk: small-phone: Settings › Format › Thousands marks, $1,234.00
+walk: small-phone: Settings › Format › Energy, Region default: Kilojoules (kJ)
+walk: small-phone: Settings › Format › Date format, Region default: 18/12/2026
+walk: small-phone: Settings › Format › Time format, Region default: 12-hour
+walk: small-phone: Settings › Format › First day of the week, Region default: Monday
+walk: small-phone: Settings › Privacy and security
+walk: small-phone: Settings › Privacy and security › App lock, Off
+walk: small-phone: Settings › Privacy and security › Hide from screenshots
+walk: small-phone: Settings › Privacy and security › Product pictures
+walk: small-phone: Settings › Privacy and security › Offline mode
+walk: small-phone: Settings › Privacy and security › Use a proxy or Tor, Off
+walk: small-phone: Settings › Privacy and security › What this app sent. Nothing this month
+walk: small-phone: Settings › Privacy and security › Share privately
+walk: small-phone: Settings › Privacy and security › Plain file names
+walk: small-phone: Settings › Help
+walk: small-phone: Settings › Help › How does Price Tracker read a price?
+walk: small-phone: Settings › Help › Why does a shop say No price yet?
+walk: small-phone: Settings › Help › When are prices checked?
+walk: small-phone: Settings › Help › How do I get told when the price drops?
+walk: small-phone: Settings › Help › Do my things go to my other phone?
+walk: small-phone: Settings › Help › Is it really free? What's the catch?
+walk: small-phone: Settings › Help › Do I need a server or an account?
+walk: small-phone: Settings › Help › How do I keep my things safe?
+walk: small-phone: Settings › Help › How do I get updates?
+walk: small-phone: Settings › Help › More help on the web
+walk: small-phone: Settings › About
+walk: small-phone: Settings › About › App version, 0.22.0
+walk: small-phone: Settings › About › Core version, 0.33.0
+walk: small-phone: Settings › About › Made by, Plenty Software
+walk: small-phone: Settings › About › What's new
+walk: small-phone: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
+walk: small-phone: Settings › About › Privacy
+walk: small-phone: Settings › Plenty Software
+83 screenshots, 0 problems: out/report.md
 ```

@@ -65,7 +65,7 @@ The app's language: en-AU.
   - At about, 7:00 am: opened a dialog
 - `025.png` small-phone: Settings › Price checks › Only on Wi-Fi (switched)
   - Only on Wi-Fi: switched on, then back
-  - Last full check, Checked today, 8:29 pm: did nothing on screen
+  - Last full check, Checked today, 11:33 pm: did nothing on screen
 - `026.png` small-phone: Settings › Shops
   - Shops: opened Shops
 - `027.png` small-phone: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
@@ -110,7 +110,7 @@ The app's language: en-AU.
 - `043.png` small-phone: Settings › Make it yours › Accent (a list of 10)
   - Accent: opened a list of 10 choices
 - `044.png` small-phone: Settings › Make it yours › Same colours in every Plenty app (switched)
-  - Same colours in every Plenty app: switched on, then back
+  - Same colours in every Plenty app: switched (no change shown), then back
 - `045.png` small-phone: Settings › Make it yours › Style, Plenty (over the page)
   - Style, Plenty: opened a dialog
 - `046.png` small-phone: Settings › Make it yours › Corners, Round (over the page)
@@ -150,51 +150,44 @@ The app's language: en-AU.
 - `063.png` small-phone: Settings › Accessibility › Messages stay longer (switched)
   - Messages stay longer: switched on, then back
   - Phone's accessibility settings: did nothing on screen
-- `064.png` small-phone: Settings › Language and region
-  - Language and region: opened Language and region
-- `065.png` small-phone: Settings › Language and region › Language, English (over the page)
-  - Language, English: opened a dialog
-- `066.png` small-phone: Settings › Language and region › Region, As the phone: Australia (over the page)
-  - Region, As the phone: Australia: opened a dialog
-- `067.png` small-phone: Settings › Language and region › Format
+  - Language and region: did nothing on screen
+- `064.png` small-phone: Settings › Format
   - Format: opened Format
-- `068.png` small-phone: Settings › Language and region › Format › Units, Region default: Metric (over the page)
+- `065.png` small-phone: Settings › Format › Units, Region default: Metric (over the page)
   - Units, Region default: Metric: opened a dialog
-- `069.png` small-phone: Settings › Language and region › Format › Temperature, Region default: Celsius (°C) (over the page)
+- `066.png` small-phone: Settings › Format › Temperature, Region default: Celsius (°C) (over the page)
   - Temperature, Region default: Celsius (°C): opened a dialog
-- `070.png` small-phone: Settings › Language and region › Format › Currency, Region default: AUD (over the page)
+- `067.png` small-phone: Settings › Format › Currency, Region default: AUD (over the page)
   - Currency, Region default: AUD: opened a dialog
-- `071.png` small-phone: Settings › Language and region › Format › Thousands marks, $1,234.00 (over the page)
+- `068.png` small-phone: Settings › Format › Thousands marks, $1,234.00 (over the page)
   - Thousands marks, $1,234.00: opened a dialog
-- `072.png` small-phone: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+- `069.png` small-phone: Settings › Format › Energy, Region default: Kilojoules (kJ) (over the page)
   - Energy, Region default: Kilojoules (kJ): opened a dialog
-- `073.png` small-phone: Settings › Language and region › Format › Date format, Region default: 18/12/2026 (over the page)
+- `070.png` small-phone: Settings › Format › Date format, Region default: 18/12/2026 (over the page)
   - Date format, Region default: 18/12/2026: opened a dialog
-- `074.png` small-phone: Settings › Language and region › Format › Time format, Region default: 12-hour (over the page)
+- `071.png` small-phone: Settings › Format › Time format, Region default: 12-hour (over the page)
   - Time format, Region default: 12-hour: opened a dialog
-- `075.png` small-phone: Settings › Language and region › Format › First day of the week, Region default: Monday (over the page)
+- `072.png` small-phone: Settings › Format › First day of the week, Region default: Monday (over the page)
   - First day of the week, Region default: Monday: opened a dialog
-- `076.png` small-phone: Settings › Format
-  - Format: opened Format
-- `077.png` small-phone: Settings › Privacy and security
+- `073.png` small-phone: Settings › Privacy and security
   - Privacy and security: opened Privacy and security
-- `078.png` small-phone: Settings › Privacy and security › App lock, Off (a list of 16)
+- `074.png` small-phone: Settings › Privacy and security › App lock, Off (a list of 16)
   - App lock, Off: opened a list of 16 choices
-- `079.png` small-phone: Settings › Privacy and security › Hide from screenshots (switched)
+- `075.png` small-phone: Settings › Privacy and security › Hide from screenshots (switched)
   - Hide from screenshots: switched on, then back
-- `080.png` small-phone: Settings › Privacy and security › Product pictures (switched)
+- `076.png` small-phone: Settings › Privacy and security › Product pictures (switched)
   - Product pictures: switched on, then back
-- `081.png` small-phone: Settings › Privacy and security › Offline mode (switched)
+- `077.png` small-phone: Settings › Privacy and security › Offline mode (switched)
   - Offline mode: switched on, then back
-- `082.png` small-phone: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+- `078.png` small-phone: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
   - Use a proxy or Tor, Off: opened a dialog
-- `083.png` small-phone: Settings › Privacy and security › What this app sent. Nothing this month
+- `079.png` small-phone: Settings › Privacy and security › What this app sent. Nothing this month
   - What this app sent. Nothing this month: opened What this app sent
-- `084.png` small-phone: Settings › Privacy and security › Share privately (switched)
-  - Share privately: switched (no change shown), then back
-- `085.png` small-phone: Settings › Privacy and security › Plain file names (switched)
+- `080.png` small-phone: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched on, then back
+- `081.png` small-phone: Settings › Privacy and security › Plain file names (switched)
   - Plain file names: switched on, then back
-- `086.png` small-phone: Settings › Help
+- `082.png` small-phone: Settings › Help
   - Help: opened Help
   - How does Price Tracker read a price?: did nothing on screen
   - Why does a shop say No price yet?: did nothing on screen
@@ -206,7 +199,7 @@ The app's language: en-AU.
   - How do I keep my things safe?: did nothing on screen
   - How do I get updates?: did nothing on screen
   - More help on the web: opened another app or Android's own screen
-- `087.png` small-phone: Settings › About
+- `083.png` small-phone: Settings › About
   - About: opened About
   - App version, 0.22.0: did nothing on screen
   - Core version, 0.33.0: did nothing on screen
