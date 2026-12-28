@@ -1,18 +1,25 @@
-# screens-sideways: failure
+# screens-sideways: success
 
 - commit: e0ff3918d101accda57b3fa12ee36a8b42bda589
 - ref: main
 - run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/52210590174
-- time: 2026-12-28T03:19:18Z
+- time: 2026-12-28T04:08:39Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.2/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 20s
+63 actionable tasks: 63 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.2/userguide/configuration_cache_enabling.html
 screenshots allowed: 0
-PROBLEM: sideways: Settings › Plenty Connect has no Join Plenty Connect (Plenty Core 0.33.0's one join flow) (picture 001.png)
-PROBLEM: sideways: pictures are upright (320 × 640), not sideways (picture 003.png)
+sample things: 0
+screenshots allowed: 0
 walk: sideways: Settings › Plenty Connect
 walk: sideways: Settings › Plenty Connect › Join Plenty Connect
 walk: sideways: Settings › Other ways to sync
@@ -25,23 +32,16 @@ walk: sideways: Settings › Your data
 walk: sideways: Settings › Your data › Choose what to export
 walk: sideways: Settings › Your data › Choose what to import
 walk: sideways: Settings › Your data › Transfer between devices
-walk: sideways: Settings › Your data › Transfer between devices › Save to a folder
-walk: sideways: Settings › Your data › Transfer between devices › Share
-walk: sideways: Settings › Your data › Transfer between devices › Send to a device nearby
-walk: sideways: Settings › Your data › Transfer between devices › From a file
 walk: sideways: Settings › Your data › Save prices as a spreadsheet
 walk: sideways: Settings › Your data › What's stored
 walk: sideways: Settings › Backups
 walk: sideways: Settings › Backups › Backup folder, Not chosen
 walk: sideways: Settings › Backups › Password for backups
 walk: sideways: Settings › Backups › Cancel
-walk: sideways: Settings › Backups › Back up now, 9 minutes ago
+walk: sideways: Settings › Backups › Back up now, 8 minutes ago
 walk: sideways: Settings › Recycle bin
+walk: sideways: Settings › Recycle bin › Use the recycle bin
 walk: sideways: Settings › Price checks
-walk: sideways: Settings › Price checks › Check prices, Every 24 hours
-walk: sideways: Settings › Price checks › At about, 7:00 am
-walk: sideways: Settings › Price checks › Only on Wi-Fi
-walk: sideways: Settings › Price checks › Last full check, Checked today, 2:40 am
 walk: sideways: Settings › Shops
 walk: sideways: Settings › Shops › Check this shop, Harvey Norman. Working
 walk: sideways: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now
@@ -89,15 +89,18 @@ walk: sideways: Settings › Accessibility › Messages stay longer. Short messa
 walk: sideways: Settings › Accessibility › Messages stay longer
 walk: sideways: Settings › Accessibility › Phone's accessibility settings
 walk: sideways: Settings › Language and region
+walk: sideways: Settings › Language and region › Language, English
+walk: sideways: Settings › Language and region › Region, As the phone: Australia
+walk: sideways: Settings › Language and region › Format
+walk: sideways: Settings › Language and region › Format › Units, Region default: Metric
+walk: sideways: Settings › Language and region › Format › Temperature, Region default: Celsius (°C)
+walk: sideways: Settings › Language and region › Format › Currency, Region default: AUD
+walk: sideways: Settings › Language and region › Format › Thousands marks, $1,234.00
+walk: sideways: Settings › Language and region › Format › Energy, Region default: Kilojoules (kJ)
+walk: sideways: Settings › Language and region › Format › Date format, Region default: 28/12/2026
+walk: sideways: Settings › Language and region › Format › Time format, Region default: 12-hour
+walk: sideways: Settings › Language and region › Format › First day of the week, Region default: Monday
 walk: sideways: Settings › Format
-walk: sideways: Settings › Format › Units, Region default: Metric
-walk: sideways: Settings › Format › Temperature, Region default: Celsius (°C)
-walk: sideways: Settings › Format › Currency, Region default: AUD
-walk: sideways: Settings › Format › Thousands marks, $1,234.00
-walk: sideways: Settings › Format › Energy, Region default: Kilojoules (kJ)
-walk: sideways: Settings › Format › Date format, Region default: 28/12/2026
-walk: sideways: Settings › Format › Time format, Region default: 12-hour
-walk: sideways: Settings › Format › First day of the week, Region default: Monday
 walk: sideways: Settings › Privacy and security
 walk: sideways: Settings › Privacy and security › App lock, Off
 walk: sideways: Settings › Privacy and security › Hide from screenshots
@@ -126,8 +129,5 @@ walk: sideways: Settings › About › What's new
 walk: sideways: Settings › About › This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.
 walk: sideways: Settings › About › Privacy
 walk: sideways: Settings › Plenty Software
-83 screenshots, 2 problems: out/report.md
-Every problem found (2, each printed as PROBLEM when found):
-  1. sideways: Settings › Plenty Connect has no Join Plenty Connect (Plenty Core 0.33.0's one join flow) (picture 001.png)
-  2. sideways: pictures are upright (320 × 640), not sideways (picture 003.png)
+80 screenshots, 0 problems: out/report.md
 ```
