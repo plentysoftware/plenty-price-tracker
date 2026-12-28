@@ -2,11 +2,208 @@
 
 ## Problems
 
-- sideways: pictures are upright (320 × 640), not sideways (picture 002.png)
+- sideways: Settings › Plenty Connect has no Join Plenty Connect (Plenty Core 0.33.0's one join flow) (picture 001.png)
+- sideways: pictures are upright (320 × 640), not sideways (picture 003.png)
 
 The app's language: en-AU.
 
 ## sideways
 
-- `001.png` sideways: Join Plenty Connect
-  - PROBLEM: sideways: pictures are upright (320 × 640), not sideways (picture 002.png)
+  - PROBLEM: sideways: Settings › Plenty Connect has no Join Plenty Connect (Plenty Core 0.33.0's one join flow) (picture 001.png)
+- `002.png` sideways: main screen
+  - PROBLEM: sideways: pictures are upright (320 × 640), not sideways (picture 003.png)
+- `004.png` sideways: the Archive tab
+  - Archive tab: pictured
+- `005.png` sideways: the Settings tab
+  - Settings tab: pictured
+- `006.png` sideways: Settings
+- `007.png` sideways: Settings › Plenty Connect
+  - Plenty Connect: opened Plenty Connect
+- `008.png` sideways: Settings › Plenty Connect › Join Plenty Connect
+  - Join Plenty Connect: opened Join Plenty Connect (walked on its own above), then back
+- `009.png` sideways: Settings › Other ways to sync
+  - Other ways to sync: opened Other ways to sync
+- `010.png` sideways: Settings › Other ways to sync › Sync with another device, Off
+  - Sync with another device, Off: opened Sync with another device
+- `011.png` sideways: Settings › Other ways to sync › Sync with another device, Off › Pair a device
+  - Pair a device: opened Pair a device
+- `012.png` sideways: Settings › Other ways to sync › Sync through a folder, Off
+  - Sync through a folder, Off: opened Sync through a folder
+  - Choose folder, None: opened another app or Android's own screen
+- `013.png` sideways: Settings › Other ways to sync › Sync through a folder, Off › Lock the sync files, With the backup password (over the page)
+  - Lock the sync files, With the backup password: opened a dialog
+- `014.png` sideways: Settings › Your data
+  - Your data: opened Your data
+  - Choose what to export: opened another app or Android's own screen
+  - Choose what to import: opened another app or Android's own screen
+- `015.png` sideways: Settings › Your data › Transfer between devices
+  - Transfer between devices: opened Move your data
+  - Save to a folder: opened another app or Android's own screen
+  - Share: opened another app or Android's own screen
+- `016.png` sideways: Settings › Your data › Transfer between devices › Send to a device nearby (over the page)
+  - Send to a device nearby: opened a dialog
+  - From a file: did nothing on screen
+  - Save prices as a spreadsheet: opened another app or Android's own screen
+- `017.png` sideways: Settings › Your data › What's stored (over the page)
+  - What's stored: opened a dialog
+- `018.png` sideways: Settings › Backups
+  - Backups: opened Backups
+  - Backup folder, Not chosen: opened another app or Android's own screen
+- `019.png` sideways: Settings › Backups › Password for backups (switched)
+  - Password for backups: switched on, then back
+- `020.png` sideways: Settings › Backups › Cancel (over the page)
+  - Cancel: changed the page
+  - Back up now, 9 minutes ago: opened another app or Android's own screen
+  - Recycle bin: did nothing on screen
+- `021.png` sideways: Settings › Price checks
+  - Price checks: opened Price checks
+- `022.png` sideways: Settings › Price checks › Check prices, Every 24 hours (over the page)
+  - Check prices, Every 24 hours: opened a dialog
+- `023.png` sideways: Settings › Price checks › At about, 7:00 am (over the page)
+  - At about, 7:00 am: opened a dialog
+- `024.png` sideways: Settings › Price checks › Only on Wi-Fi (switched)
+  - Only on Wi-Fi: switched on, then back
+  - Last full check, Checked today, 2:40 am: did nothing on screen
+- `025.png` sideways: Settings › Shops
+  - Shops: opened Shops
+- `026.png` sideways: Settings › Shops › Check this shop, Harvey Norman. Working (switched)
+  - Check this shop, Harvey Norman. Working: switched on, then back
+- `027.png` sideways: Settings › Shops › Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now (switched)
+  - Check this shop, JB Hi-Fi. Needs a look · The shop didn't let Price Tracker read the page right now: switched on, then back
+- `028.png` sideways: Settings › Shops › Check this shop, The Good Guys. Working (switched)
+  - Check this shop, The Good Guys. Working: switched on, then back
+- `029.png` sideways: Settings › Notifications
+  - Notifications: opened Notifications
+- `030.png` sideways: Settings › Notifications › It goes on sale (switched)
+  - It goes on sale: switched on, then back
+- `031.png` sideways: Settings › Notifications › Any price changes (switched)
+  - Any price changes: switched on, then back
+- `032.png` sideways: Settings › Notifications › It's the lowest yet (switched)
+  - It's the lowest yet: switched on, then back
+- `033.png` sideways: Settings › Notifications › It's back in stock (switched)
+  - It's back in stock: switched on, then back
+- `034.png` sideways: Settings › Notifications › All in one notification (switched)
+  - All in one notification: switched on, then back
+- `035.png` sideways: Settings › Notifications › Quiet time (switched)
+  - Quiet time: switched on, then back
+- `036.png` sideways: Settings › Notifications › From, 9:00 pm (over the page)
+  - From, 9:00 pm: opened a dialog
+  - Until, 7:00 am: did nothing on screen
+- `037.png` sideways: Settings › Notifications › When a price can't be read (switched)
+  - When a price can't be read: switched on, then back
+  - Notification settings: opened another app or Android's own screen
+- `038.png` sideways: Settings › Permissions
+  - Permissions: opened Permissions
+  - Notifications, Allowed: did nothing on screen
+  - Camera, Not allowed: opened another app or Android's own screen
+  - App permissions: opened another app or Android's own screen
+- `039.png` sideways: Settings › Make it yours
+  - Make it yours: opened Make it yours
+  - Add the Watching widget: opened another app or Android's own screen
+- `040.png` sideways: Settings › Make it yours › Widget style, Match the app (over the page)
+  - Widget style, Match the app: opened a dialog
+- `041.png` sideways: Settings › Make it yours › Theme, Follow phone (over the page)
+  - Theme, Follow phone: opened a dialog
+- `042.png` sideways: Settings › Make it yours › App colour (a list of 10)
+  - App colour: opened a list of 10 choices
+- `043.png` sideways: Settings › Make it yours › Accent (a list of 10)
+  - Accent: opened a list of 10 choices
+- `044.png` sideways: Settings › Make it yours › Same colours in every Plenty app (switched)
+  - Same colours in every Plenty app: switched on, then back
+- `045.png` sideways: Settings › Make it yours › Style, Plenty (over the page)
+  - Style, Plenty: opened a dialog
+- `046.png` sideways: Settings › Make it yours › Corners, Round (over the page)
+  - Corners, Round: opened a dialog
+- `047.png` sideways: Settings › Make it yours › Spacing, Normal (over the page)
+  - Spacing, Normal: opened a dialog
+- `048.png` sideways: Settings › Make it yours › Names under the tabs, Always (over the page)
+  - Names under the tabs, Always: opened a dialog
+- `049.png` sideways: Settings › Accessibility
+  - Accessibility: opened Accessibility
+- `050.png` sideways: Settings › Accessibility › Text size, Normal (over the page)
+  - Text size, Normal: opened a dialog
+- `051.png` sideways: Settings › Accessibility › Bold text. Heavier letters everywhere, easier to read. (switched)
+  - Bold text. Heavier letters everywhere, easier to read.: switched on, then back
+- `052.png` sideways: Settings › Accessibility › Bold text (switched)
+  - Bold text: switched on, then back
+- `053.png` sideways: Settings › Accessibility › High contrast (switched)
+  - High contrast: switched on, then back
+- `054.png` sideways: Settings › Accessibility › Easier reading spacing. More space between letters and lines. Can help with dyslexia. (switched)
+  - Easier reading spacing. More space between letters and lines. Can help with dyslexia.: switched on, then back
+- `055.png` sideways: Settings › Accessibility › Easier reading spacing (switched)
+  - Easier reading spacing: switched on, then back
+- `056.png` sideways: Settings › Accessibility › Show ticks on switches (switched)
+  - Show ticks on switches: switched on, then back
+- `057.png` sideways: Settings › Accessibility › Bigger buttons. Every button, tab and row at least finger-sized. (switched)
+  - Bigger buttons. Every button, tab and row at least finger-sized.: switched on, then back
+- `058.png` sideways: Settings › Accessibility › Bigger buttons (switched)
+  - Bigger buttons: switched on, then back
+- `059.png` sideways: Settings › Accessibility › No swiping. Nothing happens by swiping; use the buttons instead. (switched)
+  - No swiping. Nothing happens by swiping; use the buttons instead.: switched on, then back
+- `060.png` sideways: Settings › Accessibility › No swiping (switched)
+  - No swiping: switched on, then back
+- `061.png` sideways: Settings › Accessibility › Less motion (switched)
+  - Less motion: switched on, then back
+- `062.png` sideways: Settings › Accessibility › Messages stay longer. Short messages at the bottom of the screen stay longer. (switched)
+  - Messages stay longer. Short messages at the bottom of the screen stay longer.: switched on, then back
+- `063.png` sideways: Settings › Accessibility › Messages stay longer (switched)
+  - Messages stay longer: switched on, then back
+  - Phone's accessibility settings: did nothing on screen
+  - Language and region: did nothing on screen
+- `064.png` sideways: Settings › Format
+  - Format: opened Format
+- `065.png` sideways: Settings › Format › Units, Region default: Metric (over the page)
+  - Units, Region default: Metric: opened a dialog
+- `066.png` sideways: Settings › Format › Temperature, Region default: Celsius (°C) (over the page)
+  - Temperature, Region default: Celsius (°C): opened a dialog
+- `067.png` sideways: Settings › Format › Currency, Region default: AUD (over the page)
+  - Currency, Region default: AUD: opened a dialog
+- `068.png` sideways: Settings › Format › Thousands marks, $1,234.00 (over the page)
+  - Thousands marks, $1,234.00: opened a dialog
+- `069.png` sideways: Settings › Format › Energy, Region default: Kilojoules (kJ) (over the page)
+  - Energy, Region default: Kilojoules (kJ): opened a dialog
+- `070.png` sideways: Settings › Format › Date format, Region default: 28/12/2026 (over the page)
+  - Date format, Region default: 28/12/2026: opened a dialog
+- `071.png` sideways: Settings › Format › Time format, Region default: 12-hour (over the page)
+  - Time format, Region default: 12-hour: opened a dialog
+- `072.png` sideways: Settings › Format › First day of the week, Region default: Monday (over the page)
+  - First day of the week, Region default: Monday: opened a dialog
+- `073.png` sideways: Settings › Privacy and security
+  - Privacy and security: opened Privacy and security
+- `074.png` sideways: Settings › Privacy and security › App lock, Off (a list of 16)
+  - App lock, Off: opened a list of 16 choices
+- `075.png` sideways: Settings › Privacy and security › Hide from screenshots (switched)
+  - Hide from screenshots: switched on, then back
+- `076.png` sideways: Settings › Privacy and security › Product pictures (switched)
+  - Product pictures: switched on, then back
+- `077.png` sideways: Settings › Privacy and security › Offline mode (switched)
+  - Offline mode: switched on, then back
+- `078.png` sideways: Settings › Privacy and security › Use a proxy or Tor, Off (over the page)
+  - Use a proxy or Tor, Off: opened a dialog
+- `079.png` sideways: Settings › Privacy and security › What this app sent. Nothing this month
+  - What this app sent. Nothing this month: opened What this app sent
+- `080.png` sideways: Settings › Privacy and security › Share privately (switched)
+  - Share privately: switched (no change shown), then back
+- `081.png` sideways: Settings › Privacy and security › Plain file names (switched)
+  - Plain file names: switched on, then back
+- `082.png` sideways: Settings › Help
+  - Help: opened Help
+  - How does Price Tracker read a price?: did nothing on screen
+  - Why does a shop say No price yet?: did nothing on screen
+  - When are prices checked?: did nothing on screen
+  - How do I get told when the price drops?: did nothing on screen
+  - Do my things go to my other phone?: did nothing on screen
+  - Is it really free? What's the catch?: did nothing on screen
+  - Do I need a server or an account?: did nothing on screen
+  - How do I keep my things safe?: did nothing on screen
+  - How do I get updates?: did nothing on screen
+  - More help on the web: opened another app or Android's own screen
+- `083.png` sideways: Settings › About
+  - About: opened About
+  - App version, 0.22.0: did nothing on screen
+  - Core version, 0.33.0: did nothing on screen
+  - Made by, Plenty Software: opened another app or Android's own screen
+  - What's new: did nothing on screen
+  - This copy isn't signed with Plenty Software's key. It may be a test copy, or it may have been changed. Get the app from the Plenty Apps repository in F-Droid to be sure.: did nothing on screen
+  - Privacy: opened another app or Android's own screen
+  - Plenty Software: opened another app or Android's own screen
