@@ -1,17 +1,17 @@
-# household: failure
+# household: success
 
 - commit: e0ff3918d101accda57b3fa12ee36a8b42bda589
 - ref: main
 - run: https://github.com/plentysoftware/plenty-price-tracker/actions/runs/52210595639
-- time: 2026-12-28T04:04:25Z
+- time: 2026-12-28T05:36:15Z
 
 ## Errors
 ```
 ```
 ## End of the log
 ```
-Every problem found (1, each printed as PROBLEM when found):
-  1. normal: the join link didn't show a Join button (picture 001.png)
+walk: normal: Settings › Plenty Software
+82 screenshots, 0 problems: out/report.md
 walk: normal: Settings › Plenty Connect
 walk: normal: Settings › Plenty Connect › Sync now
 walk: normal: Settings › Plenty Connect › Sync in the background, Every 15 minutes
@@ -44,7 +44,7 @@ walk: normal: Settings › Price checks
 walk: normal: Settings › Price checks › Check prices, Every 24 hours
 walk: normal: Settings › Price checks › At about, 7:00 am
 walk: normal: Settings › Price checks › Only on Wi-Fi
-walk: normal: Settings › Price checks › Last full check, Checked today, 3:24 am
+walk: normal: Settings › Price checks › Last full check, Checked today, 4:55 am
 walk: normal: Settings › Shops
 walk: normal: Settings › Notifications
 walk: normal: Settings › Notifications › It goes on sale
